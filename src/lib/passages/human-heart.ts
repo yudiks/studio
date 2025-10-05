@@ -4,8 +4,10 @@ import { PlaceHolderImages } from '../placeholder-images';
 const humanHeartImage = PlaceHolderImages.find(img => img.id === 'human-heart-1');
 
 const content = [
-    "The human heart is an incredible organ, a powerful muscle that works tirelessly to pump blood throughout the body. Located in the center of the chest, it's about the size of a fist. The heart has four chambers: two atria at the top and two ventricles at the bottom. These chambers work together as a two-part pump.",
-    "The right side of the heart receives deoxygenated blood from the body and pumps it to the lungs to pick up oxygen. The left side of the heart then receives this oxygen-rich blood from the lungs and pumps it out to the rest of the body. This continuous circuit, beating about 100,000 times a day, delivers the oxygen and nutrients that every cell in our body needs to survive. Valves between the chambers ensure that blood flows in only one direction, making the heart an incredibly efficient machine.",
+    "The human heart is an incredible organ, a powerful muscle that works tirelessly every second of our lives to pump blood throughout the body. Located near the center of the chest, it's roughly the size of a fist. The heart has four hollow chambers: two atria at the top and two ventricles at the bottom. These chambers work together as a sophisticated, two-part pump.",
+    "The right side of the heart has an important job. It receives deoxygenated blood—blood that has already delivered its oxygen to the body's cells and is carrying back waste products like carbon dioxide. The right ventricle then pumps this blood to the lungs. In the lungs, the carbon dioxide is released and a fresh supply of oxygen is picked up.",
+    "Now the blood is oxygen-rich and bright red. It travels from the lungs to the left side of the heart. The left atrium receives this blood and passes it to the left ventricle, which is the strongest chamber of the heart. The left ventricle then pumps the oxygen-rich blood out to the rest of the body through a network of arteries, delivering the oxygen and nutrients that every cell needs to survive.",
+    "This continuous circuit is known as circulation. A system of one-way valves between the chambers ensures that blood flows in only one direction, preventing it from flowing backward. This makes the heart an incredibly efficient machine, beating about 100,000 times a day and pumping thousands of gallons of blood, all without us ever having to think about it."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
