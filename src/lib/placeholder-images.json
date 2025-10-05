@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "story-image-1",
+      "description": "A vibrant jungle scene with a hidden temple.",
+      "imageUrl": "https://images.unsplash.com/photo-1627223664399-4f7e0c9de0c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqdW5nbGUlMjB0ZW1wbGV8ZW58MHx8fHwxNzU5NjMyMzM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle temple"
+    },
+    {
+      "id": "avatar-1",
+      "description": "A cartoon explorer avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1750535135685-7d3322ba2e36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FydG9vbiUyMGF2YXRhcnxlbnwwfHx8fDE3NTk2MTM1ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon avatar"
+    }
+  ]
 }
