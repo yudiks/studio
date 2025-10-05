@@ -22,6 +22,17 @@ export type EvidenceQuestion = {
   correctSentenceIndex: number;
 };
 
+export type FillInTheBlankQuestion = {
+  id: string;
+  question: string;
+  correctAnswer: string;
+};
+
+export type ShortAnswerQuestion = {
+  id: string;
+  question: string;
+};
+
 export type Keyword = {
   word: string;
   definition: string;
@@ -34,6 +45,8 @@ export type Quests = {
   sequencing: SequencingItem[];
   matching: MatchingPair[];
   evidence: EvidenceQuestion[];
+  fillInTheBlank: FillInTheBlankQuestion[];
+  shortAnswer: ShortAnswerQuestion[];
 };
 
 export type Passage = {

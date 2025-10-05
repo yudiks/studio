@@ -188,7 +188,25 @@ export const passages: Passage[] = [
             question: "What were the 'petites Curies'?",
             options: ["Small research laboratories", "Marie Curie's daughters", "Mobile X-ray units for soldiers", "A type of glowing flower"],
             correctAnswer: "Mobile X-ray units for soldiers",
-        }
+        },
+        {
+          id: 'mc4',
+          question: 'Where was Marie Curie born?',
+          options: ['Paris, France', 'Warsaw, Poland', 'Berlin, Germany', 'London, England'],
+          correctAnswer: 'Warsaw, Poland',
+        },
+        {
+          id: 'mc5',
+          question: 'What does the term "radioactivity" describe?',
+          options: ['The study of radios', 'Mysterious rays emitted by uranium', 'A type of chemical reaction', 'The color of radium'],
+          correctAnswer: 'Mysterious rays emitted by uranium',
+        },
+        {
+          id: 'mc6',
+          question: 'Who was Pierre Curie?',
+          options: ['Her brother', 'Her professor', 'Her husband and research partner', 'Her assistant'],
+          correctAnswer: 'Her husband and research partner',
+        },
       ],
       sequencing: [
         { id: 'seq1', event: 'Marie Curie moves to Paris to study at the Sorbonne.' },
@@ -214,6 +232,17 @@ export const passages: Passage[] = [
           question: "Find the sentence that states who won the 1903 Nobel Prize in Physics.",
           correctSentenceIndex: 9,
         },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Marie Curie was a pioneering physicist and ______.", correctAnswer: 'chemist' },
+        { id: 'fib2', question: "She moved to Paris to study at the ______.", correctAnswer: 'Sorbonne' },
+        { id: 'fib3', question: "The two new elements they discovered were polonium and ______.", correctAnswer: 'radium' },
+        { id: 'fib4', question: "She became the first female ______ at the Sorbonne.", correctAnswer: 'professor' },
+        { id: 'fib5', question: "Her legacy is one of relentless curiosity and ______ against adversity.", correctAnswer: 'perseverance' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'Why was it difficult for Marie Curie to get a higher education in Poland?' },
+        { id: 'sa2', question: 'How did Marie Curie help during World War I?' },
       ]
     },
   },
@@ -255,7 +284,19 @@ export const passages: Passage[] = [
             question: "What gas do plants release as a byproduct of photosynthesis?",
             options: ["Carbon Dioxide", "Nitrogen", "Oxygen", "Glucose"],
             correctAnswer: "Oxygen",
-        }
+        },
+        {
+          id: 'mc4',
+          question: "Where does a plant get carbon dioxide from?",
+          options: ["The soil", "The atmosphere", "The water", "The sun"],
+          correctAnswer: "The atmosphere",
+        },
+        {
+          id: 'mc5',
+          question: "What is glucose?",
+          options: ["A type of green pigment", "A type of sugar that is the plant's energy", "Tiny pores on leaves", "A type of gas"],
+          correctAnswer: "A type of sugar that is the plant's energy",
+        },
       ],
       sequencing: [
         { id: 'seq1', event: 'A plant absorbs sunlight, carbon dioxide, and water.' },
@@ -281,6 +322,17 @@ export const passages: Passage[] = [
           question: "Find the sentence that explains what a food web is.",
           correctSentenceIndex: 12,
         },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Photosynthesis converts light energy into ______ energy.", correctAnswer: 'chemical' },
+        { id: 'fib2', question: "The green pigment in leaves is called ______.", correctAnswer: 'chlorophyll' },
+        { id: 'fib3', question: "Plants take in carbon dioxide through tiny pores called ______.", correctAnswer: 'stomata' },
+        { id: 'fib4', question: "The sugar that serves as a plant's energy source is ______.", correctAnswer: 'glucose' },
+        { id: 'fib5', question: "The primary source of organic matter in most ecosystems is ______.", correctAnswer: 'photosynthesis' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'In your own words, explain why photosynthesis is important for animals.' },
+        { id: 'sa2', question: 'What are the three things a plant needs to perform photosynthesis?' },
       ]
     },
   },
@@ -311,6 +363,12 @@ export const passages: Passage[] = [
           options: ["Winning is everything", "Slow but steady wins the race", "Napping is good for you", "Never challenge a tortoise"],
           correctAnswer: "Slow but steady wins the race",
         },
+        {
+          id: 'mc3',
+          question: "What was the Hare doing at the beginning of the story?",
+          options: ["Sleeping", "Eating", "Boasting", "Hiding"],
+          correctAnswer: "Boasting",
+        },
       ],
       sequencing: [
         { id: 'seq1', event: 'The Hare boasts about his speed.' },
@@ -334,6 +392,17 @@ export const passages: Passage[] = [
           question: "Find the sentence that contains the moral of the story.",
           correctSentenceIndex: 7,
         },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "A Hare was once ______ of his speed before the other animals.", correctAnswer: 'boasting' },
+        { id: 'fib2', question: "To show his ______ for the Tortoise, the Hare lay down to have a nap.", correctAnswer: 'contempt' },
+        { id: 'fib3', question: "The Tortoise ______ on and plodded on.", correctAnswer: 'plodded' },
+        { id: 'fib4', question: "When the Hare awoke, he saw the Tortoise near the ______-post.", correctAnswer: 'winning' },
+        { id: 'fib5', question: "The moral is: 'Slow but ______ wins the race.'", correctAnswer: 'steady' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'Describe the Hare\'s personality in one sentence.' },
+        { id: 'sa2', question: 'Why do you think the Tortoise accepted the challenge, even though he was slow?' },
       ]
     },
   },
@@ -358,6 +427,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "Which of these is NOT something Leonardo da Vinci was known for?", options: ["Painting", "Inventing", "Composing Music", "Sailing"], correctAnswer: "Sailing" },
         { id: 'mc2', question: "What artistic technique was Leonardo known for pioneering?", options: ["Pointillism", "Cubism", "Sfumato", "Surrealism"], correctAnswer: "Sfumato" },
+        { id: 'mc3', question: "Leonardo's journals were filled with designs for what?", options: ["New recipes", "Flying machines", "Video games", "Musical instruments"], correctAnswer: "Flying machines" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Leonardo is born in Vinci, Italy.' },
@@ -373,6 +443,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that lists several of Leonardo's talents.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that mentions some of his futuristic inventions.", correctSentenceIndex: 6 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Leonardo da Vinci was the ultimate '______ man.'", correctAnswer: 'Renaissance' },
+        { id: 'fib2', question: "His most famous paintings include the 'Mona Lisa' and 'The Last ______.'", correctAnswer: 'Supper' },
+        { id: 'fib3', question: "He possessed an ______ curiosity that drove him to study everything.", correctAnswer: 'insatiable' },
+        { id: 'fib4', question: "Leonardo ______ techniques like sfumato, a soft blurring of edges.", correctAnswer: 'pioneered' },
+        { id: 'fib5', question: "His work was a testament to the idea that art and science are deeply ______.", correctAnswer: 'intertwined' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'Besides painting, name two other fields Leonardo da Vinci excelled in.' },
+        { id: 'sa2', question: 'What does the passage say about the connection between art and science in Leonardo\'s work?' },
       ]
     },
   },
@@ -397,6 +478,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "What is the process of the sun heating water and turning it into vapor?", options: ["Condensation", "Precipitation", "Evaporation", "Collection"], correctAnswer: "Evaporation" },
         { id: 'mc2', question: "What are clouds formed from?", options: ["Cooled water vapor", "Sunlight", "Oxygen", "Groundwater"], correctAnswer: "Cooled water vapor" },
+        { id: 'mc3', question: "What is transpiration?", options: ["Water turning into vapor from oceans", "Plants releasing water vapor", "Water falling from the sky", "Water collecting in rivers"], correctAnswer: "Plants releasing water vapor" },
       ],
       sequencing: [
         { id: 'seq1', event: 'The sun heats water, causing evaporation.' },
@@ -412,6 +494,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that defines the water cycle.", correctSentenceIndex: 0 },
         { id: 'ev2', question: "Find the sentence that lists four types of precipitation.", correctSentenceIndex: 4 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "The water cycle is also known as the ______ cycle.", correctAnswer: 'hydrologic' },
+        { id: 'fib2', question: "The sun's heat turns water from oceans into ______.", correctAnswer: 'vapor' },
+        { id: 'fib3', question: "As water vapor rises, it cools and ______.", correctAnswer: 'condenses' },
+        { id: 'fib4', question: "Water that soaks into the ground becomes ______.", correctAnswer: 'groundwater' },
+        { id: 'fib5', question: "This constant recycling ensures that water is ______ all across the planet.", correctAnswer: 'distributed' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What is the main source of energy that drives the water cycle?' },
+        { id: 'sa2', question: 'List two places where water collects after precipitation.' },
       ]
     },
   },
@@ -435,6 +528,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "What was the main purpose of the Great Wall?", options: ["To keep animals in", "To serve as a road", "To protect against invasions", "For decoration"], correctAnswer: "To protect against invasions" },
         { id: 'mc2', question: "Which dynasty built the most famous parts of the wall?", options: ["Han Dynasty", "Ming Dynasty", "Qin Dynasty", "Tang Dynasty"], correctAnswer: "Ming Dynasty" },
+        { id: 'mc3', question: "How long is the Great Wall of China?", options: ["1,300 miles", "3,000 miles", "13,000 miles", "30,000 miles"], correctAnswer: "13,000 miles" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Various Chinese dynasties build fortifications.' },
@@ -450,6 +544,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that explains the wall's main purpose.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that explains how soldiers communicated along the wall.", correctSentenceIndex: 4 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "The Great Wall of China is a vast network of ______.", correctAnswer: 'fortifications' },
+        { id: 'fib2', question: "Its primary purpose was to protect the Chinese Empire from ______.", correctAnswer: 'invasions' },
+        { id: 'fib3', question: "The wall featured watchtowers, barracks, and ______ stations.", correctAnswer: 'signaling' },
+        { id: 'fib4', question: "The wall served as a powerful symbol of Chinese ______.", correctAnswer: 'strength' },
+        { id: 'fib5', question: "Today, it stands as a ______ World Heritage site.", correctAnswer: 'UNESCO' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'Besides being a physical barrier, what other purpose did the Great Wall serve?' },
+        { id: 'sa2', question: 'Who was involved in the construction of the wall?' },
       ]
     },
   },
@@ -473,6 +578,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "What method did Martin Luther King Jr. advocate for?", options: ["Violence", "Nonviolence and civil disobedience", "Writing letters only", "Running for office"], correctAnswer: "Nonviolence and civil disobedience" },
         { id: 'mc2', question: "What prestigious award did MLK Jr. receive in 1964?", options: ["Pulitzer Prize", "Grammy Award", "Nobel Peace Prize", "Presidential Medal of Freedom"], correctAnswer: "Nobel Peace Prize" },
+        { id: 'mc3', question: "Whose nonviolent activism inspired Martin Luther King Jr.?", options: ["Nelson Mandela", "Mahatma Gandhi", "Abraham Lincoln", "Susan B. Anthony"], correctAnswer: "Mahatma Gandhi" },
       ],
       sequencing: [
         { id: 'seq1', event: 'King becomes a leader in the civil rights movement.' },
@@ -488,6 +594,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that mentions who inspired King's methods.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that states the main theme of his famous speech.", correctSentenceIndex: 3 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Martin Luther King Jr. was a ______ minister.", correctAnswer: 'Baptist' },
+        { id: 'fib2', question: "He advanced civil rights through ______ and civil disobedience.", correctAnswer: 'nonviolence' },
+        { id: 'fib3', question: "His 'I Have a Dream' speech was delivered during the March on ______.", correctAnswer: 'Washington' },
+        { id: 'fib4', question: "His leadership was ______ in the passage of the Civil Rights Act of 1964.", correctAnswer: 'instrumental' },
+        { id: 'fib5', question: "In 1964, he was awarded the Nobel ______ Prize.", correctAnswer: 'Peace' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: "What was the main goal of the civil rights movement led by Dr. King?" },
+        { id: 'sa2', question: 'What is the message of the "I Have a Dream" speech, according to the text?' },
       ]
     },
   },
@@ -510,6 +627,7 @@ export const passages: Passage[] = [
         multipleChoice: [
             { id: 'mc1', question: "Which of these is an outer, gas giant planet?", options: ["Mars", "Earth", "Jupiter", "Venus"], correctAnswer: "Jupiter" },
             { id: 'mc2', question: "What holds the planets in orbit around the Sun?", options: ["Magnetic fields", "Their speed", "The Sun's gravity", "The Kuiper Belt"], correctAnswer: "The Sun's gravity" },
+            { id: 'mc3', question: "Which planet is largest?", options: ["Earth", "Saturn", "Jupiter", "Neptune"], correctAnswer: "Jupiter" },
         ],
         sequencing: [
             { id: 'seq1', event: 'Mercury' },
@@ -526,6 +644,17 @@ export const passages: Passage[] = [
         evidence: [
             { id: 'ev1', question: "Find the sentence that lists the four inner planets.", correctSentenceIndex: 2 },
             { id: 'ev2', question: "Find the sentence that explains why Earth is unique.", correctSentenceIndex: 5 },
+        ],
+        fillInTheBlank: [
+          { id: 'fib1', question: "Our solar system is centered around our star, the ______.", correctAnswer: 'Sun' },
+          { id: 'fib2', question: "The inner planets are smaller and composed mostly of rock and ______.", correctAnswer: 'metal' },
+          { id: 'fib3', question: "______ is the largest planet in the solar system.", correctAnswer: 'Jupiter' },
+          { id: 'fib4', question: "Beyond Neptune lies the ______, a vast, icy region.", correctAnswer: 'Kuiper Belt' },
+          { id: 'fib5', question: "The solar system is a tiny part of the even larger ______ galaxy.", correctAnswer: 'Milky Way' },
+        ],
+        shortAnswer: [
+          { id: 'sa1', question: 'Name the two groups the planets are divided into.' },
+          { id: 'sa2', question: 'What is the Kuiper Belt?' },
         ]
     },
   },
@@ -548,6 +677,7 @@ export const passages: Passage[] = [
         multipleChoice: [
             { id: 'mc1', question: "Cleopatra was the last ruler of which dynasty?", options: ["Roman", "Ming", "Ptolemaic", "Tudor"], correctAnswer: "Ptolemaic" },
             { id: 'mc2', question: "Which Roman leader did Cleopatra NOT form an alliance with?", options: ["Julius Caesar", "Mark Antony", "Octavian"], correctAnswer: "Octavian" },
+            { id: 'mc3', question: "What was the outcome of the Battle of Actium for Cleopatra?", options: ["A great victory", "A strategic retreat", "A defeat", "A peace treaty"], correctAnswer: "A defeat" },
         ],
         sequencing: [
             { id: 'seq1', event: 'Cleopatra becomes queen of Egypt.' },
@@ -563,6 +693,17 @@ export const passages: Passage[] = [
         evidence: [
             { id: 'ev1', question: "Find the sentence that states what was unique about her language skills.", correctSentenceIndex: 1 },
             { id: 'ev2', question: "Find the sentence that explains what happened after the Battle of Actium.", correctSentenceIndex: 7 },
+        ],
+        fillInTheBlank: [
+          { id: 'fib1', question: "Cleopatra was the last active ruler of the ______ Kingdom of Egypt.", correctAnswer: 'Ptolemaic' },
+          { id: 'fib2', question: "Though she was of ______ descent, she embraced Egyptian culture.", correctAnswer: 'Greek' },
+          { id: 'fib3', question: "She was known for her intelligence, charm, and political ______.", correctAnswer: 'ambition' },
+          { id: 'fib4', question: "The conflict with Octavian ______ in the naval Battle of Actium.", correctAnswer: 'culminated' },
+          { id: 'fib5', question: "Her death marked the end of the Ptolemaic ______.", correctAnswer: 'dynasty' },
+        ],
+        shortAnswer: [
+          { id: 'sa1', question: 'Who were the two main Roman figures Cleopatra allied with?' },
+          { id: 'sa2', question: 'Why did Cleopatra choose to end her own life?' },
         ]
     },
   },
@@ -585,6 +726,7 @@ export const passages: Passage[] = [
         multipleChoice: [
             { id: 'mc1', question: "What was the internet originally called?", options: ["Webnet", "World Wide Web", "ARPANET", "Infonet"], correctAnswer: "ARPANET" },
             { id: 'mc2', question: "Who is credited with inventing the World Wide Web?", options: ["The US Military", "Bill Gates", "Steve Jobs", "Sir Tim Berners-Lee"], correctAnswer: "Sir Tim Berners-Lee" },
+            { id: 'mc3', question: "What was the original purpose of ARPANET?", options: ["For online shopping", "To connect universities", "To withstand a nuclear attack", "For social media"], correctAnswer: "To withstand a nuclear attack" },
         ],
         sequencing: [
             { id: 'seq1', event: 'The US military creates ARPANET in the 1960s.' },
@@ -600,6 +742,17 @@ export const passages: Passage[] = [
         evidence: [
             { id: 'ev1', question: "Find the sentence that explains ARPANET's original purpose.", correctSentenceIndex: 1 },
             { id: 'ev2', question: "Find the sentence that describes what the World Wide Web enabled users to do.", correctSentenceIndex: 4 },
+        ],
+        fillInTheBlank: [
+          { id: 'fib1', question: "The internet is a global network of ______ computers.", correctAnswer: 'interconnected' },
+          { id: 'fib2', question: "ARPANET aimed to create a ______ communication network.", correctAnswer: 'decentralized' },
+          { id: 'fib3', question: "The ______ allowed users to navigate between pages using hyperlinks.", correctAnswer: 'web' },
+          { id: 'fib4', question: "The internet has become an ______ part of modern life.", correctAnswer: 'integral' },
+          { id: 'fib5', question: "The internet is ______ how we work, learn, and connect.", correctAnswer: 'revolutionizing' },
+        ],
+        shortAnswer: [
+          { id: 'sa1', question: 'Before the World Wide Web, who primarily used the internet?' },
+          { id: 'sa2', question: 'What key invention made the internet user-friendly for the public?' },
         ]
     },
   },
@@ -621,6 +774,7 @@ export const passages: Passage[] = [
         multipleChoice: [
             { id: 'mc1', question: "Why did the Lion originally let the Mouse go?", options: ["He was scared of the mouse", "He was amused and didn't think the mouse mattered", "The mouse bit him", "The hunters arrived"], correctAnswer: "He was amused and didn't think the mouse mattered" },
             { id: 'mc2', question: "How did the Mouse help the Lion?", options: ["He roared for help", "He fought the hunters", "He gnawed through the ropes of the net", "He brought the lion food"], correctAnswer: "He gnawed through the ropes of the net" },
+            { id: 'mc3', question: "What is the moral of the story?", options: ["Lions are stronger than mice", "Always be afraid of lions", "Kindness is never wasted", "Hunters are dangerous"], correctAnswer: "Kindness is never wasted" },
         ],
         sequencing: [
             { id: 'seq1', event: 'A mouse accidentally wakes up a lion.' },
@@ -636,6 +790,17 @@ export const passages: Passage[] = [
         evidence: [
             { id: 'ev1', question: "Find the sentence where the mouse makes a promise to the lion.", correctSentenceIndex: 2 },
             { id: 'ev2', question: "Find the sentence that contains the moral of the story.", correctSentenceIndex: 8 },
+        ],
+        fillInTheBlank: [
+          { id: 'fib1', question: "A ______ Lion was sleeping in his lair.", correctAnswer: 'mighty' },
+          { id: 'fib2', question: "The Mouse ______ over his nose and woke him up.", correctAnswer: 'scampered' },
+          { id: 'fib3', question: "The Lion was amused at the idea that such a small ______ could ever help him.", correctAnswer: 'creature' },
+          { id: 'fib4', question: "The mouse began to ______ at the ropes with his sharp teeth.", correctAnswer: 'gnaw' },
+          { id: 'fib5', question: "Kindness is never ______, and no act of it, however small, is ever in vain.", correctAnswer: 'wasted' },
+        ],
+        shortAnswer: [
+          { id: 'sa1', question: 'How did the Lion\'s attitude towards the Mouse change from the beginning to the end of the story?' },
+          { id: 'sa2', question: 'What does the phrase "kindness is never wasted" mean to you?' },
         ]
     },
   },
@@ -658,6 +823,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "What is Einstein's most famous equation?", options: ["F=ma", "a²+b²=c²", "E=mc²", "H₂O"], correctAnswer: "E=mc²" },
         { id: 'mc2', question: "For which discovery did Einstein win the Nobel Prize?", options: ["Theory of Relativity", "The Photoelectric Effect", "Black Holes", "E=mc²"], correctAnswer: "The Photoelectric Effect" },
+        { id: 'mc3', question: "What is 1905 often called for Einstein?", options: ["His birth year", "His 'miracle year'", "His final year", "His graduation year"], correctAnswer: "His 'miracle year'" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Einstein is born in Germany.' },
@@ -673,6 +839,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that mentions his most famous equation.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that names his 'miracle year'.", correctSentenceIndex: 2 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Einstein is best known for his theory of ______.", correctAnswer: 'relativity' },
+        { id: 'fib2', question: "His equation, E=mc², explains the relationship between energy and ______.", correctAnswer: 'mass' },
+        { id: 'fib3', question: "In 1905, he published four ______ papers.", correctAnswer: 'groundbreaking' },
+        { id: 'fib4', question: "He explained the ______, which describes how light can behave as a wave and a particle.", correctAnswer: 'photoelectric effect' },
+        { id: 'fib5', question: "His work had a ______ impact on technology.", correctAnswer: 'profound' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What does the equation E=mc² explain?' },
+        { id: 'sa2', question: 'Name one technology that was impacted by Einstein\'s work.' },
       ]
     },
   },
@@ -695,6 +872,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "How many chambers does the human heart have?", options: ["One", "Two", "Four", "Six"], correctAnswer: "Four" },
         { id: 'mc2', question: "What does the right side of the heart do?", options: ["Pumps oxygen-rich blood to the body", "Pumps deoxygenated blood to the lungs", "Receives blood from the lungs", "Creates new blood cells"], correctAnswer: "Pumps deoxygenated blood to the lungs" },
+        { id: 'mc3', question: "About how many times does the heart beat per day?", options: ["1,000", "10,000", "100,000", "1,000,000"], correctAnswer: "100,000" },
       ],
       sequencing: [
         { id: 'seq1', event: 'The right side of the heart receives deoxygenated blood from the body.' },
@@ -710,6 +888,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that names the four chambers.", correctSentenceIndex: 2 },
         { id: 'ev2', question: "Find the sentence that explains what heart valves do.", correctSentenceIndex: 6 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "The human heart is a powerful ______ that works tirelessly.", correctAnswer: 'muscle' },
+        { id: 'fib2', question: "The heart has four ______: two atria and two ventricles.", correctAnswer: 'chambers' },
+        { id: 'fib3', question: "The right side of the heart receives ______ blood from the body.", correctAnswer: 'deoxygenated' },
+        { id: 'fib4', question: "The left side pumps oxygen-rich blood to the rest of the ______.", correctAnswer: 'body' },
+        { id: 'fib5', question: "______ between the chambers ensure that blood flows in only one direction.", correctAnswer: 'Valves' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What is the main job of the human heart?' },
+        { id: 'sa2', question: 'What is the difference between the blood on the right side and left side of the heart?' },
       ]
     },
   },
@@ -733,6 +922,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "What was Amelia Earhart's most famous achievement in 1932?", options: ["Flying around the world", "First woman to fly solo across the Atlantic", "Inventing a new type of plane", "Becoming a senator"], correctAnswer: "First woman to fly solo across the Atlantic" },
         { id: 'mc2', question: "What happened during her attempt to circumnavigate the globe?", options: ["She successfully completed the trip", "She ran out of fuel over Europe", "Her plane disappeared over the Pacific Ocean", "She decided to stop in Australia"], correctAnswer: "Her plane disappeared over the Pacific Ocean" },
+        { id: 'mc3', question: "Who was Amelia Earhart's navigator on her final flight?", options: ["Charles Lindbergh", "Fred Noonan", "Howard Hughes", "Orville Wright"], correctAnswer: "Fred Noonan" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Amelia becomes the first woman to fly solo across the Atlantic.' },
@@ -748,6 +938,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that describes her famous 1932 flight.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that names her navigator.", correctSentenceIndex: 3 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Amelia Earhart was a pioneering American ______.", correctAnswer: 'aviator' },
+        { id: 'fib2', question: "She was a powerful ______ for women's rights.", correctAnswer: 'advocate' },
+        { id: 'fib3', question: "In 1937, she set out to ______ the globe.", correctAnswer: 'circumnavigate' },
+        { id: 'fib4', question: "Her plane mysteriously disappeared over the ______ Ocean.", correctAnswer: 'Pacific' },
+        { id: 'fib5', question: "Her legacy is as a fearless ______ who inspired millions.", correctAnswer: 'trailblazer' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'Besides being a pilot, what was another important role Amelia Earhart had?' },
+        { id: 'sa2', question: 'What is the great mystery surrounding Amelia Earhart?' },
       ]
     },
   },
@@ -770,6 +971,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "Who invented the printing press with movable type?", options: ["Leonardo da Vinci", "Galileo Galilei", "Johannes Gutenberg", "Martin Luther"], correctAnswer: "Johannes Gutenberg" },
         { id: 'mc2', question: "What was the main impact of the printing press?", options: ["It made books more expensive", "It decreased literacy", "It allowed ideas to spread rapidly and democratized knowledge", "It was only used by the church"], correctAnswer: "It allowed ideas to spread rapidly and democratized knowledge" },
+        { id: 'mc3', question: "Before the printing press, how were books copied?", options: ["By machine", "By hand", "By printing blocks", "They were not copied"], correctAnswer: "By hand" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Books are slowly and expensively copied by hand.' },
@@ -785,6 +987,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that explains how books were made before the printing press.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that lists major historical movements fueled by the press.", correctSentenceIndex: 4 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "The invention was a ______ point in human history.", correctAnswer: 'turning' },
+        { id: 'fib2', question: "Before the press, books were accessible only to the wealthy and the ______.", correctAnswer: 'clergy' },
+        { id: 'fib3', question: "Gutenberg's invention used ______ metal type.", correctAnswer: 'movable' },
+        { id: 'fib4', question: "This innovation had a ______ impact on society.", correctAnswer: 'revolutionary' },
+        { id: 'fib5', question: "The printing press ______ information and laid the groundwork for the modern world.", correctAnswer: 'democratized' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'How did the printing press affect the price and availability of books?' },
+        { id: 'sa2', question: 'Name one of the major historical periods that was fueled by the printing press.' },
       ]
     },
   },
@@ -805,6 +1018,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "Why did the boy first shout 'Wolf!'?", options: ["He was scared", "He was lonely and wanted attention", "He saw a wolf", "The villagers told him to"], correctAnswer: "He was lonely and wanted attention" },
         { id: 'mc2', question: "Why didn't the villagers come when the real wolf appeared?", options: ["They were asleep", "They didn't hear him", "They thought he was lying again", "They were afraid of the wolf"], correctAnswer: "They thought he was lying again" },
+        { id: 'mc3', question: "What happened to the sheep in the end?", options: ["The villagers saved them", "The boy saved them", "They ran away", "The wolf destroyed the flock"], correctAnswer: "The wolf destroyed the flock" },
       ],
       sequencing: [
         { id: 'seq1', event: 'A shepherd boy gets bored watching his sheep.' },
@@ -820,6 +1034,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that explains why the villagers were angry the first time.", correctSentenceIndex: 2 },
         { id: 'ev2', question: "Find the sentence that states the moral of the story.", correctSentenceIndex: 7 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "There was once a young ______ boy.", correctAnswer: 'shepherd' },
+        { id: 'fib2', question: "The villagers heard his cries and ______ up the hill to help him.", correctAnswer: 'rushed' },
+        { id: 'fib3', question: "They were very ______ and warned him not to cry 'wolf'.", correctAnswer: 'angry' },
+        { id: 'fib4', question: "A real wolf came out of the ______.", correctAnswer: 'forest' },
+        { id: 'fib5', question: "The ______ of the story is that liars are not believed.", correctAnswer: 'moral' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What was the boy\'s motivation for tricking the villagers?' },
+        { id: 'sa2', question: 'What could the boy have done differently to get help when the real wolf appeared?' },
       ]
     },
   },
@@ -842,6 +1067,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "Where did Jane Goodall conduct her famous chimpanzee research?", options: ["The Amazon Rainforest", "Gombe Stream National Park, Tanzania", "The forests of India", "Madagascar"], correctAnswer: "Gombe Stream National Park, Tanzania" },
         { id: 'mc2', question: "What groundbreaking behavior did she first observe in chimpanzees?", options: ["Using language", "Farming", "Making and using tools", "Building houses"], correctAnswer: "Making and using tools" },
+        { id: 'mc3', question: "What did Goodall's work challenge?", options: ["The idea that chimpanzees are smart", "The belief that humans were unique from other animals", "The importance of conservation", "The methods of Louis Leakey"], correctAnswer: "The belief that humans were unique from other animals" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Jane Goodall begins her research in Gombe in 1960.' },
@@ -857,6 +1083,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that states who sponsored her initial research.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that lists some of her key observations about chimp society.", correctSentenceIndex: 4 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Dr. Jane Goodall is a world-renowned ______.", correctAnswer: 'primatologist' },
+        { id: 'fib2', question: "She began her research in ______ in Gombe Stream National Park.", correctAnswer: '1960' },
+        { id: 'fib3', question: "Her passion won her the support of the famous ______ Louis Leakey.", correctAnswer: 'paleoanthropologist' },
+        { id: 'fib4', question: "She was the first to observe chimpanzees making and using ______.", correctAnswer: 'tools' },
+        { id: 'fib5', question: "Today, Dr. Goodall is a global icon for ______.", correctAnswer: 'conservation' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What was considered unusual about Jane Goodall when she began her research?' },
+        { id: 'sa2', question: 'In what ways did Jane Goodall\'s discoveries change how we see humans and animals?' },
       ]
     },
   },
@@ -879,6 +1116,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "What is the shape of a DNA molecule called?", options: ["A single line", "A circle", "A double helix", "A pyramid"], correctAnswer: "A double helix" },
         { id: 'mc2', question: "Which base does Adenine (A) always pair with?", options: ["Guanine (G)", "Cytosine (C)", "Thymine (T)", "Adenine (A)"], correctAnswer: "Thymine (T)" },
+        { id: 'mc3', question: "Who are the two scientists credited with discovering the DNA structure?", options: ["Watson and Crick", "Goodall and Leakey", "Curie and Curie", "Einstein and Newton"], correctAnswer: "Watson and Crick" },
       ],
       sequencing: [
         { id: 'seq1', event: 'DNA exists as a double helix in the cell.' },
@@ -889,11 +1127,22 @@ export const passages: Passage[] = [
       matching: [
         { id: 'match1', item1: 'Double Helix', item2: 'The "twisted ladder" shape of DNA.' },
         { id: 'match2', item1: 'A, T, C, G', item2: 'The four chemical bases that make up the "rungs".' },
-        { id: 'match3', item1: 'Watson and Crick', item2: 'Scientists credited with discovering the DNA structure.' },
+        { id: 'match3', item1: 'Rosalind Franklin', item2: 'A scientist whose work was crucial to the DNA discovery.' },
       ],
       evidence: [
         { id: 'ev1', question: "Find the sentence that uses an analogy to describe DNA's shape.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that names the four scientists involved in the discovery.", correctSentenceIndex: 6 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "DNA is often described as the '______ of life.'", correctAnswer: 'blueprint' },
+        { id: 'fib2', question: "The 'rungs' of the DNA ladder are made of four chemical ______.", correctAnswer: 'bases' },
+        { id: 'fib3', question: "The specific ______ of these bases determines the instructions in a gene.", correctAnswer: 'sequence' },
+        { id: 'fib4', question: "This structure allows DNA to ______ itself with remarkable accuracy.", correctAnswer: 'replicate' },
+        { id: 'fib5', question: "The discovery was a ______ achievement in biology.", correctAnswer: 'monumental' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What is the main function of DNA?' },
+        { id: 'sa2', question: 'Name the four chemical bases in DNA.' },
       ]
     },
   },
@@ -915,7 +1164,8 @@ export const passages: Passage[] = [
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What model of the universe did Galileo's observations support?", options: ["Geocentric (Earth-centered)", "Heliocentric (Sun-centered)", "Lunacentric (Moon-centered)", "Acentric (No center)"], correctAnswer: "Heliocentric (Sun-centered)" },
-        { id: 'mc2', question: "Which of these was NOT one of Galileo's discoveries?", options: ["Moons of Jupiter", "Phases of Venus", "Craters on the Moon", "Rings of Saturn"], correctAnswer: "Rings of Saturn" },
+        { id: 'mc2', question: "Which of these was NOT one of Galileo's discoveries?", options: ["Moons of Jupiter", "Phases of Venus", "Craters on the Moon", "The planet Neptune"], correctAnswer: "The planet Neptune" },
+        { id: 'mc3', question: "What happened to Galileo because of his findings?", options: ["He became king", "He was celebrated by the Church", "He was placed under house arrest", "He moved to a new country"], correctAnswer: "He was placed under house arrest" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Galileo improves the telescope and points it to the sky.' },
@@ -931,6 +1181,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that calls him the 'father of observational astronomy'.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that explains the consequence of his conflict with the Church.", correctSentenceIndex: 6 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Galileo's work was ______ to the Scientific Revolution.", correctAnswer: 'fundamental' },
+        { id: 'fib2', question: "His observations challenged the long-standing ______ model.", correctAnswer: 'geocentric' },
+        { id: 'fib3', question: "His findings provided strong evidence for the ______ model.", correctAnswer: 'heliocentric' },
+        { id: 'fib4', question: "This put him in direct conflict with the Catholic ______.", correctAnswer: 'Church' },
+        { id: 'fib5', question: "He was placed under ______ arrest for the rest of his life.", correctAnswer: 'house' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What tool did Galileo use to make his famous discoveries?' },
+        { id: 'sa2', question: 'Who first proposed the heliocentric model that Galileo supported?' },
       ]
     },
   },
@@ -954,6 +1215,7 @@ export const passages: Passage[] = [
       multipleChoice: [
         { id: 'mc1', question: "What was the primary purpose of the Great Pyramids?", options: ["Palaces for pharaohs", "Temples for worship", "Tombs for pharaohs", "Grain storage"], correctAnswer: "Tombs for pharaohs" },
         { id: 'mc2', question: "What was the Egyptian form of writing called?", options: ["Cuneiform", "Alphabet", "Sanskrit", "Hieroglyphics"], correctAnswer: "Hieroglyphics" },
+        { id: 'mc3', question: "Along which river did the ancient Egyptian civilization flourish?", options: ["The Amazon", "The Tigris", "The Nile", "The Danube"], correctAnswer: "The Nile" },
       ],
       sequencing: [
         { id: 'seq1', event: 'Civilization flourishes along the Nile River.' },
@@ -969,6 +1231,17 @@ export const passages: Passage[] = [
       evidence: [
         { id: 'ev1', question: "Find the sentence that names the famous monuments at Giza.", correctSentenceIndex: 1 },
         { id: 'ev2', question: "Find the sentence that explains why Egyptians practiced mummification.", correctSentenceIndex: 5 },
+      ],
+      fillInTheBlank: [
+        { id: 'fib1', question: "Ancient Egypt flourished for nearly ______ years.", correctAnswer: '3,000' },
+        { id: 'fib2', question: "The civilization is famous for its ______ architecture.", correctAnswer: 'monumental' },
+        { id: 'fib3', question: "The Egyptians developed a ______ government.", correctAnswer: 'hierarchical' },
+        { id: 'fib4', question: "They were ______ in many fields, like medicine and mathematics.", correctAnswer: 'pioneers' },
+        { id: 'fib5', question: "The ______ of ancient Egypt continues to captivate the world.", correctAnswer: 'legacy' },
+      ],
+      shortAnswer: [
+        { id: 'sa1', question: 'What was the purpose of mummification?' },
+        { id: 'sa2', question: 'Name two fields in which the ancient Egyptians made significant advances.' },
       ]
     },
   },
