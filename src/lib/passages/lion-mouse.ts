@@ -1,14 +1,15 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const lionMouseImage = PlaceHolderImages.find(img => img.id === 'lion-mouse-1');
 
 const content = [
-    "A mighty Lion was sleeping in his lair when a tiny Mouse, unexpectedly running about, scampered over his nose and woke him up. The Lion, angry at having his sleep disturbed, laid his great paw on the little creature and was about to crush him. The poor Mouse, terrified, begged the Lion to spare his life. 'Please let me go,' he squeaked, 'and one day I will surely repay you.'",
-    "The Lion was greatly amused at the idea that such a small, insignificant creature could ever help him, the king of the beasts. He roared with laughter at the thought. 'Repay me? How could you ever help me?' he chuckled. But he was in a good mood that day, and the Mouse's plea was so earnest that he lifted his paw and let him go.",
-    "Not long after, the Lion was caught in a net laid by some hunters. He roared in anger and struggled mightily to free himself, but his efforts only tightened the ropes, tangling him further. His roars of frustration echoed through the forest. The little Mouse heard the Lion's cries, recognized the voice of the one who had spared him, and ran to the spot.",
-    "Seeing the Lion's plight, the Mouse did not hesitate. He began to gnaw at the thick ropes with his sharp teeth. One by one, the strands snapped. Soon, he had chewed through the main ropes, and the Lion was able to break free. 'You laughed at the thought of me ever being able to help you,' said the Mouse quietly. 'But now you see that even a little mouse can help a great lion.'",
-    "The Lion was humbled and grateful. He had learned that size and strength are not the only measures of worth. The moral of the story is that kindness is never wasted, and no act of it, however small, is ever in vain. A friend in need is a friend indeed, no matter how small."
+    "A mighty Lion was sleeping in his lair, his great head resting on his paws, when a tiny field Mouse, unexpectedly running about, scampered across his nose and woke him up. The Lion, furious at having his royal sleep disturbed, laid his immense paw upon the little creature and was about to crush him in his anger. The poor Mouse, terrified and trembling, begged the Lion to spare his life. 'Please, oh king, let me go,' he squeaked, 'and one day I will surely repay your kindness.'",
+    "The Lion was greatly amused at the idea that such a small, insignificant creature could ever be of any help to him, the powerful king of the beasts. He let out a deep, rumbling laugh at the thought. 'Repay me? How could a tiny thing like you ever help me?' he chuckled. But he was in a generous mood that day, and the Mouse's terrified plea was so earnest and sincere that he lifted his paw and let him go, thinking nothing more of it.",
+    "Not long after this, the very same Lion was caught in a trap of thick ropes laid by some hunters. He roared in anger and struggled mightily to free himself, but his powerful efforts only pulled the ropes tighter, tangling him further in the net. His frustrated and helpless roars echoed through the entire forest. The little Mouse, foraging nearby, heard the Lion's desperate cries and recognized the voice of the king who had spared his life. Without a second thought, he ran to the spot to see what was wrong.",
+    "Seeing the Lion's terrible plight, the Mouse did not hesitate. 'I can help!' he chirped, and immediately began to gnaw at the thick ropes with his small, sharp teeth. He worked tirelessly, one by one, snapping the strands. Soon, he had chewed through the main ropes binding the trap, and the Lion was able to use his strength to break free. 'You laughed at the thought of me ever being able to help you,' said the Mouse quietly, standing proudly before the freed king. 'But now you see that even a little mouse can help a great lion.'",
+    "The Lion was humbled and deeply grateful, bowing his great head to the small creature. He had learned that size and strength are not the only measures of worth, and that compassion is never wasted. The moral of the story is that mercy and kindness are always rewarded in unexpected ways. No act of kindness, however small, is ever in vain, for a friend in need is a friend indeed, no matter their size."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -28,7 +29,7 @@ export const lionMouse: Passage = {
   ],
   quests: {
       multipleChoice: [
-          { id: 'mc1', question: "Why did the Lion originally let the Mouse go?", options: ["He was scared of the mouse", "He was amused and didn't think the mouse mattered", "The mouse bit him", "The hunters arrived"], correctAnswer: "He was amused and didn't think the mouse mattered" },
+          { id: 'mc1', question: "Why did the Lion originally let the Mouse go?", options: ["He was scared of the mouse", "He was amused by the idea the mouse could help him", "The mouse bit him", "The hunters arrived"], correctAnswer: "He was amused by the idea the mouse could help him" },
           { id: 'mc2', question: "How did the Mouse help the Lion?", options: ["He roared for help", "He fought the hunters", "He gnawed through the ropes of the net", "He brought the lion food"], correctAnswer: "He gnawed through the ropes of the net" },
           { id: 'mc3', question: "What is the moral of the story?", options: ["Lions are stronger than mice", "Always be afraid of lions", "Kindness is never wasted", "Hunters are dangerous"], correctAnswer: "Kindness is never wasted" },
       ],
@@ -45,7 +46,7 @@ export const lionMouse: Passage = {
       ],
       evidence: [
           { id: 'ev1', question: "Find the sentence where the mouse makes a promise to the lion.", correctSentenceIndex: 2 },
-          { id: 'ev2', question: "Find the sentence that contains the moral of the story.", correctSentenceIndex: 8 },
+          { id: 'ev2', question: "Find the sentence that contains the main moral of the story.", correctSentenceIndex: 11 },
       ],
       fillInTheBlank: [
         { id: 'fib1', question: "A ______ Lion was sleeping in his lair.", correctAnswer: 'mighty' },

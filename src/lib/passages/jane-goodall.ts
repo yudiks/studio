@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const janeGoodallImage = PlaceHolderImages.find(img => img.id === 'jane-goodall-1');
 
 const content = [
-    "Dr. Jane Goodall is a world-renowned primatologist and anthropologist, famous for her groundbreaking 60-year study of wild chimpanzees in Gombe Stream National Park, Tanzania. Beginning her research in 1960 with little more than a notebook and binoculars, she immersed herself in their world, observing them with patience and empathy. At the time, it was unheard of for a young woman with no scientific degree to conduct such research, but her passion and determination won her the support of the famous paleoanthropologist Louis Leakey.",
-    "Goodall's methods were unconventional. Instead of just observing from a distance, she gained the trust of the chimpanzee community, giving them names instead of numbers and describing their vivid personalities and emotions. This approach was initially criticized by the scientific community but is now widely accepted. It allowed her to make intimate observations that no one else had.",
-    "Her discoveries transformed our understanding of primates and our own species. She was the first to observe chimpanzees making and using tools—stripping leaves from twigs to 'fish' for termites—a behavior previously thought to be exclusive to humans. She also documented their complex social structures, their capacity for compassion and brutality, and even their participation in what could be described as primitive warfare.",
-    "Her work challenged the long-held belief that humans were completely separate and unique from the rest of the animal kingdom, showing just how much we share with our closest living relatives. Today, Dr. Goodall is a global icon for conservation. She spends nearly 300 days a year traveling, speaking about the threats facing chimpanzees and advocating for the protection of their habitats through the Jane Goodall Institute and its youth program, Roots & Shoots, which empowers young people to make a difference in their communities."
+    "Dr. Jane Goodall is a world-renowned primatologist, anthropologist, and conservationist, celebrated for her groundbreaking 60-year study of wild chimpanzees in Gombe Stream National Park, Tanzania. Beginning her research in 1960 with little more than a notebook, a pair of binoculars, and an unyielding passion, she immersed herself in their world. At the time, it was unheard of for a young woman with no university degree to conduct such field research, but her incredible patience and insightful observations won her the support of the famous paleoanthropologist Louis Leakey, who believed she had the right temperament for the job.",
+    "Goodall's methods were unconventional and, at first, controversial. Instead of treating the chimpanzees as anonymous research subjects, she gained their trust over many months, giving them names like David Greybeard and Goliath instead of assigning them numbers. She described their vivid personalities, complex social relationships, and emotional lives, which included joy, sorrow, and family bonds. This empathetic approach was initially criticized by the rigid scientific community of the day but is now widely accepted as essential for studying animal behavior. It allowed her to make intimate observations that no one else had ever witnessed.",
+    "Her patient research yielded astonishing discoveries that transformed our understanding of primates and, by extension, our own species. She was the first to observe chimpanzees making and using tools—stripping leaves from twigs to 'fish' for termites in their mounds. This single observation shattered the long-held belief that tool-making was a behavior exclusive to humans, forcing science to redefine what it meant to be human. She also documented their complex social structures, their capacity for compassion and altruism, and, disturbingly, their participation in brutal, coordinated attacks on other chimp groups, which could be described as primitive warfare.",
+    "Her work challenged the prevailing scientific belief that humans were completely separate and unique from the rest of the animal kingdom, demonstrating just how much we share with our closest living relatives. After decades in the field, Dr. Goodall transitioned from scientist to activist. Today, she is a global icon for conservation, spending nearly 300 days a year traveling and speaking about the threats facing chimpanzees, such as habitat loss and illegal trafficking. She advocates for the protection of all species and their habitats through the Jane Goodall Institute and its youth program, Roots & Shoots, which empowers young people around the world to make a positive difference for people, animals, and the environment."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -44,8 +45,8 @@ export const janeGoodall: Passage = {
       { id: 'match3', item1: 'Roots & Shoots', item2: 'Her program to empower young people to help the environment.' },
     ],
     evidence: [
-      { id: 'ev1', question: "Find the sentence that states who sponsored her initial research.", correctSentenceIndex: 1 },
-      { id: 'ev2', question: "Find the sentence that lists some of her key observations about chimp society.", correctSentenceIndex: 4 },
+      { id: 'ev1', question: "Find the sentence that states who sponsored her initial research.", correctSentenceIndex: 2 },
+      { id: 'ev2', question: "Find the sentence that lists some of her key observations about chimp society.", correctSentenceIndex: 7 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "Dr. Jane Goodall is a world-renowned ______.", correctAnswer: 'primatologist' },

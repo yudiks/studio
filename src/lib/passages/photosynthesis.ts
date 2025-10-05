@@ -1,14 +1,15 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const photosynthesisImage = PlaceHolderImages.find(img => img.id === 'photosynthesis-1');
 
 const content = [
-  "Photosynthesis is the remarkable process that allows plants, algae, and some bacteria to convert light energy into chemical energy, creating the food they need to survive. This vital process is the foundation of nearly all life on Earth. It all begins when a plant absorbs sunlight through chlorophyll, the green pigment found in its leaves. This pigment is what gives plants their characteristic green color and is the key to capturing the sun's power.",
-  "At the same time, the plant takes in carbon dioxide from the atmosphere through tiny pores on its leaves called stomata, and it draws up water from the soil through its roots. Inside the plant's cells, a complex series of chemical reactions takes place. Using the captured light energy, the plant transforms the carbon dioxide and water into glucose, a type of sugar that serves as its energy source.",
-  "This glucose fuels the plant's growth, helps it build its structure (like stems and leaves), and can be stored for later use, often as starch. As a crucial byproduct of this process, the plant releases oxygen into the atmosphere. This oxygen is the very air that we and most other animals need to breathe to live. So, while plants are making their own food, they are also performing a service that is essential for much of the animal kingdom.",
-  "The impact of photosynthesis extends far beyond the individual plant. It is the primary source of organic matter in most ecosystems. Herbivores, or plant-eating animals, get their energy by consuming plants. Carnivores, or meat-eating animals, then get their energy by eating herbivores. This transfer of energy, which all started with the sun, creates a complex and interconnected food web. Without photosynthesis, the base of this web would collapse.",
-  "Furthermore, over billions of years, photosynthesis has fundamentally changed our planet's atmosphere, enriching it with the oxygen that made complex animal life possible. Early Earth had very little oxygen, but the slow, steady work of photosynthetic organisms transformed the air itself. Every forest, every meadow, and even the algae in the ocean are part of this silent, life-sustaining miracle that continuously replenishes the air we breathe and fuels the world around us."
+  "Photosynthesis is the remarkable and vital process that allows plants, algae, and some bacteria to convert light energy from the sun into chemical energy, creating the food they need to survive and grow. This essential process is the foundation of nearly all life on Earth, as it forms the base of almost every food chain. It all begins when a plant absorbs sunlight through chlorophyll, the green pigment found in specialized cell parts called chloroplasts. This pigment is what gives plants their characteristic green color and is the key to capturing the sun's immense power.",
+  "At the same time, the plant takes in two simple ingredients from its environment. It 'breathes in' carbon dioxide gas from the atmosphere through tiny pores on its leaves called stomata, and it draws up water from the soil through its roots. Inside the plant's chloroplasts, a complex series of chemical reactions takes place, powered by the captured light energy. The plant cleverly uses this energy to transform the carbon dioxide and water into glucose, a type of sugar that serves as its primary energy source.",
+  "This glucose is a versatile fuel that powers all of the plant's activities. It fuels the plant's growth, helps it build its structure (like stems, roots, and leaves), and can be stored for later use, often in the form of starch in roots or fruits. As a crucial byproduct of this elegant chemical process, the plant releases oxygen into the atmosphere. This 'waste' product is the very air that we and most other animals need to breathe to live. So, while plants are busy making their own food, they are also performing a life-sustaining service for much of the animal kingdom.",
+  "The impact of photosynthesis extends far beyond the individual plant. It is the primary way that energy from the sun enters most of Earth's ecosystems. Herbivores, or plant-eating animals, get their energy by consuming plants. Carnivores, or meat-eating animals, then get their energy by eating herbivores, and so on. This transfer of energy, which all started with the sun and was captured by a plant, creates a complex and interconnected food web. Without photosynthesis, the base of this web would collapse, and most life as we know it would cease to exist.",
+  "Furthermore, over billions of years, photosynthesis has fundamentally transformed our entire planet. Early Earth's atmosphere had very little oxygen, but the slow, steady work of countless photosynthetic organisms over eons enriched it with the oxygen that made complex animal life possible. Every forest, every blade of grass, and even the microscopic algae in the ocean are part of this silent, life-sustaining miracle that continuously replenishes the air we breathe and fuels the world around us."
 ];
 
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
@@ -81,7 +82,7 @@ export const photosynthesis: Passage = {
     evidence: [
       {
         id: 'ev1',
-        question: "Find the sentence that names the three main 'ingredients' for photosynthesis.",
+        question: "Find the sentence that names the two main 'ingredients' a plant takes from its environment.",
         correctSentenceIndex: 3,
       },
       {

@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const humanHeartImage = PlaceHolderImages.find(img => img.id === 'human-heart-1');
 
 const content = [
-    "The human heart is an incredible organ, a powerful muscle that works tirelessly every second of our lives to pump blood throughout the body. Located near the center of the chest, it's roughly the size of a fist. The heart has four hollow chambers: two atria at the top and two ventricles at the bottom. These chambers work together as a sophisticated, two-part pump.",
-    "The right side of the heart has an important job. It receives deoxygenated blood—blood that has already delivered its oxygen to the body's cells and is carrying back waste products like carbon dioxide. The right ventricle then pumps this blood to the lungs. In the lungs, the carbon dioxide is released and a fresh supply of oxygen is picked up.",
-    "Now the blood is oxygen-rich and bright red. It travels from the lungs to the left side of the heart. The left atrium receives this blood and passes it to the left ventricle, which is the strongest chamber of the heart. The left ventricle then pumps the oxygen-rich blood out to the rest of the body through a network of arteries, delivering the oxygen and nutrients that every cell needs to survive.",
-    "This continuous circuit is known as circulation. A system of one-way valves between the chambers ensures that blood flows in only one direction, preventing it from flowing backward. This makes the heart an incredibly efficient machine, beating about 100,000 times a day and pumping thousands of gallons of blood, all without us ever having to think about it."
+    "The human heart is an incredible and vital organ, a powerful muscle that works tirelessly every second of our lives to pump blood throughout the body. Located near the center of the chest and protected by the rib cage, it's roughly the size of its owner's fist. The heart is divided into four hollow chambers: two atria at the top, which receive blood, and two more muscular ventricles at the bottom, which pump blood out. These chambers work together as a sophisticated, coordinated two-part pump, ensuring blood flows continuously to every part of the body.",
+    "The right side of the heart has the important job of handling deoxygenated blood. This is blood that has already delivered its oxygen to the body's cells and is carrying back waste products, primarily carbon dioxide. The right atrium receives this blood from the body, and passes it to the right ventricle. The right ventricle then contracts, pumping this deoxygenated blood through the pulmonary artery to the lungs. In the lungs, a crucial exchange happens: the carbon dioxide is released and a fresh supply of life-giving oxygen is picked up.",
+    "Now the blood is oxygen-rich and bright red. It travels from the lungs through the pulmonary veins to the left side of the heart, entering the left atrium. The left atrium receives this blood and passes it to the left ventricle, which is the strongest and most muscular chamber of the heart. This is because it has the enormous task of pumping the newly oxygenated blood out to the entire rest of the body, from the brain to the tips of the toes. It does this through the aorta, the body's largest artery.",
+    "This continuous, repeating journey of blood is known as circulation. To ensure that blood flows in only one direction, the heart is equipped with a brilliant system of four one-way valves. These valves, located between the chambers and at the exit of the ventricles, open and close with each heartbeat, preventing any blood from flowing backward. This makes the heart an incredibly efficient and reliable machine, beating about 100,000 times a day and pumping thousands of gallons of blood, all without us ever having to think about it."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -45,7 +46,7 @@ export const humanHeart: Passage = {
     ],
     evidence: [
       { id: 'ev1', question: "Find the sentence that names the four chambers.", correctSentenceIndex: 2 },
-      { id: 'ev2', question: "Find the sentence that explains what heart valves do.", correctSentenceIndex: 6 },
+      { id: 'ev2', question: "Find the sentence that explains what heart valves do.", correctSentenceIndex: 8 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "The human heart is a powerful ______ that works tirelessly.", correctAnswer: 'muscle' },

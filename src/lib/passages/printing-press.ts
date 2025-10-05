@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const printingPressImage = PlaceHolderImages.find(img => img.id === 'printing-press-1');
 
 const content = [
-    "The invention of the printing press by Johannes Gutenberg in Mainz, Germany, around 1440 was a turning point in human history, marking the start of the Printing Revolution. Before Gutenberg's invention, books were copied by hand, primarily by monks in monasteries. This was a slow, laborious, and expensive process that made books rare luxury items, accessible only to the wealthy elite and the clergy.",
-    "Gutenberg's genius was not in creating a single new device, but in combining several existing technologies into an efficient system. He used movable metal type, where individual letters could be arranged and rearranged to form text. He adapted a screw press, used for making wine, to press paper onto the inked type. And he developed his own oil-based ink that was more durable and better suited for printing on paper.",
-    "This innovation had a revolutionary impact on society. It allowed for the mass production of books and other texts quickly and cheaply. The first major book printed by Gutenberg was the Bible, and his invention meant that religious and classical texts, which were once scarce, could be distributed widely. This fueled the Renaissance by spreading humanist ideas, the Reformation by allowing Martin Luther's theses to be copied and spread, and later, the Age of Enlightenment by disseminating scientific knowledge.",
-    "The availability of printed materials had profound social consequences. Literacy rates increased as books became more affordable and available to the general public. For the first time, people could access knowledge, read different perspectives, and form their own opinions without relying solely on the word of religious or political authorities. The printing press democratized information, challenged the power of traditional institutions, and laid the groundwork for the modern world."
+    "The invention of the printing press with movable type by Johannes Gutenberg in Mainz, Germany, around 1440 was a monumental turning point in human history, marking the start of the Printing Revolution and the dawn of the modern age of information. Before Gutenberg's invention, every book and document had to be copied by hand, a slow, laborious, and expensive process undertaken primarily by monks in monasteries. This made books exceedingly rare and costly luxury items, accessible only to the very wealthy elite and the clergy, keeping knowledge contained within a small, powerful circle.",
+    "Gutenberg's true genius was not in creating a single new device, but in combining several existing technologies into an incredibly efficient and practical system. He used movable metal type, where individual letters cast from metal could be arranged and rearranged to form text, allowing for easy corrections and reuse. He brilliantly adapted a screw press, a machine used for making wine and pressing olive oil, to apply firm, even pressure to press paper onto the inked type. Finally, he developed his own oil-based ink that was more durable and better suited for printing on paper than the water-based inks used by scribes.",
+    "This powerful innovation had a revolutionary and immediate impact on European society. It allowed for the mass production of books and other texts quickly and cheaply for the first time. The first major book printed by Gutenberg was the Bible, and his invention meant that religious texts, classical Greek and Roman philosophy, and new scientific ideas could be distributed widely and affordably. This flood of information helped fuel the Renaissance by spreading humanist ideas, the Protestant Reformation by allowing Martin Luther's theses to be copied and spread across Europe in weeks, and later, the Age of Enlightenment by disseminating radical scientific and philosophical knowledge.",
+    "The widespread availability of printed materials had profound and lasting social consequences. Literacy rates, which had been very low, began to increase as books became more affordable and accessible to the general public. For the first time, people could access knowledge directly, read different perspectives, and form their own opinions without relying solely on the word of religious or political authorities. The printing press effectively democratized information, challenging the power of traditional institutions, empowering individuals, and laying the essential groundwork for the modern world."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -45,7 +46,7 @@ export const printingPress: Passage = {
     ],
     evidence: [
       { id: 'ev1', question: "Find the sentence that explains how books were made before the printing press.", correctSentenceIndex: 1 },
-      { id: 'ev2', question: "Find the sentence that lists major historical movements fueled by the press.", correctSentenceIndex: 4 },
+      { id: 'ev2', question: "Find the sentence that lists major historical movements fueled by the press.", correctSentenceIndex: 5 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "The invention was a ______ point in human history.", correctAnswer: 'turning' },

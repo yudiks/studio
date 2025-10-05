@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const ameliaEarhartImage = PlaceHolderImages.find(img => img.id === 'amelia-earhart-1');
 
 const content = [
-    "Amelia Earhart was a pioneering American aviator who broke numerous records and captured the world's imagination with her courage and spirit of adventure. Born in Kansas in 1897, she defied traditional gender roles from a young age, playing sports and learning to fix cars. Her life changed forever when she took her first airplane ride in 1920; from that moment on, she knew she had to fly.",
-    "In 1932, she became the first woman to fly solo nonstop across the Atlantic Ocean, a feat that made her an international hero. She was not only a skilled pilot but also a powerful advocate for women's rights, encouraging women to pursue their dreams and break free from societal constraints. She became a role model for a generation of women, proving that they could succeed in male-dominated fields like aviation.",
-    "In 1937, Earhart set out on her most ambitious flight: an attempt to circumnavigate the globe. She and her navigator, Fred Noonan, had successfully completed over two-thirds of the journey when their plane mysteriously disappeared over the vast Pacific Ocean while en route to tiny Howland Island. Despite an extensive and unprecedented search by the U.S. Navy and Coast Guard, no trace of them or their aircraft was ever found.",
-    "Amelia Earhart's disappearance remains one of the greatest unsolved mysteries of the 20th century, sparking countless theories and expeditions. But her legacy is not defined by her disappearance. She is remembered as a fearless trailblazer who pushed the boundaries of what was possible and inspired millions to chase their own horizons. Her life was a testament to the power of courage and determination in the face of the unknown."
+    "Amelia Earhart was a pioneering American aviator who broke numerous records and captured the world's imagination with her courage and spirit of adventure. Born in Kansas in 1897, she defied traditional gender roles from a young age, playing sports, exploring her neighborhood, and learning to fix cars. Her life changed forever when she took her first airplane ride in 1920; a ten-minute flight in California left her with an unshakeable conviction. From that moment on, she knew she had to fly, and she worked odd jobs to save enough money for flying lessons.",
+    "In 1932, she became the first woman to fly solo nonstop across the Atlantic Ocean, a dangerous and exhausting journey that made her an international hero. She was not only a skilled pilot but also a powerful advocate for women's rights and a symbol of the modern, independent woman. She encouraged women to pursue their dreams, break free from societal constraints, and enter fields traditionally dominated by men. As a bestselling author and a charismatic public speaker, she became a role model for a generation of women, proving that they could succeed in any field they chose, including the high-stakes world of aviation.",
+    "In 1937, Earhart set out on her most ambitious flight: an attempt to circumnavigate the globe around the equator. She and her navigator, Fred Noonan, had successfully completed over 22,000 miles of the journey, crossing the Atlantic, Africa, India, and Southeast Asia. The final, perilous leg was across the vast Pacific Ocean. During their approach to tiny Howland Island, a remote refueling stop, their radio transmissions became erratic and then ceased. Their plane had mysteriously disappeared.",
+    "Despite an extensive and unprecedented search by the U.S. Navy and Coast Guard, the largest sea and air search in history at the time, no trace of them or their Lockheed Electra aircraft was ever found. Amelia Earhart's disappearance remains one of the greatest unsolved mysteries of the 20th century, sparking countless theories and expeditions that continue to this day. But her legacy is not defined by her disappearance. She is remembered as a fearless trailblazer who pushed the boundaries of what was possible and inspired millions to chase their own horizons, leaving behind a testament to the power of courage and determination in the face of the unknown."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -45,8 +46,8 @@ export const ameliaEarhart: Passage = {
       { id: 'match3', item1: 'Howland Island', item2: 'Her intended destination when she disappeared.' },
     ],
     evidence: [
-      { id: 'ev1', question: "Find the sentence that describes her famous 1932 flight.", correctSentenceIndex: 1 },
-      { id: 'ev2', question: "Find the sentence that names her navigator.", correctSentenceIndex: 3 },
+      { id: 'ev1', question: "Find the sentence that describes her famous 1932 flight.", correctSentenceIndex: 2 },
+      { id: 'ev2', question: "Find the sentence that names her navigator.", correctSentenceIndex: 5 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "Amelia Earhart was a pioneering American ______.", correctAnswer: 'aviator' },

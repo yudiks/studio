@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const mlkImage = PlaceHolderImages.find(img => img.id === 'mlk-1');
 
 const content = [
-    "Martin Luther King Jr. was a Baptist minister and one of the most prominent leaders in the American civil rights movement from the mid-1950s until his assassination in 1968. Born in Atlanta, Georgia, King advocated for civil rights through nonviolence and civil disobedience. His approach was inspired by his Christian beliefs and the nonviolent activism of Mahatma Gandhi.",
-    "He led numerous peaceful protests, marches, and boycotts to challenge racial segregation and discrimination, most notably the Montgomery Bus Boycott and the 1963 March on Washington. These events brought national and international attention to the injustices faced by African Americans in the United States. His powerful speeches and writings moved a nation and galvanized support for the movement.",
-    "King's 'I Have a Dream' speech, delivered during the March on Washington, is one of the most famous speeches in American history. In it, he called for an end to racism and envisioned a society where people are judged not by the color of their skin, but by the content of their character. This powerful vision of an integrated and equal society became a defining message of the civil rights movement.",
-    "His leadership was instrumental in the passage of landmark legislation, including the Civil Rights Act of 1964, which outlawed discrimination, and the Voting Rights Act of 1965, which helped to secure voting rights for African Americans. In 1964, at the age of 35, he was awarded the Nobel Peace Prize for his nonviolent struggle for civil rights, becoming the youngest recipient at the time. Martin Luther King Jr.'s legacy continues to inspire movements for freedom and equality around the world."
+    "Martin Luther King Jr. was a Baptist minister and one of the most prominent and influential leaders in the American civil rights movement from the mid-1950s until his tragic assassination in 1968. Born in Atlanta, Georgia, King advocated for civil rights through the powerful methods of nonviolence and civil disobedience. His philosophy and approach were deeply inspired by his Christian beliefs, which taught him to love his enemies, and by the nonviolent activism of Mahatma Gandhi, who had successfully used similar tactics to win India's independence.",
+    "He led numerous peaceful protests, marches, and boycotts to challenge the deeply entrenched systems of racial segregation and discrimination in the American South. Among his most notable campaigns were the Montgomery Bus Boycott, a year-long protest sparked by Rosa Parks' refusal to give up her seat, and the historic 1963 March on Washington for Jobs and Freedom. These events brought intense national and international attention to the brutal injustices faced by African Americans, and his powerful speeches and writings moved the conscience of a nation, galvanizing widespread support for the movement.",
+    "Dr. King's 'I Have a Dream' speech, delivered from the steps of the Lincoln Memorial during the March on Washington, is one of the most famous and beloved speeches in American history. In it, he eloquently called for an end to racism and envisioned a future American society where people are judged not by the color of their skin, but by the content of their character. This powerful vision of an integrated, just, and equal society became a defining and inspirational message of the entire civil rights movement.",
+    "His tireless leadership and the moral power of the movement he led were instrumental in the passage of landmark federal legislation. This included the monumental Civil Rights Act of 1964, which outlawed discrimination in public accommodations and employment, and the equally important Voting Rights Act of 1965, which helped to secure and protect voting rights for all African Americans. In 1964, at the age of 35, he was awarded the Nobel Peace Prize for his nonviolent struggle for civil rights, becoming the youngest recipient at the time. Martin Luther King Jr.'s life was short, but his legacy continues to inspire movements for freedom, justice, and equality all around the world."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -46,7 +47,7 @@ export const mlk: Passage = {
     ],
     evidence: [
       { id: 'ev1', question: "Find the sentence that mentions who inspired King's methods.", correctSentenceIndex: 1 },
-      { id: 'ev2', question: "Find the sentence that states the main theme of his famous speech.", correctSentenceIndex: 3 },
+      { id: 'ev2', question: "Find the sentence that states the main theme of his famous speech.", correctSentenceIndex: 4 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "Martin Luther King Jr. was a ______ minister.", correctAnswer: 'Baptist' },

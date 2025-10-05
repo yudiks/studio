@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const galileoImage = PlaceHolderImages.find(img => img.id === 'galileo-1');
 
 const content = [
-    "Galileo Galilei (1564-1642) was an Italian astronomer, physicist, and engineer whose work was fundamental to the Scientific Revolution. He is often called the 'father of observational astronomy' and the 'father of modern science.' In an era when science was still deeply intertwined with philosophy and religion, Galileo championed a new approach: that knowledge of the natural world should come from observation, experimentation, and mathematical analysis.",
-    "His most famous contribution was his use of the telescope to study the heavens. While he did not invent the telescope, he significantly improved its design and was one of the first to point it towards the sky. His observations challenged the long-standing geocentric model, proposed by the ancient philosopher Ptolemy, which placed a stationary Earth at the center of the universe.",
-    "With his improved telescope, Galileo made a series of startling discoveries. He found that the Moon was not a perfect, smooth sphere but was covered in craters and mountains, much like Earth. He discovered the four largest moons of Jupiter, which are now called the Galilean moons in his honor. He also observed the phases of Venus, which showed that it must be orbiting the Sun, not the Earth. These findings provided strong evidence for the heliocentric model proposed by Nicolaus Copernicus, which correctly placed the Sun at the center of the solar system.",
-    "This put him in direct conflict with the powerful Catholic Church, which held the geocentric view as dogma. In 1633, Galileo was tried by the Inquisition, found 'vehemently suspect of heresy,' and forced to recant his support for the Copernican theory. He was placed under house arrest for the rest of his life. Despite this persecution, Galileo's work laid the groundwork for Newton's laws of motion and forever changed our place in the cosmos, ushering in a new age of science based on evidence."
+    "Galileo Galilei (1564-1642) was an Italian astronomer, physicist, and engineer whose relentless questioning and groundbreaking work were fundamental to the Scientific Revolution. He is often called the 'father of observational astronomy' and the 'father of modern science.' In an era when scientific truth was often determined by referencing ancient philosophical texts and religious doctrine, Galileo championed a radical new approach: that our knowledge of the natural world should come from direct observation, repeatable experimentation, and rigorous mathematical analysis.",
+    "His most famous contribution was his use of the newly invented telescope to study the heavens. While he did not invent the device, he significantly improved its design in 1609 and was one of the first to point it towards the sky to make systematic observations. These observations immediately began to challenge the long-standing geocentric model, proposed by the ancient philosopher Ptolemy, which had been accepted for over 1,400 years. This model placed a stationary, unmoving Earth at the center of the entire universe.",
+    "With his improved telescope, Galileo made a series of startling discoveries that rocked the foundations of astronomy. He found that the Moon was not a perfect, smooth sphere as was believed, but was covered in craters, mountains, and valleys, much like Earth. He discovered the four largest moons of Jupiter, which are now called the Galilean moons in his honor, proving that not everything in the heavens orbited the Earth. Most damningly, he observed the phases of Venus, similar to our Moon's phases, which showed conclusively that Venus must be orbiting the Sun, not the Earth. These findings provided powerful and direct evidence for the heliocentric model proposed by Nicolaus Copernicus, which correctly placed the Sun at the center of the solar system.",
+    "This bold advocacy for a Sun-centered system put him in direct and dangerous conflict with the powerful Catholic Church, which held the geocentric view as a matter of religious dogma. In 1633, Galileo was summoned to Rome and tried by the Inquisition. He was found 'vehemently suspect of heresy,' forced to publicly recant his support for the Copernican theory, and was sentenced to house arrest for the rest of his life. Despite this persecution, Galileo's work could not be suppressed. It laid the groundwork for Isaac Newton's laws of motion and universal gravitation, and forever changed our place in the cosmos, ushering in a new age of science based not on authority, but on evidence."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -45,7 +46,7 @@ export const galileo: Passage = {
     ],
     evidence: [
       { id: 'ev1', question: "Find the sentence that calls him the 'father of observational astronomy'.", correctSentenceIndex: 1 },
-      { id: 'ev2', question: "Find the sentence that explains the consequence of his conflict with the Church.", correctSentenceIndex: 6 },
+      { id: 'ev2', question: "Find the sentence that explains the consequence of his conflict with the Church.", correctSentenceIndex: 9 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "Galileo's work was ______ to the Scientific Revolution.", correctAnswer: 'fundamental' },

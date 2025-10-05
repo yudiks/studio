@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const cleopatraImage = PlaceHolderImages.find(img => img.id === 'cleopatra-1');
 
 const content = [
-    "Cleopatra VII was the last active ruler of the Ptolemaic Kingdom of Egypt. Though she was of Greek descent, part of a dynasty founded by one of Alexander the Great's generals, she embraced Egyptian culture. She was the first Ptolemaic ruler to learn the Egyptian language, which helped her connect with her subjects.",
-    "Known for her intelligence, charisma, and political ambition, Cleopatra was a formidable leader. She navigated a complex world of shifting alliances and the ever-growing power of the Roman Republic. Her goal was always to maintain Egypt's independence and restore its former glory. To do this, she used both her political skill and personal charm to influence some of the most powerful men of her time.",
-    "She famously formed powerful alliances with two of Rome's most influential figures: Julius Caesar and later, Mark Antony. With Caesar, she solidified her grip on the Egyptian throne and had a son, Caesarion, whom she hoped would one day rule both Egypt and Rome. After Caesar's assassination, she aligned with Mark Antony, both for political and personal reasons, and they had three children together.",
-    "Their partnership posed a significant challenge to Caesar's heir, Octavian. The conflict culminated in the naval Battle of Actium in 31 BCE, where the forces of Antony and Cleopatra were decisively defeated. Rather than be captured and paraded in a Roman triumph, Cleopatra chose to end her own life. Her death marked the end of the Ptolemaic dynasty and the beginning of Egypt's rule as a province of the Roman Empire, effectively ending the age of the Pharaohs."
+    "Cleopatra VII was the last active ruler of the Ptolemaic Kingdom of Egypt, a dynasty of Greek origin that had ruled Egypt for nearly 300 years. Born in 69 BCE, she was not ethnically Egyptian, but part of a line founded by one of Alexander the Great's generals. Despite this, Cleopatra fully embraced Egyptian culture and tradition. In a brilliant political move to connect with her subjects, she was the first Ptolemaic ruler to learn the Egyptian language, setting her apart from her predecessors who spoke only Greek.",
+    "Known for her formidable intelligence, sharp wit, and captivating charisma, Cleopatra was a skilled and ambitious leader in a world dominated by men. She ascended to the throne during a time of great turmoil, as the ever-growing power of the Roman Republic threatened Egypt's independence. Her primary goal was to maintain Egypt's autonomy and restore its former glory. To achieve this, she masterfully used diplomacy, political maneuvering, and her personal charm to influence some of the most powerful men of her time, forging alliances that would shape the course of history.",
+    "She famously formed a powerful political and personal alliance with the Roman general Julius Caesar. After being smuggled into his presence rolled up in a carpet, she won his support, solidifying her grip on the Egyptian throne and ousting her rival brother. Together, they had a son, Caesarion, whom Cleopatra hoped would one day unite and rule both Egypt and Rome. After Caesar's assassination, a power struggle erupted in Rome. Cleopatra then aligned with Mark Antony, one of Caesar's top generals, for both political and personal reasons. Their partnership was a formidable force, and they had three children together, further intertwining the fates of Egypt and Rome.",
+    "Their powerful union posed a significant threat to Caesar's ambitious heir, Octavian. The resulting political and personal rivalry culminated in the epic naval Battle of Actium in 31 BCE, where the combined forces of Antony and Cleopatra were decisively defeated by Octavian's fleet. Faced with certain capture and the humiliation of being paraded through the streets of Rome in a triumph, Cleopatra chose to end her own life, reputedly by the bite of an asp. Her death marked the end of the Ptolemaic dynasty and the age of the Pharaohs, as Egypt became a province of the newly formed Roman Empire."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -44,8 +45,8 @@ export const cleopatra: Passage = {
           { id: 'match3', item1: 'Battle of Actium', item2: 'The decisive naval battle she lost.' },
       ],
       evidence: [
-          { id: 'ev1', question: "Find the sentence that states what was unique about her language skills.", correctSentenceIndex: 1 },
-          { id: 'ev2', question: "Find the sentence that explains what happened after the Battle of Actium.", correctSentenceIndex: 7 },
+          { id: 'ev1', question: "Find the sentence that states what was unique about her language skills.", correctSentenceIndex: 2 },
+          { id: 'ev2', question: "Find the sentence that explains what happened after the Battle of Actium.", correctSentenceIndex: 9 },
       ],
       fillInTheBlank: [
         { id: 'fib1', question: "Cleopatra was the last active ruler of the ______ Kingdom of Egypt.", correctAnswer: 'Ptolemaic' },

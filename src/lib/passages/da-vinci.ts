@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const daVinciImage = PlaceHolderImages.find(img => img.id === 'da-vinci-1');
 
 const content = [
-    "Leonardo da Vinci, born in 1452 in Vinci, Italy, was the ultimate 'Renaissance man.' His genius was not limited to one field; he excelled as a painter, sculptor, architect, musician, scientist, inventor, and more. Though he is most famous for his iconic paintings like the 'Mona Lisa' and 'The Last Supper,' his scientific notebooks reveal a mind that was centuries ahead of its time. He was fascinated by the world around him and possessed an insatiable curiosity that drove him to study everything from human anatomy to the flight of birds.",
-    "As an artist, Leonardo pioneered techniques like sfumato, a soft blurring of edges that created incredibly lifelike and atmospheric scenes. His understanding of light, shadow, and human expression was unparalleled. He believed that art was a science and that a true artist must understand the inner workings of nature. This philosophy guided his every brushstroke and sketch, infusing his creations with a depth that went beyond mere representation.",
-    "As an inventor, his journals are filled with designs for flying machines, armored vehicles, and diving suits, concepts that would not become reality for hundreds of years. He dissected human bodies to understand their mechanics, creating detailed anatomical drawings that were astonishingly accurate for his era. These studies were not just for scientific knowledge; they informed his art, allowing him to depict the human form with unprecedented realism.",
-    "Leonardo's legacy is not just in his finished masterpieces, but in the thousands of pages of notes and drawings he left behind. These journals showcase a restless, brilliant mind constantly exploring, questioning, and connecting disparate fields of knowledge. His work was a testament to the idea that art and science are not separate, but deeply intertwined, both seeking to understand the beauty and complexity of the universe."
+    "Leonardo da Vinci, born in 1452 in Vinci, Italy, was the ultimate 'Renaissance man,' a term for someone who is skilled in many different fields. His genius was not limited to one area; he excelled as a painter, sculptor, architect, musician, scientist, inventor, and more. Though he is most famous today for his iconic paintings like the 'Mona Lisa' and 'The Last Supper,' his scientific notebooks reveal a mind that was centuries ahead of its time. He possessed an insatiable curiosity that drove him to observe, question, and study everything from human anatomy and geology to the flight of birds and the movement of water.",
+    "As an artist, Leonardo pioneered techniques that revolutionized painting. His use of sfumato, a method of softly blurring the edges of objects, created incredibly lifelike and atmospheric scenes that seemed to breathe. His understanding of light, shadow, and human expression was unparalleled. He believed that art was a science and that a true artist must have a deep understanding of the inner workings of nature. This philosophy guided his every brushstroke and sketch, infusing his creations with a profound depth and realism that went beyond mere representation.",
+    "As an inventor and scientist, his thousands of pages of journals are filled with brilliant designs and observations. He sketched concepts for flying machines like helicopters and hang gliders, armored vehicles similar to modern tanks, and even a diving suit. These ideas were so advanced that they would not become a reality for hundreds of years. To understand the human body, he dissected numerous cadavers, creating detailed anatomical drawings that were astonishingly accurate for his era. These studies were not just for scientific knowledge; they directly informed his art, allowing him to depict the human form with unprecedented realism and emotion.",
+    "Leonardo's legacy is found not just in his few finished masterpieces, but in the vast collection of notes and drawings he left behind. These journals showcase a restless, brilliant mind constantly exploring, questioning, and connecting disparate fields of knowledge. He saw no separation between art and science, viewing them as two deeply intertwined disciplines, both seeking to understand the beauty, complexity, and fundamental laws of the universe. His life's work stands as a powerful testament to the limitless potential of human curiosity and intellect."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -47,7 +48,7 @@ export const daVinci: Passage = {
     ],
     evidence: [
       { id: 'ev1', question: "Find the sentence that lists several of Leonardo's talents.", correctSentenceIndex: 1 },
-      { id: 'ev2', question: "Find the sentence that mentions some of his futuristic inventions.", correctSentenceIndex: 6 },
+      { id: 'ev2', question: "Find the sentence that mentions some of his futuristic inventions.", correctSentenceIndex: 7 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "Leonardo da Vinci was the ultimate '______ man.'", correctAnswer: 'Renaissance' },

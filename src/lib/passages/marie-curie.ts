@@ -1,14 +1,15 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const marieCurieImage = PlaceHolderImages.find(img => img.id === 'marie-curie-1');
 
 const content = [
-  "Marie Curie, born Maria Skłodowska in Warsaw, Poland, in 1867, was a pioneering physicist and chemist whose work laid the foundation for our understanding of radioactivity. From a young age, she displayed a remarkable aptitude for science and learning, but opportunities for higher education for women in Poland were limited. Determined to pursue her passion, she moved to Paris, France, to study at the prestigious Sorbonne. There, she lived a frugal life, often surviving on little more than bread and tea, but her dedication never wavered. She earned degrees in both Physics and Mathematics, finishing at the top of her class.",
-  "In Paris, she met Pierre Curie, a fellow scientist who would become her husband and research partner. Together, they embarked on groundbreaking research into the mysterious rays emitted by uranium, a phenomenon Marie would later name 'radioactivity.' Working in a poorly equipped shed that was little more than a shack, they conducted countless experiments. Their persistence led to the discovery of two new elements in 1898: polonium, which Marie named after her native Poland, and radium. For this work, Marie and Pierre Curie, along with Henri Becquerel, were awarded the Nobel Prize in Physics in 1903, making Marie the first woman to win a Nobel Prize.",
-  "Tragedy struck in 1906 when Pierre was killed in a street accident. Despite her immense grief, Marie continued their work with extraordinary resolve. She took over his professorship at the Sorbonne, becoming the first female professor at the university. In 1911, her continued research earned her a second Nobel Prize, this time in Chemistry, for her work in isolating pure radium. This made her the only person to ever win the Nobel Prize in two different scientific fields.",
-  "During World War I, she demonstrated her commitment to applying science for the good of humanity. She developed mobile X-ray units, known as 'petites Curies,' to help diagnose injuries in wounded soldiers on the battlefield. These mobile radiography units allowed for faster and more accurate treatment, saving countless lives. She personally trained women as aides and drove the units to the front lines.",
-  "Marie Curie's legacy is one of relentless curiosity, perseverance against adversity, and a profound belief in the power of science to help humanity. However, her years of working with radioactive materials without understanding the dangers took a toll on her health. She died in 1934 from a blood disease caused by long-term exposure to radiation. Her notebooks are still so radioactive that they have to be stored in lead-lined boxes. She remains an inspiration to scientists everywhere, a symbol of intellectual brilliance and unwavering determination."
+  "Marie Curie, born Maria Skłodowska in Warsaw, Poland, in 1867, was a pioneering physicist and chemist whose work laid the foundation for our understanding of radioactivity and atomic science. From a young age, she displayed a remarkable aptitude for science and learning, but opportunities for higher education for women in Russian-occupied Poland were severely limited. Determined to pursue her passion, she made a pact with her sister to support each other's education abroad. Marie worked as a governess for several years, saving money so she could eventually move to Paris, France, to study at the prestigious Sorbonne. There, she lived a frugal life, often surviving on little more than bread and tea, but her dedication never wavered. She earned degrees in both Physics and Mathematics, finishing at the top of her class in both subjects.",
+  "In Paris, she met Pierre Curie, a brilliant French physicist who would become her husband and indispensable research partner. Together, they embarked on groundbreaking research into the mysterious rays emitted by uranium, a phenomenon Marie would later name 'radioactivity.' Working in a poorly equipped and drafty shed that offered little protection from the elements, they conducted countless experiments with painstaking precision. Their tireless persistence led to the discovery of two new chemical elements in 1898: polonium, which Marie named after her native Poland, and radium, a highly radioactive element. For this work, Marie and Pierre Curie, along with their colleague Henri Becquerel, were awarded the Nobel Prize in Physics in 1903, making Marie the first woman to ever win a Nobel Prize.",
+  "Tragedy struck in 1906 when Pierre was killed in a street accident in Paris. Despite her immense grief, Marie continued their work with extraordinary resolve and courage. She took over his professorship at the Sorbonne, becoming the first female professor in the university's long history. In 1911, her continued research into the properties of radium and its compounds earned her a second Nobel Prize, this time in Chemistry, for her work in isolating pure radium metal. This astonishing achievement made her the only person to ever win the Nobel Prize in two different scientific fields, a distinction that stood for over 50 years.",
+  "During World War I, she demonstrated her commitment to applying science for the good of humanity. Recognizing that X-rays could help locate shrapnel in wounded soldiers, she developed mobile X-ray units, which became known as 'petites Curies' ('little Curies'). These mobile radiography units, housed in small trucks, could be driven to the front lines to help surgeons diagnose injuries more effectively. She personally trained 150 women as aides and drove the units herself, helping to treat an estimated one million soldiers and saving countless lives.",
+  "Marie Curie's legacy is one of relentless curiosity, perseverance against extreme adversity, and a profound belief in the power of science to improve human life. However, her years of working with radioactive materials without understanding the dangers took a severe toll on her health. She died in 1934 from a blood disease caused by long-term exposure to radiation. To this day, her scientific notebooks from the 1890s are still so radioactive that they have to be stored in lead-lined boxes. She remains one of history's most important scientists, a powerful symbol of intellectual brilliance and unwavering determination."
 ];
 
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
@@ -91,12 +92,12 @@ export const marieCurie: Passage = {
       {
         id: 'ev1',
         question: "Find the sentence that lists the two degrees Marie Curie earned.",
-        correctSentenceIndex: 4,
+        correctSentenceIndex: 6,
       },
       {
         id: 'ev2',
         question: "Find the sentence that states who won the 1903 Nobel Prize in Physics.",
-        correctSentenceIndex: 9,
+        correctSentenceIndex: 11,
       },
     ],
     fillInTheBlank: [

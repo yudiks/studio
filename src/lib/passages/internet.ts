@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const internetImage = PlaceHolderImages.find(img => img.id === 'internet-1');
 
 const content = [
-    "The internet is a global network of interconnected computers that allows us to share information and communicate with each other from anywhere with a connection. It began in the 1960s as a United States military project called ARPANET. The goal of ARPANET was to create a decentralized communication network that could withstand a nuclear attack. If one part of the network was damaged, information could be automatically rerouted to its destination.",
-    "In the early days, the internet was used primarily by scientists, academics, and government researchers to share data and messages. It was a text-based system, difficult for non-technical people to use. This changed dramatically with the invention of the World Wide Web by Sir Tim Berners-Lee in 1989 and the creation of the first web browser, Mosaic, in 1993.",
-    "The World Wide Web allowed users to navigate between pages of information using hyperlinks, creating a user-friendly, graphical interface. This innovation made the internet accessible to the general public, paving the way for the creation of websites, email, and eventually online commerce and social media. The 'dot-com' boom of the late 1990s saw thousands of new companies emerge, eager to capitalize on this new digital frontier.",
-    "Today, the internet has become an integral part of modern life, revolutionizing how we work, learn, shop, and connect with one another. From streaming movies and video conferencing to controlling smart devices in our homes, its influence is everywhere. It has created new industries and transformed old ones, becoming one of the most powerful and disruptive technologies in human history."
+    "The internet is a vast, global network of interconnected computers that allows us to share information and communicate with each other from anywhere with a connection. Its origins trace back to the 1960s, during the Cold War, as a United States military project called ARPANET. The primary goal of ARPANET was to create a decentralized communication network that could withstand a nuclear attack. The idea was that if one part of the network was damaged or destroyed, information could be automatically and instantly rerouted through other paths to reach its destination, making the system incredibly resilient.",
+    "In its early days, the internet was a far cry from what we know today. It was used almost exclusively by scientists, academics, and government researchers to share data, send messages, and access remote supercomputers. It was a completely text-based system, requiring complex commands and technical knowledge, which made it inaccessible to the general public. This exclusive, academic phase lasted for over two decades, laying the foundational protocols and technologies for the explosion that was to come.",
+    "The major turning point came with the invention of the World Wide Web by British scientist Sir Tim Berners-Lee in 1989. The Web allowed users to navigate between pages of information using hyperlinks, creating a user-friendly, graphical interface for the first time. This innovation, combined with the creation of the first user-friendly web browser, Mosaic, in 1993, made the internet accessible to ordinary people. This suddenly paved the way for the creation of public websites, email for everyone, and eventually online commerce and social media. The 'dot-com' boom of the late 1990s saw thousands of new companies emerge, eager to capitalize on this new digital frontier.",
+    "Today, the internet has become a completely integral part of modern life, revolutionizing how we work, learn, shop, entertain ourselves, and connect with one another. From streaming high-definition movies and participating in global video conferences to controlling smart devices in our homes and accessing the sum of human knowledge on our phones, its influence is everywhere. It has created massive new industries while transforming or dismantling old ones, establishing itself as one of the most powerful and disruptive technologies in all of human history."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -44,13 +45,13 @@ export const internet: Passage = {
           { id: 'match3', item1: 'Hyperlinks', item2: 'Allowed users to navigate between pages.' },
       ],
       evidence: [
-          { id: 'ev1', question: "Find the sentence that explains ARPANET's original purpose.", correctSentenceIndex: 1 },
-          { id: 'ev2', question: "Find the sentence that describes what the World Wide Web enabled users to do.", correctSentenceIndex: 4 },
+          { id: 'ev1', question: "Find the sentence that explains ARPANET's original purpose.", correctSentenceIndex: 2 },
+          { id: 'ev2', question: "Find the sentence that describes what the World Wide Web enabled users to do.", correctSentenceIndex: 6 },
       ],
       fillInTheBlank: [
         { id: 'fib1', question: "The internet is a global network of ______ computers.", correctAnswer: 'interconnected' },
         { id: 'fib2', question: "ARPANET aimed to create a ______ communication network.", correctAnswer: 'decentralized' },
-        { id: 'fib3', question: "The ______ allowed users to navigate between pages using hyperlinks.", correctAnswer: 'web' },
+        { id: 'fib3', question: "The ______ allowed users to navigate between pages using hyperlinks.", correctAnswer: 'World Wide Web' },
         { id: 'fib4', question: "The internet has become an ______ part of modern life.", correctAnswer: 'integral' },
         { id: 'fib5', question: "The internet is ______ how we work, learn, and connect.", correctAnswer: 'revolutionizing' },
       ],

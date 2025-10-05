@@ -1,13 +1,14 @@
+
 import type { Passage } from '@/types';
 import { PlaceHolderImages } from '../placeholder-images';
 
 const greatWallImage = PlaceHolderImages.find(img => img.id === 'great-wall-1');
 
 const content = [
-    "The Great Wall of China is not a single, continuous wall but a vast network of fortifications stretching over 13,000 miles across northern China. Built over centuries by various Chinese dynasties, its primary purpose was to protect the Chinese Empire from invasions by nomadic groups from the Eurasian Steppe. The earliest sections of the wall date back as far as the 7th century BCE.",
-    "The most famous and best-preserved sections of the wall were built by the Ming Dynasty (1368–1644). Construction of the Ming wall was a massive undertaking, involving millions of soldiers, peasants, and prisoners. The materials used varied depending on the region, from compacted earth and wood in the plains to brick and cut stone in the mountains. It is considered one of the most impressive architectural feats in human history.",
-    "The wall was more than just a physical barrier. It was an integrated military defense system. It featured watchtowers for observing the enemy, barracks for troops, and signaling stations for communication. Soldiers used smoke signals by day and fire by night to rapidly transmit messages about enemy movements along the wall's length. This allowed for quick deployment of reinforcements to threatened areas.",
-    "While it was not always successful in preventing invasions—invaders sometimes bribed guards or simply went around the wall—it served as a powerful symbol of Chinese strength and a psychological deterrent. It also controlled trade and immigration along the Silk Road. Today, the Great Wall stands as a UNESCO World Heritage site and a testament to the incredible perseverance and ingenuity of ancient China, attracting millions of tourists each year."
+    "The Great Wall of China is not a single, continuous wall but a vast and sprawling network of fortifications stretching over 13,000 miles across the historical northern borders of China. Built over centuries by various Chinese dynasties, its primary and most enduring purpose was to protect the Chinese Empire from raids and invasions by nomadic groups from the Eurasian Steppe. The earliest sections of the wall date back as far as the 7th century BCE, consisting mainly of rammed earth and gravel.",
+    "The most famous and best-preserved sections of the wall, the ones we often see in photographs, were built by the Ming Dynasty (1368–1644). Construction of the Ming wall was a monumental undertaking, involving millions of soldiers, peasants, and prisoners of war over several generations. The materials used varied depending on the local resources; builders used compacted earth and wood in the plains, but in the mountains, they quarried stone and fired bricks to create a more formidable barrier. The sheer scale and ambition of this project make it one of the most impressive architectural and logistical feats in human history.",
+    "The wall was far more than just a physical barrier; it was a sophisticated, integrated military defense system. It featured watchtowers, built within sight of each other, that served as lookouts, fortresses, and living quarters for troops. Barracks for housing soldiers and signaling stations for communication were also integral parts of the system. Soldiers used a clever system of smoke signals by day and fire by night to rapidly transmit messages about the strength and movement of enemy forces along the wall's entire length. This allowed for the quick deployment of reinforcements to threatened areas, creating a dynamic and responsive defensive line.",
+    "While it was not always successful in preventing invasions—invaders sometimes bribed guards, found unguarded sections, or simply went around the wall—it served as a powerful symbol of Chinese strength and a significant psychological deterrent. It also played a crucial role in controlling trade and immigration along the famous Silk Road, allowing the empire to regulate who and what came in and out. Today, the Great Wall stands as a UNESCO World Heritage site and an enduring testament to the incredible perseverance, organization, and ingenuity of ancient China, attracting millions of tourists each year who come to marvel at its grandeur."
 ];
 const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
 
@@ -46,7 +47,7 @@ export const greatWall: Passage = {
     ],
     evidence: [
       { id: 'ev1', question: "Find the sentence that explains the wall's main purpose.", correctSentenceIndex: 1 },
-      { id: 'ev2', question: "Find the sentence that explains how soldiers communicated along the wall.", correctSentenceIndex: 4 },
+      { id: 'ev2', question: "Find the sentence that explains how soldiers communicated along the wall.", correctSentenceIndex: 5 },
     ],
     fillInTheBlank: [
       { id: 'fib1', question: "The Great Wall of China is a vast network of ______.", correctAnswer: 'fortifications' },
