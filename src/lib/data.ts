@@ -10,8 +10,10 @@ const storyContent = [
   "Finn, though a little nervous, puffed out his chest. 'I'm ready,' he said. Professor Hoot asked, 'What has roots that nobody sees, is taller than trees, up, up it goes, and yet never grows?' Finn thought hard. He looked at the tall trees, the stream, and the sky. Then it hit him. 'A mountain!' he exclaimed.",
   "Professor Hoot hooted in approval. 'Indeed! Your mind is as sharp as your claws. You may cross.' The owl gestured with a wing to a hidden bridge made of woven vines. Finn thanked the professor and scurried across. His adventure had truly begun, and the mystery of the Sunstone was waiting to be unraveled.",
   "As Finn ventured deeper into the woods, he found a hidden grove where glowing flowers pulsed with a soft light. In the center of the grove sat Professor Hoot, who was reading a large book. 'Ah, Finn,' the owl said. 'You seek the Sunstone, but true power comes from knowledge. Let me tell you a story about a great human scientist, Marie Curie. She was born in Poland and moved to France, where she conducted groundbreaking research on radioactivity. Along with her husband, Pierre, she discovered two new elements: polonium and radium. Her work was so important that she became the first woman to win a Nobel Prize and the only person to win the Nobel Prize in two different scientific fields.'",
-  "Professor Hoot then pointed a wing at one of the glowing flowers. 'These flowers have a secret, much like the elements Marie Curie discovered. They use a process called photosynthesis to turn sunlight into food. They absorb carbon dioxide from the air and water from the soil. Using the energy from the sun, they convert these ingredients into glucose, which is a type of sugar that provides energy for the plant to grow. As a byproduct, they release oxygen, which is the very air that we animals breathe. This remarkable process is the foundation of most life on Earth, a quiet, constant miracle happening all around us.'",
-  "Finn listened intently, his fascination with the Sunstone turning into a thirst for understanding the world around him. He realized that the real treasure wasn't a magical gem, but the knowledge of how things worked. He thanked Professor Hoot for the stories and lessons. While the Sunstone remained a legend, Finn's quest for knowledge had just begun. He spent his days exploring the woods, not for treasure, but to learn the secrets of the plants, the animals, and the stars above."
+  "Marie Curie's journey wasn't easy. She faced many challenges as a woman in science during a time when few women were even allowed to attend university. Despite this, her determination was unyielding. She worked in a poorly equipped shed, often in cold and difficult conditions. Her passion for discovery drove her to isolate radium, a process that required her to process tons of pitchblende ore. Her hands were often sore and tired, but her spirit never wavered. She believed that science was beautiful and that its discoveries belonged to everyone, so she never patented her process for isolating radium.",
+  "Professor Hoot then pointed a wing at one of the glowing flowers. 'These flowers have a secret, much like the elements Marie Curie discovered. They use a process called photosynthesis to turn sunlight into food. They absorb carbon dioxide from the air through tiny pores on their leaves and water from the soil through their roots. Using the energy from the sun, they convert these ingredients into glucose, which is a type of sugar that provides energy for the plant to grow. As a byproduct, they release oxygen, which is the very air that we animals breathe. This remarkable process is the foundation of most life on Earth, a quiet, constant miracle happening all around us.'",
+  "Think about it, Finn. Every leaf on every tree is a tiny factory. These factories work silently, producing the food that sustains herbivores, which in turn sustain carnivores. It's a vast, interconnected web of life, all powered by our sun. Without photosynthesis, the Whispering Woods would not be so lush and green. The air wouldn't be so fresh. It's a fundamental process that demonstrates the elegant and intricate balance of nature. The vibrant colors of the flowers and the deep greens of the leaves are all signs of this life-giving process at work.",
+  "Finn listened intently, his fascination with the Sunstone turning into a thirst for understanding the world around him. He realized that the real treasure wasn't a magical gem, but the knowledge of how things worked. The stories of determined scientists and the silent, powerful processes of nature were more magical than any stone. He thanked Professor Hoot for the stories and lessons. While the Sunstone remained a legend, Finn's quest for knowledge had just begun. He spent his days exploring the woods, not for treasure, but to learn the secrets of the plants, the animals, and the stars above. His map of riddles became a journal, where he sketched flowers and wrote down his observations, a true explorer of the world's wonders."
 ];
 
 const sentences = storyContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
@@ -42,20 +44,33 @@ export const storyData: StoryData = {
         question: "What is photosynthesis?",
         options: ["A way for foxes to find food", "A process that turns sunlight into food for plants", "A type of magical spell", "A way to make stones glow"],
         correctAnswer: "A process that turns sunlight into food for plants",
+      },
+      {
+        id: 'mc4',
+        question: 'What did Marie Curie do with her discovery of radium isolation?',
+        options: ['She sold it for a high price', 'She kept it a secret', 'She never patented it', 'She gave it to the king'],
+        correctAnswer: 'She never patented it',
+      },
+      {
+        id: 'mc5',
+        question: 'What did Finn realize was the real treasure?',
+        options: ['The Sunstone', 'A hidden stash of berries', 'Knowledge about the world', 'The hidden vine bridge'],
+        correctAnswer: 'Knowledge about the world',
       }
     ],
     sequencing: [
-      { id: 'seq1', event: 'Finn decides to start his adventure.' },
-      { id: 'seq2', event: 'Finn solves Professor Hoot\'s riddle.' },
-      { id: 'seq3', event: 'Professor Hoot tells Finn about Marie Curie.' },
-      { id: 'seq4', event: 'Finn learns about photosynthesis.' },
-      { id: 'seq5', event: 'Finn realizes knowledge is the real treasure.' },
+      { id: 'seq1', event: 'Finn decides to start his adventure to find the Sunstone.' },
+      { id: 'seq2', event: 'Finn solves Professor Hoot\'s riddle about the mountain.' },
+      { id: 'seq3', event: 'Professor Hoot tells Finn about the scientist Marie Curie.' },
+      { id: 'seq4', event: 'Finn learns how plants use photosynthesis to create food.' },
+      { id: 'seq5', event: 'Finn decides his new quest is for knowledge, not treasure.' },
     ],
     matching: [
       { id: 'match1', character: 'Finn', description: 'A young, adventurous fox who seeks knowledge.' },
-      { id: 'match2', character: 'Professor Hoot', description: 'An old, wise owl who teaches Finn.' },
-      { id: 'match3', character: 'Marie Curie', description: 'A famous scientist who discovered two elements.' },
-      { id: 'match4', character: 'Photosynthesis', description: 'The process plants use to make food from sunlight.' },
+      { id: 'match2', character: 'Professor Hoot', description: 'An old, wise owl who teaches Finn about science and history.' },
+      { id: 'match3', character: 'Marie Curie', description: 'A determined, Nobel Prize-winning scientist who discovered two elements.' },
+      { id: 'match4', character: 'Photosynthesis', description: 'The process plants use to convert sunlight, water, and CO2 into food.' },
+      { id: 'match5', character: 'Sunstone', description: 'A legendary gem that Finn was originally searching for.' },
     ],
     evidence: [
       {
@@ -66,12 +81,22 @@ export const storyData: StoryData = {
        {
         id: 'ev2',
         question: "Find the sentence that names the two elements Marie Curie discovered.",
-        correctSentenceIndex: 22,
+        correctSentenceIndex: 23,
       },
       {
         id: 'ev3',
-        question: "Find the sentence that explains what plants release during photosynthesis.",
-        correctSentenceIndex: 26,
+        question: "Find the sentence that explains what byproduct plants release during photosynthesis.",
+        correctSentenceIndex: 35,
+      },
+      {
+        id: 'ev4',
+        question: "Find the sentence that describes Marie Curie's belief about scientific discoveries.",
+        correctSentenceIndex: 30,
+      },
+      {
+        id: 'ev5',
+        question: "Find the sentence that describes what Finn's map became at the end.",
+        correctSentenceIndex: 51,
       }
     ]
   },
