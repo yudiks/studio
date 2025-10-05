@@ -6,6 +6,7 @@ import {
   FileQuestion,
   Pencil,
   SpellCheck,
+  CalendarDays,
 } from "lucide-react"
 import {
   SidebarGroup,
@@ -44,6 +45,14 @@ export default function MainNav() {
                 Home
               </Link>
             </SidebarMenuButton>
+        </SidebarMenuItem>
+        <SidebarMenuItem>
+          <SidebarMenuButton asChild tooltip="Scheduling" isActive={pathname === '/scheduling'}>
+            <Link href="/scheduling">
+              <CalendarDays />
+              Scheduling
+            </Link>
+          </SidebarMenuButton>
         </SidebarMenuItem>
         <SidebarMenuItem>
           <SidebarMenuButton asChild tooltip="Spelling" isActive={pathname === '/spelling'}>
