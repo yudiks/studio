@@ -8,7 +8,10 @@ const storyContent = [
   "One crisp autumn morning, Finn decided it was time. He packed a small bag with berries and a water flask, kissed his sleeping mother on the cheek, and crept out of the den. The map was tricky to read. It was full of riddles instead of directions. The first clue read: 'Where the river sings a rocky song, your journey has begun.'",
   "Finn followed the sound of rushing water until he reached the Gurgling Stream. The water tumbled over smooth, grey stones, creating a cheerful melody. On the other side of the stream, an old, wise owl named Professor Hoot watched him with large, knowing eyes. 'Ahem,' Professor Hoot cleared his throat. 'To cross this stream and prove your worth, you must answer a question of the earth.'",
   "Finn, though a little nervous, puffed out his chest. 'I'm ready,' he said. Professor Hoot asked, 'What has roots that nobody sees, is taller than trees, up, up it goes, and yet never grows?' Finn thought hard. He looked at the tall trees, the stream, and the sky. Then it hit him. 'A mountain!' he exclaimed.",
-  "Professor Hoot hooted in approval. 'Indeed! Your mind is as sharp as your claws. You may cross.' The owl gestured with a wing to a hidden bridge made of woven vines. Finn thanked the professor and scurried across. His adventure had truly begun, and the mystery of the Sunstone was waiting to be unraveled."
+  "Professor Hoot hooted in approval. 'Indeed! Your mind is as sharp as your claws. You may cross.' The owl gestured with a wing to a hidden bridge made of woven vines. Finn thanked the professor and scurried across. His adventure had truly begun, and the mystery of the Sunstone was waiting to be unraveled.",
+  "As Finn ventured deeper into the woods, he found a hidden grove where glowing flowers pulsed with a soft light. In the center of the grove sat Professor Hoot, who was reading a large book. 'Ah, Finn,' the owl said. 'You seek the Sunstone, but true power comes from knowledge. Let me tell you a story about a great human scientist, Marie Curie. She was born in Poland and moved to France, where she conducted groundbreaking research on radioactivity. Along with her husband, Pierre, she discovered two new elements: polonium and radium. Her work was so important that she became the first woman to win a Nobel Prize and the only person to win the Nobel Prize in two different scientific fields.'",
+  "Professor Hoot then pointed a wing at one of the glowing flowers. 'These flowers have a secret, much like the elements Marie Curie discovered. They use a process called photosynthesis to turn sunlight into food. They absorb carbon dioxide from the air and water from the soil. Using the energy from the sun, they convert these ingredients into glucose, which is a type of sugar that provides energy for the plant to grow. As a byproduct, they release oxygen, which is the very air that we animals breathe. This remarkable process is the foundation of most life on Earth, a quiet, constant miracle happening all around us.'",
+  "Finn listened intently, his fascination with the Sunstone turning into a thirst for understanding the world around him. He realized that the real treasure wasn't a magical gem, but the knowledge of how things worked. He thanked Professor Hoot for the stories and lessons. While the Sunstone remained a legend, Finn's quest for knowledge had just begun. He spent his days exploring the woods, not for treasure, but to learn the secrets of the plants, the animals, and the stars above."
 ];
 
 const sentences = storyContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
@@ -24,33 +27,35 @@ export const storyData: StoryData = {
     multipleChoice: [
       {
         id: 'mc1',
-        question: 'What was Finn looking for?',
+        question: 'What was Finn looking for initially?',
         options: ['A new den', 'The Sunstone', 'A bag of berries', 'Professor Hoot'],
         correctAnswer: 'The Sunstone',
       },
       {
         id: 'mc2',
-        question: "What was the first clue on the map?",
-        options: ["'Where the old owl resides.'", "'Follow the North Star.'", "'Where the river sings a rocky song.'", "'Past the tallest tree.'"],
-        correctAnswer: "'Where the river sings a rocky song.'",
+        question: "Who is Marie Curie?",
+        options: ["A famous explorer", "A Nobel Prize-winning scientist", "The queen of the Whispering Woods", "A character in a fairy tale"],
+        correctAnswer: "A Nobel Prize-winning scientist",
       },
       {
         id: 'mc3',
-        question: "Who did Finn meet at the Gurgling Stream?",
-        options: ["His mother", "A wise turtle", "Another fox", "Professor Hoot"],
-        correctAnswer: "Professor Hoot",
+        question: "What is photosynthesis?",
+        options: ["A way for foxes to find food", "A process that turns sunlight into food for plants", "A type of magical spell", "A way to make stones glow"],
+        correctAnswer: "A process that turns sunlight into food for plants",
       }
     ],
     sequencing: [
       { id: 'seq1', event: 'Finn decides to start his adventure.' },
-      { id: 'seq2', event: 'Finn finds the Gurgling Stream.' },
-      { id: 'seq3', event: 'Finn correctly answers Professor Hoot\'s riddle.' },
-      { id: 'seq4', event: 'Finn crosses the hidden vine bridge.' },
+      { id: 'seq2', event: 'Finn solves Professor Hoot\'s riddle.' },
+      { id: 'seq3', event: 'Professor Hoot tells Finn about Marie Curie.' },
+      { id: 'seq4', event: 'Finn learns about photosynthesis.' },
+      { id: 'seq5', event: 'Finn realizes knowledge is the real treasure.' },
     ],
     matching: [
-      { id: 'match1', character: 'Finn', description: 'A young, adventurous fox.' },
-      { id: 'match2', character: 'Professor Hoot', description: 'An old, wise owl who guards the stream.' },
-      { id: 'match3', character: 'Finn\'s Grandfather', description: 'The original owner of the treasure map.' },
+      { id: 'match1', character: 'Finn', description: 'A young, adventurous fox who seeks knowledge.' },
+      { id: 'match2', character: 'Professor Hoot', description: 'An old, wise owl who teaches Finn.' },
+      { id: 'match3', character: 'Marie Curie', description: 'A famous scientist who discovered two elements.' },
+      { id: 'match4', character: 'Photosynthesis', description: 'The process plants use to make food from sunlight.' },
     ],
     evidence: [
       {
@@ -60,8 +65,13 @@ export const storyData: StoryData = {
       },
        {
         id: 'ev2',
-        question: "Find the sentence that contains the owl's riddle.",
-        correctSentenceIndex: 12,
+        question: "Find the sentence that names the two elements Marie Curie discovered.",
+        correctSentenceIndex: 22,
+      },
+      {
+        id: 'ev3',
+        question: "Find the sentence that explains what plants release during photosynthesis.",
+        correctSentenceIndex: 26,
       }
     ]
   },
