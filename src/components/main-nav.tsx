@@ -4,7 +4,8 @@ import {
   BookOpen,
   Home,
   FileQuestion,
-  Pencil
+  Pencil,
+  SpellCheck,
 } from "lucide-react"
 import {
   SidebarGroup,
@@ -44,6 +45,14 @@ export default function MainNav() {
               </Link>
             </SidebarMenuButton>
         </SidebarMenuItem>
+        <SidebarMenuItem>
+            <SidebarMenuButton asChild tooltip="Spelling" isActive={pathname === '/spelling'}>
+              <Link href="/spelling">
+                <SpellCheck />
+                Spelling
+              </Link>
+            </SidebarMenuButton>
+        </SidebarMenuItem>
         {isPassagePage && (
             <>
                 <SidebarMenuItem>
@@ -63,7 +72,7 @@ export default function MainNav() {
                     <FileQuestion />
                     Quests
                 </SidebarMenuButton>
-                </SidebarMenuItem>
+                </pre>
                 <SidebarMenuItem>
                 <SidebarMenuButton
                     onClick={handleScroll('journal')}
