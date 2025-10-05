@@ -38,20 +38,20 @@ export default function MainNav() {
       <SidebarGroupLabel>Navigation</SidebarGroupLabel>
       <SidebarMenu>
         <SidebarMenuItem>
-            <SidebarMenuButton asChild tooltip="Home" isActive={pathname === '/'}>
-              <Link href="/">
-                <Home />
-                Home
-              </Link>
-            </SidebarMenuButton>
+            <Link href="/" legacyBehavior passHref>
+                <SidebarMenuButton as="a" tooltip="Home" isActive={pathname === '/'}>
+                    <Home />
+                    Home
+                </SidebarMenuButton>
+            </Link>
         </SidebarMenuItem>
         <SidebarMenuItem>
-            <SidebarMenuButton asChild tooltip="Spelling" isActive={pathname === '/spelling'}>
-              <Link href="/spelling">
+            <Link href="/spelling" legacyBehavior passHref>
+              <SidebarMenuButton as="a" tooltip="Spelling" isActive={pathname === '/spelling'}>
                 <SpellCheck />
                 Spelling
-              </Link>
-            </SidebarMenuButton>
+              </SidebarMenuButton>
+            </Link>
         </SidebarMenuItem>
         {isPassagePage && (
             <>
@@ -72,7 +72,7 @@ export default function MainNav() {
                     <FileQuestion />
                     Quests
                 </SidebarMenuButton>
-                </pre>
+                </SidebarMenuItem>
                 <SidebarMenuItem>
                 <SidebarMenuButton
                     onClick={handleScroll('journal')}
