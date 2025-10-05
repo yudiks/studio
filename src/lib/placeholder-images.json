@@ -1,10 +1,22 @@
 {
   "placeholderImages": [
     {
-      "id": "story-image-1",
-      "description": "A vibrant jungle scene with a hidden temple.",
-      "imageUrl": "https://images.unsplash.com/photo-1627223664399-4f7e0c9de0c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqdW5nbGUlMjB0ZW1wbGV8ZW58MHx8fHwxNzU5NjMyMzM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "jungle temple"
+      "id": "marie-curie-1",
+      "description": "A portrait of Marie Curie in her laboratory.",
+      "imageUrl": "https://images.unsplash.com/photo-1593642532400-2682810df593?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmZW1hbGUlMjBzY2llbnRpc3R8ZW58MHx8fHwxNzYwMzIwODU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female scientist"
+    },
+    {
+      "id": "photosynthesis-1",
+      "description": "Sunlight filtering through green leaves.",
+      "imageUrl": "https://images.unsplash.com/photo-1444703686981-a3abbc4d42e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdW5saWdodCUyMHRocm91Z2glMjBsZWF2ZXN8ZW58MHx8fHwxNzYwMzIwODc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunlight leaves"
+    },
+    {
+      "id": "tortoise-hare-1",
+      "description": "A tortoise and a hare at the starting line of a race.",
+      "imageUrl": "https://images.unsplash.com/photo-1543387795-358a53175a2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0b3J0b2lzZSUyMHJhY2luZ3xlbnwwfHx8fDE3NjAzMjA5MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tortoise racing"
     },
     {
       "id": "avatar-1",

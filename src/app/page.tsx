@@ -1,37 +1,49 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import { passages } from '@/lib/data';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
 import AppLayout from '@/components/app-layout';
-import { storyData } from '@/lib/data';
-import StoryReader from '@/components/story-reader';
-import QuestZone from '@/components/quest-zone';
-import ExplorersJournal from '@/components/explorers-journal';
-import { Card, CardContent } from '@/components/ui/card';
 
-export default function Home() {
+export default function PassagesPage() {
   return (
     <AppLayout>
       <div className="flex flex-col gap-8">
         <header className="py-4">
           <h1 className="text-4xl md:text-5xl font-bold text-center bg-gradient-to-r from-primary to-accent text-transparent bg-clip-text">
-            {storyData.title}
+            Choose Your Adventure
           </h1>
+          <p className="text-center text-muted-foreground mt-2">Select a passage to begin your comprehension quest.</p>
         </header>
 
-        <section id="story">
-          <StoryReader story={storyData} />
-        </section>
-
-        <section id="quests">
-          <h2 className="text-3xl font-bold mb-4">Comprehension Quest</h2>
-          <QuestZone quests={storyData.quests} storySoFar={storyData.content.join('\n\n')} />
-        </section>
-
-        <section id="journal">
-          <h2 className="text-3xl font-bold mb-4">My Explorer's Journal</h2>
-          <Card>
-            <CardContent className="p-6">
-              <ExplorersJournal />
-            </CardContent>
-          </Card>
-        </section>
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {passages.map((passage) => (
+            <Link key={passage.id} href={`/passages/${passage.id}`} legacyBehavior>
+              <a className="block rounded-lg overflow-hidden group transition-all hover:scale-[1.02] hover:shadow-2xl focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background">
+                <Card className="h-full flex flex-col">
+                  <CardHeader className="p-0">
+                    <div className="relative aspect-[16/9] w-full">
+                      <Image
+                        src={passage.imageUrl}
+                        alt={passage.title}
+                        fill
+                        className="object-cover transition-transform group-hover:scale-105"
+                        data-ai-hint={passage.imageHint}
+                      />
+                    </div>
+                  </CardHeader>
+                  <CardContent className="flex flex-col flex-grow p-4">
+                    <Badge variant="secondary" className="w-fit mb-2">{passage.category}</Badge>
+                    <CardTitle className="text-xl mb-2 flex-grow">{passage.title}</CardTitle>
+                    <p className="text-sm text-muted-foreground line-clamp-3">
+                        {passage.content[0]}
+                    </p>
+                  </CardContent>
+                </Card>
+              </a>
+            </Link>
+          ))}
+        </div>
       </div>
     </AppLayout>
   );

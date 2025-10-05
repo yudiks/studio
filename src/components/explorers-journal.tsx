@@ -9,7 +9,11 @@ import { cn } from "@/lib/utils";
 import { useToast } from '@/hooks/use-toast';
 import { summarizeStoryAction } from '@/app/actions';
 
-export default function ExplorersJournal() {
+interface ExplorersJournalProps {
+  passageTitle: string;
+}
+
+export default function ExplorersJournal({ passageTitle }: ExplorersJournalProps) {
   const [rating, setRating] = useState(0);
   const [hoverRating, setHoverRating] = useState(0);
   const [summary, setSummary] = useState('');
@@ -53,14 +57,14 @@ export default function ExplorersJournal() {
           <Camera className="mr-2 size-4" /> Draw a Picture
         </TabsTrigger>
         <TabsTrigger value="rate">
-          <Star className="mr-2 size-4" /> Rate the Story
+          <Star className="mr-2 size-4" /> Rate this Passage
         </TabsTrigger>
       </TabsList>
       
       <TabsContent value="summary" className="mt-4">
         <div className="space-y-4">
           <Textarea
-            placeholder="Write a brief summary in your own words..."
+            placeholder={`Write a brief summary of "${passageTitle}" in your own words...`}
             className="min-h-[150px]"
             value={summary}
             onChange={(e) => setSummary(e.target.value)}
@@ -90,7 +94,7 @@ export default function ExplorersJournal() {
 
       <TabsContent value="rate" className="mt-4">
         <div className="flex flex-col items-center justify-center p-10 border rounded-lg bg-muted/50">
-          <h3 className="text-lg font-semibold mb-4">How did you like the story?</h3>
+          <h3 className="text-lg font-semibold mb-4">How did you like this passage?</h3>
           <div className="flex items-center gap-2">
             {[1, 2, 3, 4, 5].map((star) => (
               <Star
@@ -105,7 +109,7 @@ export default function ExplorersJournal() {
               />
             ))}
           </div>
-          {rating > 0 && <p className="mt-4 text-sm text-muted-foreground">You rated this story {rating} out of 5 stars. Thanks!</p>}
+          {rating > 0 && <p className="mt-4 text-sm text-muted-foreground">You rated this passage {rating} out of 5 stars. Thanks!</p>}
         </div>
       </TabsContent>
     </Tabs>

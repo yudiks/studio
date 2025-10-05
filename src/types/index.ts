@@ -12,8 +12,8 @@ export type SequencingItem = {
 
 export type MatchingPair = {
   id: string;
-  character: string;
-  description: string;
+  item1: string;
+  item2: string;
 };
 
 export type EvidenceQuestion = {
@@ -29,9 +29,10 @@ export type Quests = {
   evidence: EvidenceQuestion[];
 };
 
-export type StoryData = {
+export type Passage = {
   id: string;
   title: string;
+  category: string;
   imageUrl: string;
   imageHint: string;
   content: string[];
