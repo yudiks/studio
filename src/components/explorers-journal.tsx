@@ -77,27 +77,27 @@ export default function ExplorersJournal({ passageTitle }: ExplorersJournalProps
         <Accordion type="multiple" className="w-full">
           {words.length > 0 ? (
             words.map((keyword) => (
-              <AccordionItem value={keyword.word} key={keyword.word}>
-                <AccordionTrigger>
-                  <div className="flex items-center justify-between w-full pr-4">
-                    <span className='capitalize'>{keyword.word}</span>
+              <AccordionItem value={keyword.word} key={keyword.word} className='border-b'>
+                 <div className="flex items-center w-full">
+                    <AccordionTrigger className='flex-1 pr-2'>
+                        <span className='capitalize'>{keyword.word}</span>
+                    </AccordionTrigger>
                     <Button
-                      variant="ghost"
-                      size="icon"
-                      className="size-7"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        removeWord(keyword.word)
-                        toast({
-                            title: "Word Removed",
-                            description: `"${keyword.word}" has been removed from your list.`
-                        })
-                      }}
-                    >
-                      <Trash2 className="size-4" />
+                        variant="ghost"
+                        size="icon"
+                        className="size-8 shrink-0"
+                        onClick={(e) => {
+                            e.stopPropagation();
+                            removeWord(keyword.word)
+                            toast({
+                                title: "Word Removed",
+                                description: `"${keyword.word}" has been removed from your list.`
+                            })
+                        }}
+                        >
+                        <Trash2 className="size-4" />
                     </Button>
-                  </div>
-                </AccordionTrigger>
+                </div>
                 <AccordionContent className='space-y-2'>
                   <p><strong className="font-semibold">Definition:</strong> {keyword.definition}</p>
                   <div>
