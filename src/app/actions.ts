@@ -2,8 +2,10 @@
 
 import { predictNextChapter } from '@/ai/flows/predict-next-chapter';
 import { summarizeStory } from '@/ai/flows/summarize-story';
+import { textToSpeech } from '@/ai/flows/text-to-speech';
 import type { PredictNextChapterInput, PredictNextChapterOutput } from '@/ai/flows/predict-next-chapter';
 import type { SummarizeStoryInput, SummarizeStoryOutput } from '@/ai/flows/summarize-story';
+import type { TextToSpeechInput, TextToSpeechOutput } from '@/ai/flows/text-to-speech';
 
 export async function predictNextChapterAction(
   input: PredictNextChapterInput
@@ -29,4 +31,16 @@ export async function summarizeStoryAction(
         console.error('Error in summarizeStoryAction:', error);
         throw new Error('Failed to get summary from AI.');
     }
+}
+
+export async function textToSpeechAction(
+  input: TextToSpeechInput
+): Promise<TextToSpeechOutput> {
+  try {
+    const output = await textToSpeech(input);
+    return output;
+  } catch (error) {
+    console.error('Error in textToSpeechAction:', error);
+    throw new Error('Failed to generate audio from AI.');
+  }
 }

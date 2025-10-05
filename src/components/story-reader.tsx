@@ -5,10 +5,11 @@ import { useState } from 'react';
 import Image from 'next/image';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Lightbulb } from 'lucide-react';
+import { Lightbulb, Volume2, Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
 import { useJournalStore } from '@/hooks/use-journal-store';
+import { textToSpeechAction } from '@/app/actions';
 
 interface StoryReaderProps {
   passage: Passage;
@@ -43,11 +44,41 @@ export default function StoryReader({ passage }: StoryReaderProps) {
   const { toast } = useToast();
   const addWord = useJournalStore((state) => state.addWord);
 
+  const [isGeneratingAudio, setIsGeneratingAudio] = useState(false);
+  const [audioUrl, setAudioUrl] = useState<string | null>(null);
+
   const activeQuestion = activeEvidenceQuestionIndex !== null ? passage.quests.evidence[activeEvidenceQuestionIndex] : null;
 
   const handleSentenceClick = (index: number) => {
     if (activeQuestion) {
       setSelectedSentenceIndex(index);
+    }
+  };
+
+  const handleReadAloud = async () => {
+    if (audioUrl) {
+      const audio = document.getElementById('passage-audio') as HTMLAudioElement;
+      if (audio) {
+        audio.play();
+      }
+      return;
+    }
+
+    setIsGeneratingAudio(true);
+    try {
+      const fullText = passage.content.join(' ');
+      const result = await textToSpeechAction({ text: fullText });
+      setAudioUrl(result.audio);
+      // The audio will auto-play once the state is set and the element is rendered.
+    } catch (error) {
+      console.error(error);
+      toast({
+        title: "Couldn't generate audio",
+        description: "There was a problem with the text-to-speech feature. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsGeneratingAudio(false);
     }
   };
 
@@ -129,6 +160,26 @@ export default function StoryReader({ passage }: StoryReaderProps) {
         )}
       </CardHeader>
       <CardContent className="space-y-6">
+        <div className="flex items-center justify-end">
+            <Button onClick={handleReadAloud} disabled={isGeneratingAudio} variant="outline">
+              {isGeneratingAudio ? (
+                <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+              ) : (
+                <Volume2 className="mr-2" />
+              )}
+              Read Aloud
+            </Button>
+        </div>
+
+        {audioUrl && (
+          <div className="mt-4">
+             <audio id="passage-audio" controls autoPlay className="w-full">
+              <source src={audioUrl} type="audio/wav" />
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+        )}
+
         <div className="prose prose-lg dark:prose-invert max-w-none text-foreground leading-relaxed">
           {passage.sentences.map((sentence, index) => (
             <span
