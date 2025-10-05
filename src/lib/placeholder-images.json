@@ -23,6 +23,108 @@
       "description": "A cartoon explorer avatar.",
       "imageUrl": "https://images.unsplash.com/photo-1750535135685-7d3322ba2e36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FydG9vbiUyMGF2YXRhcnxlbnwwfHx8fDE3NTk2MTM1ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "cartoon avatar"
+    },
+    {
+      "id": "da-vinci-1",
+      "description": "Drawing of the Vitruvian Man by Leonardo da Vinci.",
+      "imageUrl": "https://images.unsplash.com/photo-1587915571122-381673646738?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aXRydXZpYW4lMjBtYW58ZW58MHx8fHwxNzYwNDA4ODg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vitruvian man"
+    },
+    {
+      "id": "water-cycle-1",
+      "description": "Diagram showing the Earth's water cycle.",
+      "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXRlciUyMGN5Y2xlJTIwZGlhZ3JhbXxlbnwwfHx8fDE3NjA0MDkwMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water cycle diagram"
+    },
+    {
+      "id": "great-wall-1",
+      "description": "A view of the Great Wall of China snaking over mountains.",
+      "imageUrl": "https://images.unsplash.com/photo-1505994243393-e394875f2845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxHcmVhdCUyMFdhbGx8ZW58MHx8fHwxNzYwNDA5MDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "great wall"
+    },
+    {
+      "id": "mlk-1",
+      "description": "Portrait of Martin Luther King Jr. speaking.",
+      "imageUrl": "https://images.unsplash.com/photo-1588246399127-5f7c3245037d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxNYXJ0aW4lMjBMdXRoZXIlMjBLaW5nJTIwSnJ8ZW58MHx8fHwxNzYwNDA5MDcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Martin Luther King Jr"
+    },
+    {
+      "id": "solar-system-1",
+      "description": "A diagram of the planets in our solar system.",
+      "imageUrl": "https://images.unsplash.com/photo-1543722530-539c38178a73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xhciUyMHN5c3RlbSUyMHBsYW5ldHN8ZW58MHx8fHwxNzYwNDA5MTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "solar system planets"
+    },
+    {
+      "id": "cleopatra-1",
+      "description": "A bust of Cleopatra, queen of ancient Egypt.",
+      "imageUrl": "https://images.unsplash.com/photo-1615233902923-d6a42211a59b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmNpZW50JTIwRWd5cHQlMjBxdWVlbnxlbnwwfHx8fDE3NjA0MDkxNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient Egypt queen"
+    },
+    {
+      "id": "internet-1",
+      "description": "Abstract image of a global computer network.",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21wdXRlciUyMG5ldHdvcmt8ZW58MHx8fHwxNzYwNDA5MjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer network"
+    },
+    {
+      "id": "lion-mouse-1",
+      "description": "A lion looking down at a small mouse.",
+      "imageUrl": "https://images.unsplash.com/photo-1544979592-3b480c8f58a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaW9uJTIwbW91c2V8ZW58MHx8fHwxNzYwNDA5MjM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lion mouse"
+    },
+    {
+      "id": "einstein-1",
+      "description": "A portrait of Albert Einstein.",
+      "imageUrl": "https://images.unsplash.com/photo-1564149504815-d710155152a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxBbGJlcnQlMjBFaW5zdGVpbnxlbnwwfHx8fDE3NjA0MDkzNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Albert Einstein"
+    },
+    {
+      "id": "human-heart-1",
+      "description": "An anatomical illustration of the human heart.",
+      "imageUrl": "https://images.unsplash.com/photo-1584985398286-3538a0b9875f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmF0b21pY2FsJTIwaGVhcnR8ZW58MHx8fHwxNzYwNDA5Mzk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anatomical heart"
+    },
+    {
+      "id": "amelia-earhart-1",
+      "description": "Amelia Earhart standing in front of a vintage airplane.",
+      "imageUrl": "https://images.unsplash.com/photo-1582218942359-d871714a6012?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwYWlycGxhbmV8ZW58MHx8fHwxNzYwNDA5NDMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage airplane"
+    },
+    {
+      "id": "printing-press-1",
+      "description": "An old-fashioned printing press with movable type.",
+      "imageUrl": "https://images.unsplash.com/photo-1506785188383-c5b4b3b0f5e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHwcHJpbnRpbmclMjBwcmVzc3xlbnwwfHx8fDE3NjA0MDk0NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "printing press"
+    },
+    {
+      "id": "boy-cried-wolf-1",
+      "description": "A shepherd boy on a hill with his sheep.",
+      "imageUrl": "https://images.unsplash.com/photo-1511117961234-a8a5f82b79b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHwc2hlcGhlcmQlMjBib3l8ZW58MHx8fHwxNzYwNDA5NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shepherd boy"
+    },
+    {
+      "id": "jane-goodall-1",
+      "description": "A chimpanzee in the jungles of Africa.",
+      "imageUrl": "https://images.unsplash.com/photo-1591823998993-d27f837335d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGltcGFuemVlJTIwYWZyaWNhfGVufDB8fHx8MTc2MDQwOTU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chimpanzee africa"
+    },
+    {
+      "id": "dna-1",
+      "description": "A scientific visualization of a DNA double helix.",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkbmElMjBoZWxpeHxlbnwwfHx8fDE3NjA0MDk1Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dna helix"
+    },
+    {
+      "id": "galileo-1",
+      "description": "A person looking at stars through a telescope.",
+      "imageUrl": "https://images.unsplash.com/photo-1534971032120-a54b38378546?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWxlc2NvcGUlMjBzdGFyc3xlbnwwfHx8fDE3NjA0MDk2MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "telescope stars"
+    },
+    {
+      "id": "ancient-egypt-1",
+      "description": "The Great Pyramids of Giza at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1528993436368-ba994a509938?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZ3lwdGlhbiUyMHB5cmFtaWRzfGVufDB8fHx8MTc2MDQwOTY0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "egyptian pyramids"
     }
   ]
 }

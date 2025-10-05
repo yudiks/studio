@@ -4,6 +4,24 @@ import { PlaceHolderImages } from './placeholder-images';
 const marieCurieImage = PlaceHolderImages.find(img => img.id === 'marie-curie-1');
 const photosynthesisImage = PlaceHolderImages.find(img => img.id === 'photosynthesis-1');
 const tortoiseAndHareImage = PlaceHolderImages.find(img => img.id === 'tortoise-hare-1');
+const daVinciImage = PlaceHolderImages.find(img => img.id === 'da-vinci-1');
+const waterCycleImage = PlaceHolderImages.find(img => img.id === 'water-cycle-1');
+const greatWallImage = PlaceHolderImages.find(img => img.id === 'great-wall-1');
+const mlkImage = PlaceHolderImages.find(img => img.id === 'mlk-1');
+const solarSystemImage = PlaceHolderImages.find(img => img.id === 'solar-system-1');
+const cleopatraImage = PlaceHolderImages.find(img => img.id === 'cleopatra-1');
+const internetImage = PlaceHolderImages.find(img => img.id === 'internet-1');
+const lionMouseImage = PlaceHolderImages.find(img => img.id === 'lion-mouse-1');
+const einsteinImage = PlaceHolderImages.find(img => img.id === 'einstein-1');
+const humanHeartImage = PlaceHolderImages.find(img => img.id === 'human-heart-1');
+const ameliaEarhartImage = PlaceHolderImages.find(img => img.id === 'amelia-earhart-1');
+const printingPressImage = PlaceHolderImages.find(img => img.id === 'printing-press-1');
+const boyCriedWolfImage = PlaceHolderImages.find(img => img.id === 'boy-cried-wolf-1');
+const janeGoodallImage = PlaceHolderImages.find(img => img.id === 'jane-goodall-1');
+const dnaImage = PlaceHolderImages.find(img => img.id === 'dna-1');
+const galileoImage = PlaceHolderImages.find(img => img.id === 'galileo-1');
+const ancientEgyptImage = PlaceHolderImages.find(img => img.id === 'ancient-egypt-1');
+
 
 const marieCurieContent = [
   "Marie Curie, born Maria Skłodowska in Warsaw, Poland, in 1867, was a pioneering physicist and chemist whose work laid the foundation for our understanding of radioactivity. From a young age, she displayed a remarkable aptitude for science and learning, but opportunities for higher education for women in Poland were limited. Determined to pursue her passion, she moved to Paris, France, to study at the prestigious Sorbonne. There, she lived a frugal life, often surviving on little more than bread and tea, but her dedication never wavered. She earned degrees in both Physics and Mathematics, finishing at the top of her class.",
@@ -24,6 +42,109 @@ const tortoiseAndHareContent = [
   "So a course was fixed and a start was made. The Hare darted almost out of sight at once, but soon stopped and, to show his contempt for the Tortoise, lay down to have a nap. The Tortoise plodded on and plodded on, and when the Hare awoke from his nap, he saw the Tortoise just near the winning-post and could not run up in time to save the race. Then the Tortoise said: 'Slow but steady wins the race.'"
 ];
 const tortoiseAndHareSentences = tortoiseAndHareContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const daVinciContent = [
+    "Leonardo da Vinci, born in 1452 in Vinci, Italy, was the ultimate 'Renaissance man.' His genius was not limited to one field; he excelled as a painter, sculptor, architect, musician, scientist, inventor, and more. Though he is most famous for his iconic paintings like the 'Mona Lisa' and 'The Last Supper,' his scientific notebooks reveal a mind that was centuries ahead of its time. He was fascinated by the world around him and possessed an insatiable curiosity that drove him to study everything from human anatomy to the flight of birds.",
+    "As an artist, Leonardo pioneered techniques like sfumato, a soft blurring of edges that created incredibly lifelike and atmospheric scenes. His understanding of light, shadow, and human expression was unparalleled. As an inventor, his journals are filled with designs for flying machines, armored vehicles, and diving suits, concepts that would not become reality for hundreds of years. He dissected human bodies to understand their mechanics, creating detailed anatomical drawings that were astonishingly accurate. His work was a testament to the idea that art and science are not separate, but deeply intertwined, both seeking to understand the beauty and complexity of the universe.",
+];
+const daVinciSentences = daVinciContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const waterCycleContent = [
+    "The water cycle, also known as the hydrologic cycle, is the continuous movement of water on, above, and below the surface of the Earth. This cycle has been happening for billions of years and is essential for all life on our planet. It begins with evaporation, where the sun's heat turns water from oceans, lakes, and rivers into vapor, which rises into the atmosphere. Plants also release water vapor in a process called transpiration.",
+    "As this water vapor rises, it cools and condenses, forming clouds. When the water droplets in the clouds become too heavy, they fall back to Earth as precipitation, which can be rain, snow, sleet, or hail. This water then collects in rivers, lakes, and oceans, or soaks into the ground, becoming groundwater. From there, the cycle begins all over again. This constant recycling ensures that water is distributed all across the planet, sustaining ecosystems and civilizations.",
+];
+const waterCycleSentences = waterCycleContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const greatWallContent = [
+    "The Great Wall of China is not a single wall but a vast network of fortifications stretching over 13,000 miles. Built over centuries by various Chinese dynasties, its primary purpose was to protect the Chinese Empire from invasions by nomadic groups from the north. The most famous sections of the wall were built by the Ming Dynasty (1368–1644). Construction involved millions of soldiers, peasants, and prisoners, and it is considered one of the most impressive architectural feats in human history.",
+    "The wall was more than just a physical barrier. It featured watchtowers, barracks, and signaling stations, allowing for the rapid communication of enemy movements through smoke signals and flags. While it was not always successful in preventing invasions, the Great Wall served as a powerful symbol of Chinese strength and a psychological deterrent. Today, it stands as a UNESCO World Heritage site and a testament to the incredible perseverance and ingenuity of ancient China.",
+];
+const greatWallSentences = greatWallContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const mlkContent = [
+    "Martin Luther King Jr. was a Baptist minister and one of the most prominent leaders in the American civil rights movement from the mid-1950s until his assassination in 1968. Born in Atlanta, Georgia, King advanced civil rights through nonviolence and civil disobedience, inspired by his Christian beliefs and the nonviolent activism of Mahatma Gandhi. He led peaceful protests, marches, and boycotts to challenge racial segregation and discrimination.",
+    "His powerful speeches and writings moved a nation. King's 'I Have a Dream' speech, delivered during the 1963 March on Washington, is one of the most famous speeches in American history, calling for an end to racism and envisioning a society where people are judged not by the color of their skin, but by the content of their character. His leadership was instrumental in the passage of the Civil Rights Act of 1964 and the Voting Rights Act of 1965. In 1964, he was awarded the Nobel Peace Prize for his nonviolent struggle for civil rights. Martin Luther King Jr.'s legacy continues to inspire movements for freedom and equality around the world.",
+];
+const mlkSentences = mlkContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const solarSystemContent = [
+    "Our solar system is a vast and wondrous place, centered around our star, the Sun. It consists of eight planets, their moons, and countless smaller objects like asteroids, comets, and dwarf planets. The planets are divided into two groups: the inner, rocky planets (Mercury, Venus, Earth, and Mars) and the outer, gas giants (Jupiter, Saturn, Uranus, and Neptune). Each planet travels in its own orbit around the Sun, held in place by the Sun's immense gravitational pull.",
+    "The inner planets are smaller and composed mostly of rock and metal, with solid surfaces. Earth, our home, is unique for its abundant liquid water and life. The outer planets are enormous, composed mainly of hydrogen, helium, and other gases, and they lack a solid surface. Jupiter is the largest planet, so big that all the other planets in the solar system could fit inside it. Beyond Neptune lies the Kuiper Belt, a vast, icy region home to dwarf planets like Pluto. The solar system is a dynamic and complex system, a tiny part of the even larger Milky Way galaxy.",
+];
+const solarSystemSentences = solarSystemContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const cleopatraContent = [
+    "Cleopatra VII was the last active ruler of the Ptolemaic Kingdom of Egypt. Though she was of Greek descent, she embraced Egyptian culture and was the first Ptolemaic ruler to learn the Egyptian language. Known for her intelligence, charm, and political ambition, Cleopatra was a formidable leader who navigated a complex world of shifting alliances and Roman expansion.",
+    "She famously formed powerful alliances with two of Rome's most influential figures: Julius Caesar and later, Mark Antony. With Caesar, she solidified her grip on the Egyptian throne and had a son, Caesarion. After Caesar's assassination, she aligned with Mark Antony, both for political and personal reasons. Their partnership posed a significant challenge to Caesar's heir, Octavian. The conflict culminated in the naval Battle of Actium in 31 BCE, where the forces of Antony and Cleopatra were defeated. Rather than be captured and paraded in a Roman triumph, Cleopatra chose to end her own life, marking the end of the Ptolemaic dynasty and the beginning of Egypt's rule as a province of the Roman Empire.",
+];
+const cleopatraSentences = cleopatraContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const internetContent = [
+    "The internet is a global network of interconnected computers that allows us to share information and communicate with each other from anywhere with a connection. It began in the 1960s as a United States military project called ARPANET, which aimed to create a decentralized communication network that could withstand a nuclear attack. In the early days, it was used primarily by scientists and academics to share research.",
+    "The invention of the World Wide Web by Sir Tim Berners-Lee in 1989 and the creation of the first web browser in 1990 transformed the internet from a specialist tool into something accessible to the public. The web allowed users to navigate between pages of information using hyperlinks, making it user-friendly and paving the way for websites, email, and online commerce. Today, the internet has become an integral part of modern life, revolutionizing how we work, learn, shop, and connect with one another.",
+];
+const internetSentences = internetContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const lionMouseContent = [
+    "A mighty Lion was sleeping in his lair when a tiny Mouse, unexpectedly running about, scampered over his nose and woke him up. The Lion, angry at having his sleep disturbed, laid his great paw on the little creature and was about to crush him. The poor Mouse, terrified, begged the Lion to spare his life. 'Please let me go,' he squeaked, 'and one day I will surely repay you.' The Lion, amused at the idea that such a small creature could ever help him, laughed and let him go.",
+    "Not long after, the Lion was caught in a net laid by some hunters. He roared in anger and struggled to free himself, but his efforts only tightened the ropes. The little Mouse heard the Lion's roars, and running to the spot, he began to gnaw at the ropes with his sharp teeth. Soon, he had chewed through the main ropes, and the Lion was able to break free. 'You laughed at the thought of me ever being able to help you,' said the Mouse. 'But now you see that even a little mouse can help a great lion.' The moral of the story is that kindness is never wasted, and no act of it, however small, is ever in vain.",
+];
+const lionMouseSentences = lionMouseContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const einsteinContent = [
+    "Albert Einstein, born in Germany in 1879, is one of the most famous scientists in history. He is best known for his theory of relativity, which fundamentally changed our understanding of space, time, gravity, and the universe. His equation, E=mc², is the world's most famous equation and explains the relationship between energy and mass.",
+    "In 1905, often called his 'miracle year,' Einstein published four groundbreaking papers that would revolutionize physics. Besides the theory of special relativity, he explained the photoelectric effect, which describes how light can behave as both a wave and a particle. This work earned him the Nobel Prize in Physics in 1921. Einstein's work laid the foundation for modern physics and has had a profound impact on technology, including the development of nuclear energy and GPS.",
+];
+const einsteinSentences = einsteinContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const humanHeartContent = [
+    "The human heart is an incredible organ, a powerful muscle that works tirelessly to pump blood throughout the body. Located in the center of the chest, it's about the size of a fist. The heart has four chambers: two atria at the top and two ventricles at the bottom. These chambers work together as a two-part pump.",
+    "The right side of the heart receives deoxygenated blood from the body and pumps it to the lungs to pick up oxygen. The left side of the heart then receives this oxygen-rich blood from the lungs and pumps it out to the rest of the body. This continuous circuit, beating about 100,000 times a day, delivers the oxygen and nutrients that every cell in our body needs to survive. Valves between the chambers ensure that blood flows in only one direction, making the heart an incredibly efficient machine.",
+];
+const humanHeartSentences = humanHeartContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const ameliaEarhartContent = [
+    "Amelia Earhart was a pioneering American aviator who broke numerous records and captured the world's imagination with her courage and spirit of adventure. In 1932, she became the first woman to fly solo across the Atlantic Ocean, a feat that made her an international hero. She was not only a skilled pilot but also a powerful advocate for women's rights, encouraging women to pursue their dreams and break free from traditional roles.",
+    "In 1937, Earhart set out on her most ambitious flight: an attempt to circumnavigate the globe. She and her navigator, Fred Noonan, had completed over two-thirds of the journey when their plane mysteriously disappeared over the Pacific Ocean while en route to Howland Island. Despite an extensive search, no trace of them or their aircraft was ever found. Amelia Earhart's disappearance remains one of the greatest unsolved mysteries of the 20th century, but her legacy as a fearless trailblazer who inspired millions continues to endure.",
+];
+const ameliaEarhartSentences = ameliaEarhartContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const printingPressContent = [
+    "The invention of the printing press by Johannes Gutenberg around 1440 was a turning point in human history. Before the printing press, books were copied by hand, a slow and expensive process that made them rare and accessible only to the wealthy and the clergy. Gutenberg's invention, which used movable metal type, allowed for the mass production of books and other texts quickly and cheaply.",
+    "This innovation had a revolutionary impact on society. It fueled the Renaissance, the Reformation, and the Age of Enlightenment by allowing new ideas to spread rapidly across Europe and beyond. Literacy rates increased as books became more affordable and available to the general public. For the first time, people could access knowledge and form their own opinions without relying solely on religious or political authorities. The printing press democratized information and laid the groundwork for the modern world.",
+];
+const printingPressSentences = printingPressContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const boyCriedWolfContent = [
+    "There was once a young shepherd boy who tended his sheep at the foot of a mountain near a dark forest. It was a lonely job, and to liven things up, he would often play tricks. One day, he shouted, 'Wolf! Wolf!' The villagers heard his cries and rushed up the hill to help him, only to find him laughing at them. They were very angry and warned him not to cry 'wolf' when there was no wolf.",
+    "A few days later, the boy did the same thing again, and again the villagers were fooled. They were even angrier this time and told him they would not believe him again. Then, one evening, a real wolf came out of the forest and began to attack the sheep. The boy cried 'Wolf! Wolf!' as loudly as he could, but the villagers thought he was trying to trick them again and did not come to help. The wolf destroyed his entire flock. The moral of the story is that liars are not believed, even when they tell the truth.",
+];
+const boyCriedWolfSentences = boyCriedWolfContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const janeGoodallContent = [
+    "Dr. Jane Goodall is a world-renowned primatologist and anthropologist, famous for her groundbreaking 60-year study of wild chimpanzees in Gombe Stream National Park, Tanzania. Beginning her research in 1960, she immersed herself in their world, observing them with patience and empathy. At the time, it was unheard of for a young woman with no scientific degree to conduct such research, but her passion and determination won her the support of the famous paleoanthropologist Louis Leakey.",
+    "Goodall's discoveries transformed our understanding of primates and our own species. She was the first to observe chimpanzees making and using tools, a behavior previously thought to be exclusive to humans. She also documented their complex social structures, emotional lives, and even their capacity for warfare. Her work challenged the long-held belief that humans were completely separate and unique from the rest of the animal kingdom. Today, Dr. Goodall is a global icon for conservation, advocating for the protection of chimpanzees and their habitats through the Jane Goodall Institute and its Roots & Shoots program.",
+];
+const janeGoodallSentences = janeGoodallContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const dnaContent = [
+    "Deoxyribonucleic acid, or DNA, is the molecule that carries the genetic instructions for the development, functioning, growth, and reproduction of all known living organisms and many viruses. Often described as the 'blueprint of life,' DNA is a long molecule shaped like a twisted ladder, known as a double helix. The 'rungs' of this ladder are made of four chemical bases: adenine (A), guanine (G), cytosine (C), and thymine (T).",
+    "The specific sequence of these bases determines the instructions in a gene. 'A' always pairs with 'T', and 'C' always pairs with 'G'. This elegant structure allows DNA to replicate itself with remarkable accuracy, ensuring that genetic information is passed down from one generation to the next. The discovery of the double helix structure by James Watson and Francis Crick in 1953, based on the work of Rosalind Franklin and Maurice Wilkins, was a monumental achievement in biology and has paved the way for advances in medicine, genetics, and biotechnology.",
+];
+const dnaSentences = dnaContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const galileoContent = [
+    "Galileo Galilei (1564-1642) was an Italian astronomer, physicist, and engineer whose work was fundamental to the Scientific Revolution. He is often called the 'father of observational astronomy' because he was one of the first to use a telescope to study the heavens. His observations challenged the long-standing geocentric model, which placed the Earth at the center of the universe.",
+    "With his improved telescope, Galileo discovered the four largest moons of Jupiter (now called the Galilean moons), observed the phases of Venus, and studied the craters and mountains on the Moon. His findings provided strong evidence for the heliocentric model proposed by Nicolaus Copernicus, which correctly placed the Sun at the center of the solar system. This put him in direct conflict with the Catholic Church, and he was eventually tried by the Inquisition and placed under house arrest for the rest of his life. Despite this, Galileo's work laid the groundwork for Newton's laws of motion and forever changed our place in the cosmos.",
+];
+const galileoSentences = galileoContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+const ancientEgyptContent = [
+    "Ancient Egypt was one of the world's first great civilizations, flourishing for nearly 3,000 years along the fertile banks of the Nile River. The civilization is famous for its monumental architecture, including the Great Pyramids of Giza and the Sphinx, which were built as tombs for their powerful pharaohs. The Egyptians developed a complex society with a rich culture, a hierarchical government, and a polytheistic religion.",
+    "They were pioneers in many fields. They developed a form of writing called hieroglyphics, created a 365-day calendar, and made significant advances in medicine, mathematics, and engineering. Religion was central to their lives, and they believed in a detailed afterlife, which led to their elaborate mummification practices to preserve the body for the journey to the next world. The legacy of ancient Egypt continues to captivate and influence the world, a testament to its enduring power and sophistication.",
+];
+const ancientEgyptSentences = ancientEgyptContent.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
 
 export const passages: Passage[] = [
   {
@@ -185,5 +306,516 @@ export const passages: Passage[] = [
         },
       ]
     },
-  }
+  },
+  {
+    id: 'leonardo-da-vinci',
+    title: 'Leonardo da Vinci: The Renaissance Man',
+    category: 'Biography',
+    imageUrl: daVinciImage?.imageUrl || '',
+    imageHint: daVinciImage?.imageHint || 'vitruvian man',
+    content: daVinciContent,
+    sentences: daVinciSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "Which of these is NOT something Leonardo da Vinci was known for?", options: ["Painting", "Inventing", "Composing Music", "Sailing"], correctAnswer: "Sailing" },
+        { id: 'mc2', question: "What artistic technique was Leonardo known for pioneering?", options: ["Pointillism", "Cubism", "Sfumato", "Surrealism"], correctAnswer: "Sfumato" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Leonardo is born in Vinci, Italy.' },
+        { id: 'seq2', event: 'He becomes famous for paintings like the Mona Lisa.' },
+        { id: 'seq3', event: 'He fills journals with inventions and anatomical drawings.' },
+        { id: 'seq4', event: 'His work shows that art and science are connected.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Mona Lisa', item2: 'One of Leonardo\'s most famous paintings.' },
+        { id: 'match2', item1: 'Sfumato', item2: 'A painting technique of soft, blurred edges.' },
+        { id: 'match3', item1: 'Anatomy', item2: 'The study of the human body, which fascinated Leonardo.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that lists several of Leonardo's talents.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that mentions some of his futuristic inventions.", correctSentenceIndex: 6 },
+      ]
+    },
+  },
+  {
+    id: 'water-cycle',
+    title: 'The Earth\'s Water Cycle',
+    category: 'Science',
+    imageUrl: waterCycleImage?.imageUrl || '',
+    imageHint: waterCycleImage?.imageHint || 'water cycle diagram',
+    content: waterCycleContent,
+    sentences: waterCycleSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What is the process of the sun heating water and turning it into vapor?", options: ["Condensation", "Precipitation", "Evaporation", "Collection"], correctAnswer: "Evaporation" },
+        { id: 'mc2', question: "What are clouds formed from?", options: ["Cooled water vapor", "Sunlight", "Oxygen", "Groundwater"], correctAnswer: "Cooled water vapor" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'The sun heats water, causing evaporation.' },
+        { id: 'seq2', event: 'Water vapor rises and cools, forming clouds (condensation).' },
+        { id: 'seq3', event: 'Water falls back to Earth as precipitation.' },
+        { id: 'seq4', event: 'Water collects in oceans, lakes, and rivers.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Evaporation', item2: 'Water turning into vapor.' },
+        { id: 'match2', item1: 'Condensation', item2: 'Vapor turning into clouds.' },
+        { id: 'match3', item1: 'Precipitation', item2: 'Water falling from clouds (rain, snow).' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that defines the water cycle.", correctSentenceIndex: 0 },
+        { id: 'ev2', question: "Find the sentence that lists four types of precipitation.", correctSentenceIndex: 4 },
+      ]
+    },
+  },
+  {
+    id: 'great-wall-of-china',
+    title: 'The Great Wall of China',
+    category: 'History',
+    imageUrl: greatWallImage?.imageUrl || '',
+    imageHint: greatWallImage?.imageHint || 'great wall',
+    content: greatWallContent,
+    sentences: greatWallSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What was the main purpose of the Great Wall?", options: ["To keep animals in", "To serve as a road", "To protect against invasions", "For decoration"], correctAnswer: "To protect against invasions" },
+        { id: 'mc2', question: "Which dynasty built the most famous parts of the wall?", options: ["Han Dynasty", "Ming Dynasty", "Qin Dynasty", "Tang Dynasty"], correctAnswer: "Ming Dynasty" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Various Chinese dynasties build fortifications.' },
+        { id: 'seq2', event: 'The Ming Dynasty builds the most well-known sections.' },
+        { id: 'seq3', event: 'The wall is used for military defense and communication.' },
+        { id: 'seq4', event: 'The Great Wall becomes a UNESCO World Heritage site.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Ming Dynasty', item2: 'Built the most famous sections of the wall.' },
+        { id: 'match2', item1: 'Watchtowers', item2: 'Used for signaling and defense.' },
+        { id: 'match3', item1: 'Nomadic groups', item2: 'The primary invaders the wall was built to stop.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that explains the wall's main purpose.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that explains how soldiers communicated along the wall.", correctSentenceIndex: 4 },
+      ]
+    },
+  },
+  {
+    id: 'martin-luther-king-jr',
+    title: 'Martin Luther King Jr.',
+    category: 'Biography',
+    imageUrl: mlkImage?.imageUrl || '',
+    imageHint: mlkImage?.imageHint || 'Martin Luther King Jr',
+    content: mlkContent,
+    sentences: mlkSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What method did Martin Luther King Jr. advocate for?", options: ["Violence", "Nonviolence and civil disobedience", "Writing letters only", "Running for office"], correctAnswer: "Nonviolence and civil disobedience" },
+        { id: 'mc2', question: "What prestigious award did MLK Jr. receive in 1964?", options: ["Pulitzer Prize", "Grammy Award", "Nobel Peace Prize", "Presidential Medal of Freedom"], correctAnswer: "Nobel Peace Prize" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'King becomes a leader in the civil rights movement.' },
+        { id: 'seq2', event: 'He delivers his "I Have a Dream" speech.' },
+        { id: 'seq3', event: 'He is awarded the Nobel Peace Prize.' },
+        { id: 'seq4', event: 'His work helps lead to the Civil Rights and Voting Rights Acts.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'I Have a Dream', item2: 'King\'s most famous speech.' },
+        { id: 'match2', item1: 'Nonviolence', item2: 'The core principle of his activism.' },
+        { id: 'match3', item1: 'Civil Rights Act of 1964', item2: 'A landmark law his activism helped pass.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that mentions who inspired King's methods.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that states the main theme of his famous speech.", correctSentenceIndex: 3 },
+      ]
+    },
+  },
+  {
+    id: 'solar-system',
+    title: 'Our Solar System',
+    category: 'Science',
+    imageUrl: solarSystemImage?.imageUrl || '',
+    imageHint: solarSystemImage?.imageHint || 'solar system planets',
+    content: solarSystemContent,
+    sentences: solarSystemSentences,
+    quests: {
+        multipleChoice: [
+            { id: 'mc1', question: "Which of these is an outer, gas giant planet?", options: ["Mars", "Earth", "Jupiter", "Venus"], correctAnswer: "Jupiter" },
+            { id: 'mc2', question: "What holds the planets in orbit around the Sun?", options: ["Magnetic fields", "Their speed", "The Sun's gravity", "The Kuiper Belt"], correctAnswer: "The Sun's gravity" },
+        ],
+        sequencing: [
+            { id: 'seq1', event: 'Mercury' },
+            { id: 'seq2', event: 'Venus' },
+            { id: 'seq3', event: 'Earth' },
+            { id: 'seq4', event: 'Mars' },
+            { id: 'seq5', event: 'Jupiter' },
+        ],
+        matching: [
+            { id: 'match1', item1: 'Inner Planets', item2: 'Rocky and small (Mercury, Venus, Earth, Mars).' },
+            { id: 'match2', item1: 'Outer Planets', item2: 'Gas giants (Jupiter, Saturn, Uranus, Neptune).' },
+            { id: 'match3', item1: 'Kuiper Belt', item2: 'Icy region beyond Neptune containing dwarf planets.' },
+        ],
+        evidence: [
+            { id: 'ev1', question: "Find the sentence that lists the four inner planets.", correctSentenceIndex: 2 },
+            { id: 'ev2', question: "Find the sentence that explains why Earth is unique.", correctSentenceIndex: 5 },
+        ]
+    },
+  },
+  {
+    id: 'cleopatra',
+    title: 'Cleopatra: The Last Pharaoh',
+    category: 'Biography',
+    imageUrl: cleopatraImage?.imageUrl || '',
+    imageHint: cleopatraImage?.imageHint || 'ancient Egypt queen',
+    content: cleopatraContent,
+    sentences: cleopatraSentences,
+    quests: {
+        multipleChoice: [
+            { id: 'mc1', question: "Cleopatra was the last ruler of which dynasty?", options: ["Roman", "Ming", "Ptolemaic", "Tudor"], correctAnswer: "Ptolemaic" },
+            { id: 'mc2', question: "Which Roman leader did Cleopatra NOT form an alliance with?", options: ["Julius Caesar", "Mark Antony", "Octavian"], correctAnswer: "Octavian" },
+        ],
+        sequencing: [
+            { id: 'seq1', event: 'Cleopatra becomes queen of Egypt.' },
+            { id: 'seq2', event: 'She forms an alliance with Julius Caesar.' },
+            { id: 'seq3', event: 'She aligns with Mark Antony after Caesar\'s death.' },
+            { id: 'seq4', event: 'Her forces are defeated at the Battle of Actium.' },
+        ],
+        matching: [
+            { id: 'match1', item1: 'Julius Caesar', item2: 'Cleopatra\'s first powerful Roman ally.' },
+            { id: 'match2', item1: 'Mark Antony', item2: 'Cleopatra\'s second Roman ally and partner.' },
+            { id: 'match3', item1: 'Battle of Actium', item2: 'The decisive naval battle she lost.' },
+        ],
+        evidence: [
+            { id: 'ev1', question: "Find the sentence that states what was unique about her language skills.", correctSentenceIndex: 1 },
+            { id: 'ev2', question: "Find the sentence that explains what happened after the Battle of Actium.", correctSentenceIndex: 7 },
+        ]
+    },
+  },
+  {
+    id: 'how-the-internet-works',
+    title: 'How the Internet Works',
+    category: 'Technology',
+    imageUrl: internetImage?.imageUrl || '',
+    imageHint: internetImage?.imageHint || 'computer network',
+    content: internetContent,
+    sentences: internetSentences,
+    quests: {
+        multipleChoice: [
+            { id: 'mc1', question: "What was the internet originally called?", options: ["Webnet", "World Wide Web", "ARPANET", "Infonet"], correctAnswer: "ARPANET" },
+            { id: 'mc2', question: "Who is credited with inventing the World Wide Web?", options: ["The US Military", "Bill Gates", "Steve Jobs", "Sir Tim Berners-Lee"], correctAnswer: "Sir Tim Berners-Lee" },
+        ],
+        sequencing: [
+            { id: 'seq1', event: 'The US military creates ARPANET in the 1960s.' },
+            { id: 'seq2', event: 'Scientists and academics use it to share research.' },
+            { id: 'seq3', event: 'Sir Tim Berners-Lee invents the World Wide Web.' },
+            { id: 'seq4', event: 'The internet becomes a public and integral part of modern life.' },
+        ],
+        matching: [
+            { id: 'match1', item1: 'ARPANET', item2: 'The precursor to the modern internet.' },
+            { id: 'match2', item1: 'World Wide Web', item2: 'A system of interconnected pages and hyperlinks.' },
+            { id: 'match3', item1: 'Hyperlinks', item2: 'Allowed users to navigate between pages.' },
+        ],
+        evidence: [
+            { id: 'ev1', question: "Find the sentence that explains ARPANET's original purpose.", correctSentenceIndex: 1 },
+            { id: 'ev2', question: "Find the sentence that describes what the World Wide Web enabled users to do.", correctSentenceIndex: 4 },
+        ]
+    },
+  },
+  {
+    id: 'the-lion-and-the-mouse',
+    title: 'The Lion and the Mouse',
+    category: 'Fable',
+    imageUrl: lionMouseImage?.imageUrl || '',
+    imageHint: lionMouseImage?.imageHint || 'lion mouse',
+    content: lionMouseContent,
+    sentences: lionMouseSentences,
+    quests: {
+        multipleChoice: [
+            { id: 'mc1', question: "Why did the Lion originally let the Mouse go?", options: ["He was scared of the mouse", "He was amused and didn't think the mouse mattered", "The mouse bit him", "The hunters arrived"], correctAnswer: "He was amused and didn't think the mouse mattered" },
+            { id: 'mc2', question: "How did the Mouse help the Lion?", options: ["He roared for help", "He fought the hunters", "He gnawed through the ropes of the net", "He brought the lion food"], correctAnswer: "He gnawed through the ropes of the net" },
+        ],
+        sequencing: [
+            { id: 'seq1', event: 'A mouse accidentally wakes up a lion.' },
+            { id: 'seq2', event: 'The lion catches the mouse but decides to let it go.' },
+            { id: 'seq3', event: 'The lion gets caught in a hunter\'s net.' },
+            { id: 'seq4', event: 'The mouse frees the lion by chewing the ropes.' },
+        ],
+        matching: [
+            { id: 'match1', item1: 'Lion', item2: 'Powerful, but later becomes trapped.' },
+            { id: 'match2', item1: 'Mouse', item2: 'Small, but repays a kindness.' },
+            { id: 'match3', item1: 'Moral', item2: 'An act of kindness is never wasted.' },
+        ],
+        evidence: [
+            { id: 'ev1', question: "Find the sentence where the mouse makes a promise to the lion.", correctSentenceIndex: 2 },
+            { id: 'ev2', question: "Find the sentence that contains the moral of the story.", correctSentenceIndex: 8 },
+        ]
+    },
+  },
+  {
+    id: 'albert-einstein',
+    title: 'Albert Einstein: A Brief Bio',
+    category: 'Biography',
+    imageUrl: einsteinImage?.imageUrl || '',
+    imageHint: einsteinImage?.imageHint || 'Albert Einstein',
+    content: einsteinContent,
+    sentences: einsteinContent,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What is Einstein's most famous equation?", options: ["F=ma", "a²+b²=c²", "E=mc²", "H₂O"], correctAnswer: "E=mc²" },
+        { id: 'mc2', question: "For which discovery did Einstein win the Nobel Prize?", options: ["Theory of Relativity", "The Photoelectric Effect", "Black Holes", "E=mc²"], correctAnswer: "The Photoelectric Effect" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Einstein is born in Germany.' },
+        { id: 'seq2', event: 'He has a "miracle year" in 1905, publishing four major papers.' },
+        { id: 'seq3', event: 'He wins the Nobel Prize in Physics in 1921.' },
+        { id: 'seq4', event: 'His work lays the foundation for modern physics.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'E=mc²', item2: 'Equation showing the relationship between energy and mass.' },
+        { id: 'match2', item1: 'Theory of Relativity', item2: 'Changed understanding of space, time, and gravity.' },
+        { id: 'match3', item1: 'Photoelectric Effect', item2: 'The work that won him the Nobel Prize.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that mentions his most famous equation.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that names his 'miracle year'.", correctSentenceIndex: 2 },
+      ]
+    },
+  },
+  {
+    id: 'the-human-heart',
+    title: 'The Human Heart',
+    category: 'Science',
+    imageUrl: humanHeartImage?.imageUrl || '',
+    imageHint: humanHeartImage?.imageHint || 'anatomical heart',
+    content: humanHeartContent,
+    sentences: humanHeartSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "How many chambers does the human heart have?", options: ["One", "Two", "Four", "Six"], correctAnswer: "Four" },
+        { id: 'mc2', question: "What does the right side of the heart do?", options: ["Pumps oxygen-rich blood to the body", "Pumps deoxygenated blood to the lungs", "Receives blood from the lungs", "Creates new blood cells"], correctAnswer: "Pumps deoxygenated blood to the lungs" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'The right side of the heart receives deoxygenated blood from the body.' },
+        { id: 'seq2', event: 'It pumps this blood to the lungs to get oxygen.' },
+        { id: 'seq3', event: 'The left side of the heart receives oxygen-rich blood from the lungs.' },
+        { id: 'seq4', event: 'It pumps this blood out to the rest of the body.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Atria', item2: 'The two upper chambers of the heart.' },
+        { id: 'match2', item1: 'Ventricles', item2: 'The two lower, more powerful chambers.' },
+        { id: 'match3', item1: 'Valves', item2: 'Ensure blood flows in only one direction.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that names the four chambers.", correctSentenceIndex: 2 },
+        { id: 'ev2', question: "Find the sentence that explains what heart valves do.", correctSentenceIndex: 6 },
+      ]
+    },
+  },
+  {
+    id: 'amelia-earhart',
+    title: 'Amelia Earhart: Queen of the Air',
+    category: 'Biography',
+    imageUrl: ameliaEarhartImage?.imageUrl || '',
+    imageHint: ameliaEarhartImage?.imageHint || 'vintage airplane',
+    content: ameliaEarhartContent,
+    sentences: ameliaEarhartSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What was Amelia Earhart's most famous achievement in 1932?", options: ["Flying around the world", "First woman to fly solo across the Atlantic", "Inventing a new type of plane", "Becoming a senator"], correctAnswer: "First woman to fly solo across the Atlantic" },
+        { id: 'mc2', question: "What happened during her attempt to circumnavigate the globe?", options: ["She successfully completed the trip", "She ran out of fuel over Europe", "Her plane disappeared over the Pacific Ocean", "She decided to stop in Australia"], correctAnswer: "Her plane disappeared over the Pacific Ocean" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Amelia becomes the first woman to fly solo across the Atlantic.' },
+        { id: 'seq2', event: 'She becomes an international hero and advocate for women.' },
+        { id: 'seq3', event: 'She attempts to fly around the world in 1937.' },
+        { id: 'seq4', event: 'Her plane disappears over the Pacific Ocean.' },
+      ],
+      matching: [
+        { id: 'match1', item1: '1932', item2: 'Year she flew solo across the Atlantic.' },
+        { id: 'match2', item1: 'Fred Noonan', item2: 'Her navigator on the final flight.' },
+        { id: 'match3', item1: 'Howland Island', item2: 'Her intended destination when she disappeared.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that describes her famous 1932 flight.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that names her navigator.", correctSentenceIndex: 3 },
+      ]
+    },
+  },
+  {
+    id: 'printing-press',
+    title: 'The Printing Press Revolution',
+    category: 'History',
+    imageUrl: printingPressImage?.imageUrl || '',
+    imageHint: printingPressImage?.imageHint || 'printing press',
+    content: printingPressContent,
+    sentences: printingPressSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "Who invented the printing press with movable type?", options: ["Leonardo da Vinci", "Galileo Galilei", "Johannes Gutenberg", "Martin Luther"], correctAnswer: "Johannes Gutenberg" },
+        { id: 'mc2', question: "What was the main impact of the printing press?", options: ["It made books more expensive", "It decreased literacy", "It allowed ideas to spread rapidly and democratized knowledge", "It was only used by the church"], correctAnswer: "It allowed ideas to spread rapidly and democratized knowledge" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Books are slowly and expensively copied by hand.' },
+        { id: 'seq2', event: 'Johannes Gutenberg invents the movable-type printing press around 1440.' },
+        { id: 'seq3', event: 'Books become cheaper and are mass-produced.' },
+        { id: 'seq4', event: 'Literacy increases and new ideas spread, fueling the Renaissance.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Johannes Gutenberg', item2: 'Inventor of the movable-type printing press.' },
+        { id: 'match2', item1: 'Movable Type', item2: 'The key innovation that allowed for mass printing.' },
+        { id: 'match3', item1: 'Literacy', item2: 'The ability to read, which increased dramatically.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that explains how books were made before the printing press.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that lists major historical movements fueled by the press.", correctSentenceIndex: 4 },
+      ]
+    },
+  },
+  {
+    id: 'the-boy-who-cried-wolf',
+    title: 'The Boy Who Cried Wolf',
+    category: 'Fable',
+    imageUrl: boyCriedWolfImage?.imageUrl || '',
+    imageHint: boyCriedWolfImage?.imageHint || 'shepherd boy',
+    content: boyCriedWolfContent,
+    sentences: boyCriedWolfSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "Why did the boy first shout 'Wolf!'?", options: ["He was scared", "He was lonely and wanted attention", "He saw a wolf", "The villagers told him to"], correctAnswer: "He was lonely and wanted attention" },
+        { id: 'mc2', question: "Why didn't the villagers come when the real wolf appeared?", options: ["They were asleep", "They didn't hear him", "They thought he was lying again", "They were afraid of the wolf"], correctAnswer: "They thought he was lying again" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'A shepherd boy gets bored watching his sheep.' },
+        { id: 'seq2', event: 'He falsely shouts "Wolf!" to trick the villagers.' },
+        { id: 'seq3', event: 'A real wolf appears and attacks the sheep.' },
+        { id: 'seq4', event: 'The boy cries for help, but no one believes him.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Shepherd Boy', item2: 'Played tricks and was not believed.' },
+        { id: 'match2', item1: 'Villagers', item2: 'Were fooled twice and then ignored the boy.' },
+        { id: 'match3', item1: 'Moral', item2: 'Liars are not believed, even when telling the truth.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that explains why the villagers were angry the first time.", correctSentenceIndex: 2 },
+        { id: 'ev2', question: "Find the sentence that states the moral of the story.", correctSentenceIndex: 7 },
+      ]
+    },
+  },
+  {
+    id: 'jane-goodall',
+    title: 'Jane Goodall and the Chimpanzees',
+    category: 'Biography',
+    imageUrl: janeGoodallImage?.imageUrl || '',
+    imageHint: janeGoodallImage?.imageHint || 'chimpanzee africa',
+    content: janeGoodallContent,
+    sentences: janeGoodallSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "Where did Jane Goodall conduct her famous chimpanzee research?", options: ["The Amazon Rainforest", "Gombe Stream National Park, Tanzania", "The forests of India", "Madagascar"], correctAnswer: "Gombe Stream National Park, Tanzania" },
+        { id: 'mc2', question: "What groundbreaking behavior did she first observe in chimpanzees?", options: ["Using language", "Farming", "Making and using tools", "Building houses"], correctAnswer: "Making and using tools" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Jane Goodall begins her research in Gombe in 1960.' },
+        { id: 'seq2', event: 'She gains the trust of the wild chimpanzees.' },
+        { id: 'seq3', event: 'She observes chimpanzees making and using tools.' },
+        { id: 'seq4', event: 'She becomes a global advocate for conservation.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Gombe', item2: 'The national park where she conducted her research.' },
+        { id: 'match2', item1: 'Tool Use', item2: 'A key discovery that challenged beliefs about human uniqueness.' },
+        { id: 'match3', item1: 'Roots & Shoots', item2: 'Her program to empower young people to help the environment.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that states who sponsored her initial research.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that lists some of her key observations about chimp society.", correctSentenceIndex: 4 },
+      ]
+    },
+  },
+  {
+    id: 'what-is-dna',
+    title: 'What is DNA?',
+    category: 'Science',
+    imageUrl: dnaImage?.imageUrl || '',
+    imageHint: dnaImage?.imageHint || 'dna helix',
+    content: dnaContent,
+    sentences: dnaSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What is the shape of a DNA molecule called?", options: ["A single line", "A circle", "A double helix", "A pyramid"], correctAnswer: "A double helix" },
+        { id: 'mc2', question: "Which base does Adenine (A) always pair with?", options: ["Guanine (G)", "Cytosine (C)", "Thymine (T)", "Adenine (A)"], correctAnswer: "Thymine (T)" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'DNA exists as a double helix in the cell.' },
+        { id: 'seq2', event: 'The sequence of four bases (A, T, C, G) holds genetic instructions.' },
+        { id: 'seq3', event: 'The structure allows DNA to replicate itself accurately.' },
+        { id: 'seq4', event: 'Genetic information is passed to the next generation.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Double Helix', item2: 'The "twisted ladder" shape of DNA.' },
+        { id: 'match2', item1: 'A, T, C, G', item2: 'The four chemical bases that make up the "rungs".' },
+        { id: 'match3', item1: 'Watson and Crick', item2: 'Scientists credited with discovering the DNA structure.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that uses an analogy to describe DNA's shape.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that names the four scientists involved in the discovery.", correctSentenceIndex: 6 },
+      ]
+    },
+  },
+  {
+    id: 'galileo-galilei',
+    title: 'Galileo Galilei and the Telescope',
+    category: 'Biography',
+    imageUrl: galileoImage?.imageUrl || '',
+    imageHint: galileoImage?.imageHint || 'telescope stars',
+    content: galileoContent,
+    sentences: galileoSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What model of the universe did Galileo's observations support?", options: ["Geocentric (Earth-centered)", "Heliocentric (Sun-centered)", "Lunacentric (Moon-centered)", "Acentric (No center)"], correctAnswer: "Heliocentric (Sun-centered)" },
+        { id: 'mc2', question: "Which of these was NOT one of Galileo's discoveries?", options: ["Moons of Jupiter", "Phases of Venus", "Craters on the Moon", "Rings of Saturn"], correctAnswer: "Rings of Saturn" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Galileo improves the telescope and points it to the sky.' },
+        { id: 'seq2', event: 'He discovers Jupiter\'s moons and Venus\'s phases.' },
+        { id: 'seq3', event: 'His findings support the Sun-centered model.' },
+        { id: 'seq4', event: 'He is tried by the Inquisition and placed under house arrest.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Heliocentric Model', item2: 'The Sun-centered model of the solar system.' },
+        { id: 'match2', item1: 'Geocentric Model', item2: 'The Earth-centered model of the universe.' },
+        { id: 'match3', item1: 'Inquisition', item2: 'The Church body that tried Galileo for heresy.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that calls him the 'father of observational astronomy'.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that explains the consequence of his conflict with the Church.", correctSentenceIndex: 6 },
+      ]
+    },
+  },
+  {
+    id: 'ancient-egypt',
+    title: 'The World of Ancient Egypt',
+    category: 'History',
+    imageUrl: ancientEgyptImage?.imageUrl || '',
+    imageHint: ancientEgyptImage?.imageHint || 'egyptian pyramids',
+    content: ancientEgyptContent,
+    sentences: ancientEgyptSentences,
+    quests: {
+      multipleChoice: [
+        { id: 'mc1', question: "What was the primary purpose of the Great Pyramids?", options: ["Palaces for pharaohs", "Temples for worship", "Tombs for pharaohs", "Grain storage"], correctAnswer: "Tombs for pharaohs" },
+        { id: 'mc2', question: "What was the Egyptian form of writing called?", options: ["Cuneiform", "Alphabet", "Sanskrit", "Hieroglyphics"], correctAnswer: "Hieroglyphics" },
+      ],
+      sequencing: [
+        { id: 'seq1', event: 'Civilization flourishes along the Nile River.' },
+        { id: 'seq2', event: 'Pharaohs rule and build great pyramids as their tombs.' },
+        { id: 'seq3', event: 'Egyptians develop hieroglyphics and a 365-day calendar.' },
+        { id: 'seq4', event: 'The practice of mummification is used to preserve bodies for the afterlife.' },
+      ],
+      matching: [
+        { id: 'match1', item1: 'Pharaoh', item2: 'The powerful rulers of ancient Egypt.' },
+        { id: 'match2', item1: 'Hieroglyphics', item2: 'The ancient Egyptian writing system.' },
+        { id: 'match3', item1: 'Mummification', item2: 'The process of preserving a body for the afterlife.' },
+      ],
+      evidence: [
+        { id: 'ev1', question: "Find the sentence that names the famous monuments at Giza.", correctSentenceIndex: 1 },
+        { id: 'ev2', question: "Find the sentence that explains why Egyptians practiced mummification.", correctSentenceIndex: 5 },
+      ]
+    },
+  },
 ];
