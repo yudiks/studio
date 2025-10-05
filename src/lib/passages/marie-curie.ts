@@ -1,0 +1,112 @@
+import type { Passage } from '@/types';
+import { PlaceHolderImages } from '../placeholder-images';
+
+const marieCurieImage = PlaceHolderImages.find(img => img.id === 'marie-curie-1');
+
+const content = [
+  "Marie Curie, born Maria Skłodowska in Warsaw, Poland, in 1867, was a pioneering physicist and chemist whose work laid the foundation for our understanding of radioactivity. From a young age, she displayed a remarkable aptitude for science and learning, but opportunities for higher education for women in Poland were limited. Determined to pursue her passion, she moved to Paris, France, to study at the prestigious Sorbonne. There, she lived a frugal life, often surviving on little more than bread and tea, but her dedication never wavered. She earned degrees in both Physics and Mathematics, finishing at the top of her class.",
+  "In Paris, she met Pierre Curie, a fellow scientist who would become her husband and research partner. Together, they embarked on groundbreaking research into the mysterious rays emitted by uranium, a phenomenon Marie would later name 'radioactivity.' Working in a poorly equipped shed that was little more than a shack, they conducted countless experiments. Their persistence led to the discovery of two new elements in 1898: polonium, which Marie named after her native Poland, and radium. For this work, Marie and Pierre Curie, along with Henri Becquerel, were awarded the Nobel Prize in Physics in 1903, making Marie the first woman to win a Nobel Prize.",
+  "Tragedy struck in 1906 when Pierre was killed in a street accident. Despite her immense grief, Marie continued their work with extraordinary resolve. She took over his professorship at the Sorbonne, becoming the first female professor at the university. In 1911, her continued research earned her a second Nobel Prize, this time in Chemistry, for her work in isolating pure radium. This made her the only person to ever win the Nobel Prize in two different scientific fields. During World War I, she developed mobile X-ray units, known as 'petites Curies,' to help diagnose injuries in wounded soldiers on the battlefield, saving countless lives. Marie Curie's legacy is one of relentless curiosity, perseverance against adversity, and a profound belief in the power of science to help humanity."
+];
+
+const sentences = content.join(' ').match( /[^.?!]+[.?!]+/g ) || [];
+
+export const marieCurie: Passage = {
+  id: 'marie-curie-biography',
+  title: 'Marie Curie: A Life of Discovery',
+  category: 'Biography',
+  imageUrl: marieCurieImage?.imageUrl || '',
+  imageHint: marieCurieImage?.imageHint || 'female scientist',
+  content,
+  sentences,
+  keywords: [
+    { word: 'pioneering', definition: 'Involving new ideas or methods.', synonyms: ['trailblazing', 'innovative', 'groundbreaking'], color: 'blue' },
+    { word: 'aptitude', definition: 'A natural ability to do something.', synonyms: ['talent', 'flair', 'gift'], color: 'green' },
+    { word: 'prestigious', definition: 'Inspiring respect and admiration; having high status.', synonyms: ['reputable', 'distinguished', 'esteemed'], color: 'purple' },
+    { word: 'frugal', definition: 'Simple and plain and costing little.', synonyms: ['thrifty', 'economical', 'sparing'], color: 'blue' },
+    { word: 'dedication', definition: 'The quality of being committed to a task or purpose.', synonyms: ['commitment', 'devotion', 'diligence'], color: 'green' },
+    { word: 'phenomenon', definition: 'A fact or situation that is observed to exist or happen.', synonyms: ['occurrence', 'event', 'happening'], color: 'purple' },
+    { word: 'persistence', definition: 'Continuing firmly in a course of action in spite of difficulty.', synonyms: ['tenacity', 'determination', 'resolve'], color: 'blue' },
+    { word: 'resolve', definition: 'Firm determination to do something.', synonyms: ['determination', 'purposefulness', 'firmness'], color: 'green' },
+    { word: 'legacy', definition: 'Something left or handed down by a predecessor.', synonyms: ['inheritance', 'heritage', 'bequest'], color: 'purple' },
+    { word: 'perseverance', definition: 'Persistence in doing something despite difficulty or delay in achieving success.', synonyms: ['tenacity', 'determination', 'endurance'], color: 'blue' },
+    { word: 'adversity', definition: 'Difficulties; misfortune.', synonyms: ['hardship', 'trouble', 'misfortune'], color: 'green' },
+    { word: 'profound', definition: 'Very great or intense.', synonyms: ['deep', 'intense', 'keen'], color: 'purple' },
+  ],
+  quests: {
+    multipleChoice: [
+      {
+        id: 'mc1',
+        question: 'In which two fields did Marie Curie win Nobel Prizes?',
+        options: ['Physics and Medicine', 'Chemistry and Literature', 'Physics and Chemistry', 'Medicine and Peace'],
+        correctAnswer: 'Physics and Chemistry',
+      },
+      {
+        id: 'mc2',
+        question: 'What did Marie Curie name the first element she discovered?',
+        options: ['Radium', 'Curium', 'Francium', 'Polonium'],
+        correctAnswer: 'Polonium',
+      },
+      {
+          id: 'mc3',
+          question: "What were the 'petites Curies'?",
+          options: ["Small research laboratories", "Marie Curie's daughters", "Mobile X-ray units for soldiers", "A type of glowing flower"],
+          correctAnswer: "Mobile X-ray units for soldiers",
+      },
+      {
+        id: 'mc4',
+        question: 'Where was Marie Curie born?',
+        options: ['Paris, France', 'Warsaw, Poland', 'Berlin, Germany', 'London, England'],
+        correctAnswer: 'Warsaw, Poland',
+      },
+      {
+        id: 'mc5',
+        question: 'What does the term "radioactivity" describe?',
+        options: ['The study of radios', 'Mysterious rays emitted by uranium', 'A type of chemical reaction', 'The color of radium'],
+        correctAnswer: 'Mysterious rays emitted by uranium',
+      },
+      {
+        id: 'mc6',
+        question: 'Who was Pierre Curie?',
+        options: ['Her brother', 'Her professor', 'Her husband and research partner', 'Her assistant'],
+        correctAnswer: 'Her husband and research partner',
+      },
+    ],
+    sequencing: [
+      { id: 'seq1', event: 'Marie Curie moves to Paris to study at the Sorbonne.' },
+      { id: 'seq2', event: 'Marie and Pierre Curie discover the elements polonium and radium.' },
+      { id: 'seq3', event: 'Marie becomes the first woman to win a Nobel Prize.' },
+      { id: 'seq4', event: 'Marie Curie wins her second Nobel Prize, this time in Chemistry.' },
+      { id: 'seq5', event: 'She develops mobile X-ray units during World War I.' },
+    ],
+    matching: [
+      { id: 'match1', item1: 'Sorbonne', item2: 'The university in Paris where Marie Curie studied and taught.' },
+      { id: 'match2', item1: 'Radioactivity', item2: 'The term Marie Curie coined for the rays emitted by uranium.' },
+      { id: 'match3', item1: 'Polonium', item2: 'The element Marie named after her home country of Poland.' },
+      { id: 'match4', item1: 'Petites Curies', item2: 'Mobile X-ray units used to help soldiers in WWI.' },
+    ],
+    evidence: [
+      {
+        id: 'ev1',
+        question: "Find the sentence that lists the two degrees Marie Curie earned.",
+        correctSentenceIndex: 4,
+      },
+      {
+        id: 'ev2',
+        question: "Find the sentence that states who won the 1903 Nobel Prize in Physics.",
+        correctSentenceIndex: 9,
+      },
+    ],
+    fillInTheBlank: [
+      { id: 'fib1', question: "Marie Curie was a pioneering physicist and ______.", correctAnswer: 'chemist' },
+      { id: 'fib2', question: "She moved to Paris to study at the ______.", correctAnswer: 'Sorbonne' },
+      { id: 'fib3', question: "The two new elements they discovered were polonium and ______.", correctAnswer: 'radium' },
+      { id: 'fib4', question: "She became the first female ______ at the Sorbonne.", correctAnswer: 'professor' },
+      { id: 'fib5', question: "Her legacy is one of relentless curiosity and ______ against adversity.", correctAnswer: 'perseverance' },
+    ],
+    shortAnswer: [
+      { id: 'sa1', question: 'Why was it difficult for Marie Curie to get a higher education in Poland?' },
+      { id: 'sa2', question: 'How did Marie Curie help during World War I?' },
+    ]
+  },
+};
