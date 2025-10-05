@@ -155,6 +155,20 @@ export const passages: Passage[] = [
     imageHint: marieCurieImage?.imageHint || 'female scientist',
     content: marieCurieContent,
     sentences: marieCurieSentences,
+    keywords: [
+      { word: 'pioneering', definition: 'Involving new ideas or methods.', synonyms: ['trailblazing', 'innovative', 'groundbreaking'], color: 'blue' },
+      { word: 'aptitude', definition: 'A natural ability to do something.', synonyms: ['talent', 'flair', 'gift'], color: 'green' },
+      { word: 'prestigious', definition: 'Inspiring respect and admiration; having high status.', synonyms: ['reputable', 'distinguished', 'esteemed'], color: 'purple' },
+      { word: 'frugal', definition: 'Simple and plain and costing little.', synonyms: ['thrifty', 'economical', 'sparing'], color: 'blue' },
+      { word: 'dedication', definition: 'The quality of being committed to a task or purpose.', synonyms: ['commitment', 'devotion', 'diligence'], color: 'green' },
+      { word: 'phenomenon', definition: 'A fact or situation that is observed to exist or happen.', synonyms: ['occurrence', 'event', 'happening'], color: 'purple' },
+      { word: 'persistence', definition: 'Continuing firmly in a course of action in spite of difficulty.', synonyms: ['tenacity', 'determination', 'resolve'], color: 'blue' },
+      { word: 'resolve', definition: 'Firm determination to do something.', synonyms: ['determination', 'purposefulness', 'firmness'], color: 'green' },
+      { word: 'legacy', definition: 'Something left or handed down by a predecessor.', synonyms: ['inheritance', 'heritage', 'bequest'], color: 'purple' },
+      { word: 'perseverance', definition: 'Persistence in doing something despite difficulty or delay in achieving success.', synonyms: ['tenacity', 'determination', 'endurance'], color: 'blue' },
+      { word: 'adversity', definition: 'Difficulties; misfortune.', synonyms: ['hardship', 'trouble', 'misfortune'], color: 'green' },
+      { word: 'profound', definition: 'Very great or intense.', synonyms: ['deep', 'intense', 'keen'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         {
@@ -211,6 +225,17 @@ export const passages: Passage[] = [
     imageHint: photosynthesisImage?.imageHint || 'sunlight through leaves',
     content: photosynthesisContent,
     sentences: photosynthesisSentences,
+    keywords: [
+      { word: 'remarkable', definition: 'Worthy of attention; striking.', synonyms: ['extraordinary', 'amazing', 'notable'], color: 'blue' },
+      { word: 'vital', definition: 'Absolutely necessary or important; essential.', synonyms: ['essential', 'critical', 'crucial'], color: 'green' },
+      { word: 'foundation', definition: 'The basis or groundwork of anything.', synonyms: ['base', 'groundwork', 'cornerstone'], color: 'purple' },
+      { word: 'pigment', definition: 'The natural coloring matter of animal or plant tissue.', synonyms: ['color', 'tint', 'hue'], color: 'blue' },
+      { word: 'characteristic', definition: 'A feature or quality belonging typically to a person, place, or thing.', synonyms: ['typical', 'distinctive', 'particular'], color: 'green' },
+      { word: 'byproduct', definition: 'An incidental or secondary product made in the manufacture or synthesis of something else.', synonyms: ['side effect', 'offshoot', 'spin-off'], color: 'purple' },
+      { word: 'ecosystems', definition: 'A biological community of interacting organisms and their physical environment.', synonyms: ['community', 'environment', 'habitat'], color: 'blue' },
+      { word: 'interconnected', definition: 'Having all constituent parts linked or connected.', synonyms: ['linked', 'related', 'associated'], color: 'green' },
+      { word: 'replenishes', definition: 'Fills (something) up again.', synonyms: ['refills', 'restores', 'restocks'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         {
@@ -267,6 +292,11 @@ export const passages: Passage[] = [
     imageHint: tortoiseAndHareImage?.imageHint || 'tortoise racing',
     content: tortoiseAndHareContent,
     sentences: tortoiseAndHareSentences,
+    keywords: [
+      { word: 'boasting', definition: 'Talking with excessive pride and self-satisfaction about one\'s achievements, possessions, or abilities.', synonyms: ['bragging', 'crowing', 'showing off'], color: 'blue' },
+      { word: 'contempt', definition: 'The feeling that a person or a thing is beneath consideration, worthless, or deserving scorn.', synonyms: ['disrespect', 'disdain', 'scorn'], color: 'green' },
+      { word: 'plodded', definition: 'Walked doggedly and slowly with heavy steps.', synonyms: ['trudged', 'slogged', 'trekked'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         {
@@ -315,6 +345,15 @@ export const passages: Passage[] = [
     imageHint: daVinciImage?.imageHint || 'vitruvian man',
     content: daVinciContent,
     sentences: daVinciSentences,
+    keywords: [
+      { word: 'Renaissance', definition: 'A period of great cultural change and artistic activity in Europe that began in the 14th century.', synonyms: ['rebirth', 'revival', 'resurgence'], color: 'blue' },
+      { word: 'iconic', definition: 'Relating to or of the nature of an icon; widely recognized and well-established.', synonyms: ['famous', 'legendary', 'emblematic'], color: 'green' },
+      { word: 'insatiable', definition: 'Impossible to satisfy.', synonyms: ['unquenchable', 'voracious', 'unappeasable'], color: 'purple' },
+      { word: 'pioneered', definition: 'Developed or was the first to use or apply (a new method, area of knowledge, or activity).', synonyms: ['developed', 'introduced', 'launched'], color: 'blue' },
+      { word: 'atmospheric', definition: 'Creating a distinctive mood, typically of romance, mystery, or nostalgia.', synonyms: ['moody', 'evocative', 'emotive'], color: 'green' },
+      { word: 'unparalleled', definition: 'Having no equal; exceptional.', synonyms: ['matchless', 'unequaled', 'incomparable'], color: 'purple' },
+      { word: 'intertwined', definition: 'Twisted or twisted together.', synonyms: ['interwoven', 'linked', 'connected'], color: 'blue' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "Which of these is NOT something Leonardo da Vinci was known for?", options: ["Painting", "Inventing", "Composing Music", "Sailing"], correctAnswer: "Sailing" },
@@ -345,6 +384,15 @@ export const passages: Passage[] = [
     imageHint: waterCycleImage?.imageHint || 'water cycle diagram',
     content: waterCycleContent,
     sentences: waterCycleSentences,
+    keywords: [
+      { word: 'continuous', definition: 'Forming an unbroken whole; without interruption.', synonyms: ['unbroken', 'uninterrupted', 'nonstop'], color: 'blue' },
+      { word: 'essential', definition: 'Absolutely necessary; extremely important.', synonyms: ['vital', 'crucial', 'indispensable'], color: 'green' },
+      { word: 'evaporation', definition: 'The process of turning from liquid into vapor.', synonyms: ['vaporization', 'drying', 'desiccation'], color: 'purple' },
+      { word: 'transpiration', definition: 'The process where plants absorb water through the roots and then give off water vapor through pores in their leaves.', synonyms: ['sweating', 'perspiration', 'exhalation'], color: 'blue' },
+      { word: 'condenses', definition: 'Changes from a gas or vapor to a liquid.', synonyms: ['liquefies', 'precipitates', 'thickens'], color: 'green' },
+      { word: 'precipitation', definition: 'Rain, snow, sleet, or hail that falls to or condenses on the ground.', synonyms: ['rainfall', 'downpour', 'snowfall'], color: 'purple' },
+      { word: 'sustaining', definition: 'Strengthening or supporting physically or mentally.', synonyms: ['maintaining', 'supporting', 'nourishing'], color: 'blue' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What is the process of the sun heating water and turning it into vapor?", options: ["Condensation", "Precipitation", "Evaporation", "Collection"], correctAnswer: "Evaporation" },
@@ -375,6 +423,14 @@ export const passages: Passage[] = [
     imageHint: greatWallImage?.imageHint || 'great wall',
     content: greatWallContent,
     sentences: greatWallSentences,
+    keywords: [
+      { word: 'fortifications', definition: 'A defensive wall or other reinforcement built to strengthen a place against attack.', synonyms: ['defenses', 'ramparts', 'bulwarks'], color: 'blue' },
+      { word: 'dynasties', definition: 'A line of hereditary rulers of a country.', synonyms: ['empires', 'regimes', 'houses'], color: 'green' },
+      { word: 'nomadic', definition: 'Living the life of a nomad; wandering.', synonyms: ['roving', 'migratory', 'wandering'], color: 'purple' },
+      { word: 'architectural', definition: 'Relating to the art or practice of designing and constructing buildings.', synonyms: ['structural', 'constructional', 'design'], color: 'blue' },
+      { word: 'deterrent', definition: 'A thing that discourages or is intended to discourage someone from doing something.', synonyms: ['disincentive', 'discouragement', 'hindrance'], color: 'green' },
+      { word: 'ingenuity', definition: 'The quality of being clever, original, and inventive.', synonyms: ['creativity', 'inventiveness', 'cleverness'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What was the main purpose of the Great Wall?", options: ["To keep animals in", "To serve as a road", "To protect against invasions", "For decoration"], correctAnswer: "To protect against invasions" },
@@ -405,6 +461,14 @@ export const passages: Passage[] = [
     imageHint: mlkImage?.imageHint || 'Martin Luther King Jr',
     content: mlkContent,
     sentences: mlkSentences,
+    keywords: [
+      { word: 'prominent', definition: 'Important; famous.', synonyms: ['leading', 'eminent', 'distinguished'], color: 'blue' },
+      { word: 'nonviolence', definition: 'The use of peaceful means, not force, to bring about political or social change.', synonyms: ['pacifism', 'peaceful resistance'], color: 'green' },
+      { word: 'civil disobedience', definition: 'The refusal to comply with certain laws or to pay taxes and fines, as a peaceful form of political protest.', synonyms: ['passive resistance', 'protest'], color: 'purple' },
+      { word: 'segregation', definition: 'The enforced separation of different racial groups in a country, community, or institution.', synonyms: ['separation', 'apartheid', 'discrimination'], color: 'blue' },
+      { word: 'instrumental', definition: 'Serving as a means of pursuing an aim.', synonyms: ['influential', 'involved', 'active'], color: 'green' },
+      { word: 'legacy', definition: 'Something left or handed down by a predecessor.', synonyms: ['inheritance', 'heritage', 'bequest'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What method did Martin Luther King Jr. advocate for?", options: ["Violence", "Nonviolence and civil disobedience", "Writing letters only", "Running for office"], correctAnswer: "Nonviolence and civil disobedience" },
@@ -435,6 +499,13 @@ export const passages: Passage[] = [
     imageHint: solarSystemImage?.imageHint || 'solar system planets',
     content: solarSystemContent,
     sentences: solarSystemSentences,
+    keywords: [
+      { word: 'wondrous', definition: 'Inspiring a feeling of wonder or delight; marvelous.', synonyms: ['amazing', 'wonderful', 'magnificent'], color: 'blue' },
+      { word: 'asteroids', definition: 'A small rocky body orbiting the sun.', synonyms: ['planetoid', 'meteoroid'], color: 'green' },
+      { word: 'immense', definition: 'Extremely large or great, especially in scale or degree.', synonyms: ['huge', 'vast', 'enormous'], color: 'purple' },
+      { word: 'abundant', definition: 'Existing or available in large quantities; plentiful.', synonyms: ['plentiful', 'ample', 'copious'], color: 'blue' },
+      { word: 'dynamic', definition: 'Characterized by constant change, activity, or progress.', synonyms: ['energetic', 'active', 'changing'], color: 'green' },
+    ],
     quests: {
         multipleChoice: [
             { id: 'mc1', question: "Which of these is an outer, gas giant planet?", options: ["Mars", "Earth", "Jupiter", "Venus"], correctAnswer: "Jupiter" },
@@ -466,6 +537,13 @@ export const passages: Passage[] = [
     imageHint: cleopatraImage?.imageHint || 'ancient Egypt queen',
     content: cleopatraContent,
     sentences: cleopatraSentences,
+    keywords: [
+      { word: 'formidable', definition: 'Inspiring fear or respect through being impressively large, powerful, intense, or capable.', synonyms: ['intimidating', 'daunting', 'impressive'], color: 'blue' },
+      { word: 'alliances', definition: 'A union or association formed for mutual benefit, especially between countries or organizations.', synonyms: ['pacts', 'treaties', 'coalitions'], color: 'green' },
+      { word: 'solidified', definition: 'Made or became hard or solid; made stronger or more certain.', synonyms: ['strengthened', 'secured', 'firmed up'], color: 'purple' },
+      { word: 'culminated', definition: 'Reached a climax or point of highest development.', synonyms: ['climaxed', 'peaked', 'concluded'], color: 'blue' },
+      { word: 'dynasty', definition: 'A line of hereditary rulers of a country.', synonyms: ['empire', 'regime', 'house'], color: 'green' },
+    ],
     quests: {
         multipleChoice: [
             { id: 'mc1', question: "Cleopatra was the last ruler of which dynasty?", options: ["Roman", "Ming", "Ptolemaic", "Tudor"], correctAnswer: "Ptolemaic" },
@@ -496,6 +574,13 @@ export const passages: Passage[] = [
     imageHint: internetImage?.imageHint || 'computer network',
     content: internetContent,
     sentences: internetSentences,
+    keywords: [
+      { word: 'interconnected', definition: 'Having all constituent parts linked or connected.', synonyms: ['linked', 'related', 'associated'], color: 'blue' },
+      { word: 'decentralized', definition: 'Move the control of (an organization or government) from a single place to several smaller ones.', synonyms: ['distributed', 'dispersed'], color: 'green' },
+      { word: 'accessible', definition: 'Able to be reached or entered.', synonyms: ['available', 'reachable', 'attainable'], color: 'purple' },
+      { word: 'hyperlinks', definition: 'A link from a hypertext file or document to another location or file.', synonyms: ['links', 'weblinks'], color: 'blue' },
+      { word: 'revolutionizing', definition: 'Changing (something) radically or fundamentally.', synonyms: ['transforming', 'reforming', 'overhauling'], color: 'green' },
+    ],
     quests: {
         multipleChoice: [
             { id: 'mc1', question: "What was the internet originally called?", options: ["Webnet", "World Wide Web", "ARPANET", "Infonet"], correctAnswer: "ARPANET" },
@@ -526,6 +611,12 @@ export const passages: Passage[] = [
     imageHint: lionMouseImage?.imageHint || 'lion mouse',
     content: lionMouseContent,
     sentences: lionMouseSentences,
+    keywords: [
+      { word: 'mighty', definition: 'Possessing great and impressive power or strength, especially on account of size.', synonyms: ['powerful', 'strong', 'muscular'], color: 'blue' },
+      { word: 'scampered', definition: 'Ran with quick light steps, especially through fear or excitement.', synonyms: ['scurried', 'darted', 'dashed'], color: 'green' },
+      { word: 'gnaw', definition: 'Bite at or nibble something persistently.', synonyms: ['chew', 'bite', 'nibble'], color: 'purple' },
+      { word: 'vain', definition: 'Producing no result; useless.', synonyms: ['futile', 'pointless', 'worthless'], color: 'blue' },
+    ],
     quests: {
         multipleChoice: [
             { id: 'mc1', question: "Why did the Lion originally let the Mouse go?", options: ["He was scared of the mouse", "He was amused and didn't think the mouse mattered", "The mouse bit him", "The hunters arrived"], correctAnswer: "He was amused and didn't think the mouse mattered" },
@@ -556,6 +647,13 @@ export const passages: Passage[] = [
     imageHint: einsteinImage?.imageHint || 'Albert Einstein',
     content: einsteinContent,
     sentences: einsteinContent,
+    keywords: [
+      { word: 'relativity', definition: 'The absence of standards of absolute and universal application.', synonyms: ['interconnection', 'relationship'], color: 'blue' },
+      { word: 'fundamentally', definition: 'In a central or primary way.', synonyms: ['basically', 'essentially', 'primarily'], color: 'green' },
+      { word: 'groundbreaking', definition: 'Innovative; pioneering.', synonyms: ['revolutionary', 'pioneering', 'innovative'], color: 'purple' },
+      { word: 'revolutionize', definition: 'Change (something) radically or fundamentally.', synonyms: ['transform', 'reform', 'overhaul'], color: 'blue' },
+      { word: 'profound', definition: 'Very great or intense.', synonyms: ['deep', 'intense', 'keen'], color: 'green' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What is Einstein's most famous equation?", options: ["F=ma", "a²+b²=c²", "E=mc²", "H₂O"], correctAnswer: "E=mc²" },
@@ -586,6 +684,13 @@ export const passages: Passage[] = [
     imageHint: humanHeartImage?.imageHint || 'anatomical heart',
     content: humanHeartContent,
     sentences: humanHeartSentences,
+    keywords: [
+      { word: 'tirelessly', definition: 'With great effort or energy.', synonyms: ['indefatigably', 'relentlessly', 'unceasingly'], color: 'blue' },
+      { word: 'chambers', definition: 'A large room used for formal or public events; an enclosed space or cavity.', synonyms: ['cavities', 'compartments', 'hollows'], color: 'green' },
+      { word: 'deoxygenated', definition: 'Having had oxygen removed.', synonyms: ['oxygen-poor'], color: 'purple' },
+      { word: 'circuit', definition: 'A complete and closed path around which a circulating electric current can flow.', synonyms: ['loop', 'lap', 'cycle'], color: 'blue' },
+      { word: 'efficient', definition: 'Achieving maximum productivity with minimum wasted effort or expense.', synonyms: ['effective', 'productive', 'organized'], color: 'green' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "How many chambers does the human heart have?", options: ["One", "Two", "Four", "Six"], correctAnswer: "Four" },
@@ -616,6 +721,14 @@ export const passages: Passage[] = [
     imageHint: ameliaEarhartImage?.imageHint || 'vintage airplane',
     content: ameliaEarhartContent,
     sentences: ameliaEarhartSentences,
+    keywords: [
+      { word: 'aviator', definition: 'A pilot.', synonyms: ['pilot', 'flyer', 'airman'], color: 'blue' },
+      { word: 'advocate', definition: 'A person who publicly supports or recommends a particular cause or policy.', synonyms: ['champion', 'supporter', 'proponent'], color: 'green' },
+      { word: 'circumnavigate', definition: 'Sail or travel all the way around (something, especially the world).', synonyms: ['go around', 'circle', 'orbit'], color: 'purple' },
+      { word: 'extensive', definition: 'Covering or affecting a large area.', synonyms: ['large-scale', 'widespread', 'comprehensive'], color: 'blue' },
+      { word: 'legacy', definition: 'Something left or handed down by a predecessor.', synonyms: ['inheritance', 'heritage', 'bequest'], color: 'green' },
+      { word: 'trailblazer', definition: 'A person who makes a new track through wild country; a pioneer.', synonyms: ['pioneer', 'innovator', 'groundbreaker'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What was Amelia Earhart's most famous achievement in 1932?", options: ["Flying around the world", "First woman to fly solo across the Atlantic", "Inventing a new type of plane", "Becoming a senator"], correctAnswer: "First woman to fly solo across the Atlantic" },
@@ -646,6 +759,13 @@ export const passages: Passage[] = [
     imageHint: printingPressImage?.imageHint || 'printing press',
     content: printingPressContent,
     sentences: printingPressSentences,
+    keywords: [
+      { word: 'clergy', definition: 'The body of all people ordained for religious duties, especially in the Christian Church.', synonyms: ['churchmen', 'ministers', 'priests'], color: 'blue' },
+      { word: 'movable type', definition: 'The system and technology of printing and typography that uses movable components to reproduce the elements of a document.', synonyms: ['type', 'font'], color: 'green' },
+      { word: 'innovation', definition: 'A new method, idea, product, etc.', synonyms: ['newness', 'modernization', 'novelty'], color: 'purple' },
+      { word: 'literacy', definition: 'The ability to read and write.', synonyms: ['reading ability', 'writing ability', 'education'], color: 'blue' },
+      { word: 'democratized', definition: 'Made (something) accessible to everyone.', synonyms: ['universalized', 'popularized', 'equalized'], color: 'green' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "Who invented the printing press with movable type?", options: ["Leonardo da Vinci", "Galileo Galilei", "Johannes Gutenberg", "Martin Luther"], correctAnswer: "Johannes Gutenberg" },
@@ -676,6 +796,11 @@ export const passages: Passage[] = [
     imageHint: boyCriedWolfImage?.imageHint || 'shepherd boy',
     content: boyCriedWolfContent,
     sentences: boyCriedWolfSentences,
+    keywords: [
+      { word: 'tended', definition: 'Regularly or frequently behave in a particular way or have a certain characteristic.', synonyms: ['cared for', 'looked after', 'ministered to'], color: 'blue' },
+      { word: 'flock', definition: 'A number of birds of one kind feeding, resting, or traveling together.', synonyms: ['group', 'herd', 'drove'], color: 'green' },
+      { word: 'moral', definition: 'A lesson, especially one concerning what is right or prudent, that can be derived from a story, a piece of information, or an experience.', synonyms: ['lesson', 'message', 'teaching'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "Why did the boy first shout 'Wolf!'?", options: ["He was scared", "He was lonely and wanted attention", "He saw a wolf", "The villagers told him to"], correctAnswer: "He was lonely and wanted attention" },
@@ -706,6 +831,13 @@ export const passages: Passage[] = [
     imageHint: janeGoodallImage?.imageHint || 'chimpanzee africa',
     content: janeGoodallContent,
     sentences: janeGoodallSentences,
+    keywords: [
+      { word: 'primatologist', definition: 'A person who studies primates.', synonyms: ['zoologist', 'biologist'], color: 'blue' },
+      { word: 'anthropologist', definition: 'A person who studies human societies and cultures and their development.', synonyms: ['sociologist', 'archaeologist'], color: 'green' },
+      { word: 'immersed', definition: 'Involved deeply in a particular activity or interest.', synonyms: ['absorbed', 'engrossed', 'occupied'], color: 'purple' },
+      { word: 'paleoanthropologist', definition: 'A person who studies the origins and predecessors of the present human species, using fossils and other remains.', synonyms: ['archaeologist', 'historian'], color: 'blue' },
+      { word: 'advocating', definition: 'Publicly recommending or supporting.', synonyms: ['supporting', 'promoting', 'championing'], color: 'green' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "Where did Jane Goodall conduct her famous chimpanzee research?", options: ["The Amazon Rainforest", "Gombe Stream National Park, Tanzania", "The forests of India", "Madagascar"], correctAnswer: "Gombe Stream National Park, Tanzania" },
@@ -736,6 +868,13 @@ export const passages: Passage[] = [
     imageHint: dnaImage?.imageHint || 'dna helix',
     content: dnaContent,
     sentences: dnaSentences,
+    keywords: [
+      { word: 'reproduction', definition: 'The production of offspring by a sexual or asexual process.', synonyms: ['procreation', 'breeding', 'propagation'], color: 'blue' },
+      { word: 'double helix', definition: 'A pair of parallel helices intertwined about a common axis, especially that in the structure of the DNA molecule.', synonyms: ['spiral', 'coil', 'twist'], color: 'green' },
+      { word: 'replicate', definition: 'Make an exact copy of; reproduce.', synonyms: ['copy', 'duplicate', 'reproduce'], color: 'purple' },
+      { word: 'monumental', definition: 'Great in importance, extent, or size.', synonyms: ['huge', 'massive', 'significant'], color: 'blue' },
+      { word: 'biotechnology', definition: 'The exploitation of biological processes for industrial and other purposes, especially the genetic manipulation of microorganisms for the production of antibiotics, hormones, etc.', synonyms: ['bioengineering', 'genetics'], color: 'green' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What is the shape of a DNA molecule called?", options: ["A single line", "A circle", "A double helix", "A pyramid"], correctAnswer: "A double helix" },
@@ -766,6 +905,13 @@ export const passages: Passage[] = [
     imageHint: galileoImage?.imageHint || 'telescope stars',
     content: galileoContent,
     sentences: galileoSentences,
+    keywords: [
+      { word: 'fundamental', definition: 'Forming a necessary base or core; of central importance.', synonyms: ['basic', 'essential', 'primary'], color: 'blue' },
+      { word: 'observational', definition: 'Relating to the action or process of observing something or someone carefully or in order to gain information.', synonyms: ['empirical', 'observed', 'factual'], color: 'green' },
+      { word: 'geocentric', definition: 'Having or representing the earth as the center, as in former astronomical systems.', synonyms: ['earth-centered'], color: 'purple' },
+      { word: 'heliocentric', definition: 'Having or representing the sun as the center, as in the accepted astronomical model of the solar system.', synonyms: ['sun-centered'], color: 'blue' },
+      { word: 'Inquisition', definition: 'A period of prolonged and intensive questioning or investigation.', synonyms: ['interrogation', 'examination', 'tribunal'], color: 'green' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What model of the universe did Galileo's observations support?", options: ["Geocentric (Earth-centered)", "Heliocentric (Sun-centered)", "Lunacentric (Moon-centered)", "Acentric (No center)"], correctAnswer: "Heliocentric (Sun-centered)" },
@@ -796,6 +942,14 @@ export const passages: Passage[] = [
     imageHint: ancientEgyptImage?.imageHint || 'egyptian pyramids',
     content: ancientEgyptContent,
     sentences: ancientEgyptSentences,
+    keywords: [
+      { word: 'flourishing', definition: 'Developing rapidly and successfully.', synonyms: ['thriving', 'prospering', 'booming'], color: 'blue' },
+      { word: 'monumental', definition: 'Great in importance, extent, or size.', synonyms: ['huge', 'massive', 'significant'], color: 'green' },
+      { word: 'hierarchical', definition: 'Arranged in order of rank.', synonyms: ['ranked', 'graded', 'stratified'], color: 'purple' },
+      { word: 'polytheistic', definition: 'Relating to or characterized by belief in or worship of more than one god.', synonyms: ['pagan'], color: 'blue' },
+      { word: 'mummification', definition: 'The preservation of a body by embalming and drying.', synonyms: ['embalming', 'preservation'], color: 'green' },
+      { word: 'sophistication', definition: 'The quality of being sophisticated (having, revealing, or proceeding from a great deal of worldly experience and knowledge of fashion and culture).', synonyms: ['elegance', 'refinement', 'worldliness'], color: 'purple' },
+    ],
     quests: {
       multipleChoice: [
         { id: 'mc1', question: "What was the primary purpose of the Great Pyramids?", options: ["Palaces for pharaohs", "Temples for worship", "Tombs for pharaohs", "Grain storage"], correctAnswer: "Tombs for pharaohs" },

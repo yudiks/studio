@@ -22,6 +22,13 @@ export type EvidenceQuestion = {
   correctSentenceIndex: number;
 };
 
+export type Keyword = {
+  word: string;
+  definition: string;
+  synonyms: string[];
+  color: 'blue' | 'green' | 'purple';
+};
+
 export type Quests = {
   multipleChoice: MultipleChoiceQuestion[];
   sequencing: SequencingItem[];
@@ -38,4 +45,5 @@ export type Passage = {
   content: string[];
   sentences: string[];
   quests: Quests;
+  keywords: Keyword[];
 };

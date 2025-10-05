@@ -4,10 +4,18 @@ import { useState } from 'react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
-import { Star, Camera, Book, Send, Loader2 } from "lucide-react";
+import { Star, Camera, Book, Send, Loader2, List, Trash2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useToast } from '@/hooks/use-toast';
 import { summarizeStoryAction } from '@/app/actions';
+import { useJournalStore } from '@/hooks/use-journal-store';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
+import { Badge } from './ui/badge';
 
 interface ExplorersJournalProps {
   passageTitle: string;
@@ -19,6 +27,7 @@ export default function ExplorersJournal({ passageTitle }: ExplorersJournalProps
   const [summary, setSummary] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
+  const { words, removeWord } = useJournalStore();
 
   const handleSummarize = async () => {
     if (summary.trim().length < 10) {
@@ -48,8 +57,11 @@ export default function ExplorersJournal({ passageTitle }: ExplorersJournalProps
   };
 
   return (
-    <Tabs defaultValue="summary" className="w-full">
-      <TabsList className="grid w-full grid-cols-3">
+    <Tabs defaultValue="my-words" className="w-full">
+      <TabsList className="grid w-full grid-cols-4">
+        <TabsTrigger value="my-words">
+          <List className="mr-2 size-4" /> My Words
+        </TabsTrigger>
         <TabsTrigger value="summary">
           <Book className="mr-2 size-4" /> Write Summary
         </TabsTrigger>
@@ -61,6 +73,51 @@ export default function ExplorersJournal({ passageTitle }: ExplorersJournalProps
         </TabsTrigger>
       </TabsList>
       
+      <TabsContent value="my-words" className="mt-4">
+        <Accordion type="multiple" className="w-full">
+          {words.length > 0 ? (
+            words.map((keyword) => (
+              <AccordionItem value={keyword.word} key={keyword.word}>
+                <AccordionTrigger>
+                  <div className="flex items-center justify-between w-full pr-4">
+                    <span className='capitalize'>{keyword.word}</span>
+                    <Button
+                      variant="ghost"
+                      size="icon"
+                      className="size-7"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        removeWord(keyword.word)
+                        toast({
+                            title: "Word Removed",
+                            description: `"${keyword.word}" has been removed from your list.`
+                        })
+                      }}
+                    >
+                      <Trash2 className="size-4" />
+                    </Button>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className='space-y-2'>
+                  <p><strong className="font-semibold">Definition:</strong> {keyword.definition}</p>
+                  <div>
+                    <strong className="font-semibold">Synonyms:</strong> 
+                    <div className="flex flex-wrap gap-2 mt-1">
+                      {keyword.synonyms.map(s => <Badge variant="secondary" key={s}>{s}</Badge>)}
+                    </div>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+            ))
+          ) : (
+            <div className="text-center p-6 text-muted-foreground">
+              <p>You haven't saved any words yet.</p>
+              <p className="text-sm">Click on an underlined word in the passage to add it here!</p>
+            </div>
+          )}
+        </Accordion>
+      </TabsContent>
+
       <TabsContent value="summary" className="mt-4">
         <div className="space-y-4">
           <Textarea
