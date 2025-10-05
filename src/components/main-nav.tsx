@@ -38,20 +38,20 @@ export default function MainNav() {
       <SidebarGroupLabel>Navigation</SidebarGroupLabel>
       <SidebarMenu>
         <SidebarMenuItem>
-            <Link href="/" legacyBehavior passHref>
-                <SidebarMenuButton as="a" tooltip="Home" isActive={pathname === '/'}>
-                    <Home />
-                    Home
-                </SidebarMenuButton>
-            </Link>
+            <SidebarMenuButton asChild tooltip="Home" isActive={pathname === '/'}>
+              <Link href="/">
+                <Home />
+                Home
+              </Link>
+            </SidebarMenuButton>
         </SidebarMenuItem>
         <SidebarMenuItem>
-            <Link href="/spelling" legacyBehavior passHref>
-              <SidebarMenuButton as="a" tooltip="Spelling" isActive={pathname === '/spelling'}>
-                <SpellCheck />
-                Spelling
-              </SidebarMenuButton>
+          <SidebarMenuButton asChild tooltip="Spelling" isActive={pathname === '/spelling'}>
+            <Link href="/spelling">
+              <SpellCheck />
+              Spelling
             </Link>
+          </SidebarMenuButton>
         </SidebarMenuItem>
         {isPassagePage && (
             <>
