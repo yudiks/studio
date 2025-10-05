@@ -18,29 +18,27 @@ export default function PassagesPage() {
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {passages.map((passage) => (
-            <Link key={passage.id} href={`/passages/${passage.id}`} legacyBehavior>
-              <a className="block rounded-lg overflow-hidden group transition-all hover:scale-[1.02] hover:shadow-2xl focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background">
-                <Card className="h-full flex flex-col">
-                  <CardHeader className="p-0">
-                    <div className="relative aspect-[16/9] w-full">
-                      <Image
-                        src={passage.imageUrl}
-                        alt={passage.title}
-                        fill
-                        className="object-cover transition-transform group-hover:scale-105"
-                        data-ai-hint={passage.imageHint}
-                      />
-                    </div>
-                  </CardHeader>
-                  <CardContent className="flex flex-col flex-grow p-4">
-                    <Badge variant="secondary" className="w-fit mb-2">{passage.category}</Badge>
-                    <CardTitle className="text-xl mb-2 flex-grow">{passage.title}</CardTitle>
-                    <p className="text-sm text-muted-foreground line-clamp-3">
-                        {passage.content[0]}
-                    </p>
-                  </CardContent>
-                </Card>
-              </a>
+            <Link key={passage.id} href={`/passages/${passage.id}`} className="block rounded-lg overflow-hidden group transition-all hover:scale-[1.02] hover:shadow-2xl focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background">
+              <Card className="h-full flex flex-col">
+                <CardHeader className="p-0">
+                  <div className="relative aspect-[16/9] w-full">
+                    <Image
+                      src={passage.imageUrl}
+                      alt={passage.title}
+                      fill
+                      className="object-cover transition-transform group-hover:scale-105"
+                      data-ai-hint={passage.imageHint}
+                    />
+                  </div>
+                </CardHeader>
+                <CardContent className="flex flex-col flex-grow p-4">
+                  <Badge variant="secondary" className="w-fit mb-2">{passage.category}</Badge>
+                  <CardTitle className="text-xl mb-2 flex-grow">{passage.title}</CardTitle>
+                  <p className="text-sm text-muted-foreground line-clamp-3">
+                      {passage.content[0]}
+                  </p>
+                </CardContent>
+              </Card>
             </Link>
           ))}
         </div>

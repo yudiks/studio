@@ -3,6 +3,8 @@
 import {
   BookOpen,
   Home,
+  FileQuestion,
+  Pencil
 } from "lucide-react"
 import {
   SidebarGroup,
@@ -35,12 +37,12 @@ export default function MainNav() {
       <SidebarGroupLabel>Navigation</SidebarGroupLabel>
       <SidebarMenu>
         <SidebarMenuItem>
-            <Link href="/" passHref legacyBehavior>
-                <SidebarMenuButton tooltip="Home" isActive={pathname === '/'}>
-                    <Home />
-                    Home
-                </SidebarMenuButton>
-            </Link>
+            <SidebarMenuButton asChild tooltip="Home" isActive={pathname === '/'}>
+              <Link href="/">
+                <Home />
+                Home
+              </Link>
+            </SidebarMenuButton>
         </SidebarMenuItem>
         {isPassagePage && (
             <>
@@ -58,7 +60,7 @@ export default function MainNav() {
                     onClick={handleScroll('quests')}
                     tooltip="Quests"
                 >
-                    <BookOpen />
+                    <FileQuestion />
                     Quests
                 </SidebarMenuButton>
                 </SidebarMenuItem>
@@ -67,7 +69,7 @@ export default function MainNav() {
                     onClick={handleScroll('journal')}
                     tooltip="Journal"
                 >
-                    <BookOpen />
+                    <Pencil />
                     Journal
                 </SidebarMenuButton>
                 </SidebarMenuItem>
