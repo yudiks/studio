@@ -17,11 +17,11 @@ export default function UserProfile() {
     <Card className="border-0 bg-transparent shadow-none">
       <CardContent className="p-2 flex flex-col items-center text-center gap-4">
         <Avatar className="h-24 w-24 border-2 border-primary">
-          <AvatarImage src={avatarImage?.imageUrl} alt="Explorer Avatar" data-ai-hint={avatarImage?.imageHint} />
-          <AvatarFallback>AV</AvatarFallback>
+          <AvatarImage src={avatarImage?.imageUrl} alt="User Avatar" data-ai-hint={avatarImage?.imageHint} />
+          <AvatarFallback>JS</AvatarFallback>
         </Avatar>
         <div>
-          <h3 className="font-semibold text-lg">Explorer Alex</h3>
+          <h3 className="font-semibold text-lg">Jacob Sutanto</h3>
           <div className="flex justify-center gap-4 mt-2 text-sm text-muted-foreground">
             <div className="flex items-center gap-1">
               <Gem className="size-4 text-primary" />
