@@ -3,9 +3,11 @@
 import { predictNextChapter } from '@/ai/flows/predict-next-chapter';
 import { summarizeStory } from '@/ai/flows/summarize-story';
 import { textToSpeech } from '@/ai/flows/text-to-speech';
+import { defineWord } from '@/ai/flows/define-word';
 import type { PredictNextChapterInput, PredictNextChapterOutput } from '@/ai/flows/predict-next-chapter';
 import type { SummarizeStoryInput, SummarizeStoryOutput } from '@/ai/flows/summarize-story';
 import type { TextToSpeechInput, TextToSpeechOutput } from '@/ai/flows/text-to-speech';
+import type { DefineWordInput, DefineWordOutput } from '@/ai/flows/define-word';
 
 export async function predictNextChapterAction(
   input: PredictNextChapterInput
@@ -42,5 +44,17 @@ export async function textToSpeechAction(
   } catch (error) {
     console.error('Error in textToSpeechAction:', error);
     throw new Error('Failed to generate audio from AI.');
+  }
+}
+
+export async function defineWordAction(
+  input: DefineWordInput
+): Promise<DefineWordOutput> {
+  try {
+    const output = await defineWord(input);
+    return output;
+  } catch (error) {
+    console.error('Error in defineWordAction:', error);
+    throw new Error('Failed to get definition from AI.');
   }
 }

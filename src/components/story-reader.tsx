@@ -9,7 +9,7 @@ import { Lightbulb, Volume2, Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
 import { useJournalStore } from '@/hooks/use-journal-store';
-import { textToSpeechAction } from '@/app/actions';
+import { defineWordAction, textToSpeechAction } from '@/app/actions';
 
 interface StoryReaderProps {
   passage: Passage;
@@ -38,14 +38,17 @@ const KeywordSpan: React.FC<{
   );
 };
 
+const keywordColors: ('blue' | 'green' | 'purple')[] = ['blue', 'green', 'purple'];
+
 export default function StoryReader({ passage }: StoryReaderProps) {
   const [activeEvidenceQuestionIndex, setActiveEvidenceQuestionIndex] = useState<number | null>(null);
   const [selectedSentenceIndex, setSelectedSentenceIndex] = useState<number | null>(null);
   const { toast } = useToast();
-  const addWord = useJournalStore((state) => state.addWord);
+  const { words, addWord } = useJournalStore();
 
   const [isGeneratingAudio, setIsGeneratingAudio] = useState(false);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
+  const [isDefiningWord, setIsDefiningWord] = useState(false);
 
   const activeQuestion = activeEvidenceQuestionIndex !== null ? passage.quests.evidence[activeEvidenceQuestionIndex] : null;
 
@@ -114,6 +117,54 @@ export default function StoryReader({ passage }: StoryReaderProps) {
     });
   };
 
+  const handleDoubleClick = async (event: React.MouseEvent<HTMLDivElement>) => {
+    if (isDefiningWord) return;
+
+    const selection = window.getSelection();
+    const word = selection?.toString().trim().toLowerCase().replace(/[.,/#!$%^&*;:{}=\-_`~()]/g,"");
+
+    if (word && word.length > 2) {
+      if (words.some(k => k.word.toLowerCase() === word)) {
+        toast({
+          title: 'Already in Journal',
+          description: `The word "${word}" is already in your "My Words" list.`,
+        });
+        return;
+      }
+      
+      setIsDefiningWord(true);
+      const toastId = toast({
+        title: 'Looking up word...',
+        description: `Asking the AI for the definition of "${word}".`,
+      }).id;
+      
+      try {
+        const result = await defineWordAction({ word });
+        const newKeyword: Keyword = {
+          word,
+          definition: result.definition,
+          synonyms: result.synonyms,
+          color: keywordColors[words.length % keywordColors.length],
+        };
+        addWord(newKeyword);
+        toast({
+            id: toastId,
+            title: 'Word Added!',
+            description: `"${word}" has been added to your Explorer's Journal.`,
+        });
+      } catch (error) {
+        toast({
+            id: toastId,
+            title: "Couldn't define word",
+            description: `The AI couldn't define "${word}". Please try another word.`,
+            variant: "destructive",
+        });
+      } finally {
+        setIsDefiningWord(false);
+      }
+    }
+  };
+
   const renderContentWithKeywords = (text: string) => {
     let remainingText = text;
     const parts: (string | React.ReactNode)[] = [];
@@ -180,7 +231,15 @@ export default function StoryReader({ passage }: StoryReaderProps) {
           </div>
         )}
 
-        <div className="prose prose-lg dark:prose-invert max-w-none text-foreground leading-relaxed">
+        <div 
+          className="prose prose-lg dark:prose-invert max-w-none text-foreground leading-relaxed"
+          onDoubleClick={handleDoubleClick}
+        >
+          <div
+            className={cn('absolute inset-0 bg-background/50 z-10', {
+              'hidden': !isDefiningWord,
+            })}
+          ></div>
           {passage.sentences.map((sentence, index) => (
             <span
               key={index}
